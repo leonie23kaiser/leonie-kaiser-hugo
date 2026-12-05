@@ -396,11 +396,14 @@ Angebots-Architektur, einheitlicher Wortlaut überall (Änderungsauftrag 05.12.2
 (Praxis-Start / Praxis-Plus) → laufende Betreuung.**
 
 1. **Potenzialanalyse** — **30-Min-Videocall** (im Kalender 60 Min blocken, falls es
-   länger wird), Ist-Zustand + Zeitfresser + Datenschutz, 1–3 konkrete Ansatzpunkte.
-   Kostenfrei. **Framing: „erste Klarheit / erste Einschätzung", nicht „vollständige
-   Analyse"** — nimmt den „in 30 Min versteht die meine Praxis nicht"-Einwand vorweg.
-   Verkaufslogik: die Analyse selbst ist der Wert (gebrandete PPTX) — kein Gratis-Aufbau
-   ohne Vertrag. Details/Ablauf: `service-katalog.md`, `angebotsvorschlaege.md`.
+   länger wird), Ist-Zustand + Zeitfresser + Datenschutz, 1–3 konkrete Ansatzpunkte —
+   darunter immer die Frage nach bereits privat genutzten KI-Tools mit Patientendaten
+   (Quick-Win: Umstieg auf Geschäftstarif + AV-Vertrag, kein eigener Preis-Baustein,
+   Details: `brand_data.md` Methodik Schritt 1). Kostenfrei. **Framing: „erste Klarheit /
+   erste Einschätzung", nicht „vollständige Analyse"** — nimmt den „in 30 Min versteht die
+   meine Praxis nicht"-Einwand vorweg. Verkaufslogik: die Analyse selbst ist der Wert
+   (gebrandete PPTX) — kein Gratis-Aufbau ohne Vertrag. Details/Ablauf:
+   `service-katalog.md`, `angebotsvorschlaege.md`.
 2. **Fahrplan** — auf Basis der Potenzialanalyse, klare Reihenfolge der Umsetzung.
 3. **Umsetzung** — Implementierung inklusive der Schulung „KI sicher im Praxisalltag"
    mit Teilnahmenachweis (ersetzt die frühere „Team-Einweisung"). Als Website-Pakete:
