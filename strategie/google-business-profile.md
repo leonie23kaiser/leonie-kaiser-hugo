@@ -59,14 +59,15 @@ gehören in Beschreibung und Leistungen, nie in den Namen.
 > mit Blick auf Datenschutz von Anfang an – Termine, Aufnahme und wiederkehrende Verwaltung
 > laufen zuverlässiger. Das schafft mehr Zeit fürs Kerngeschäft und ein reibungsloses
 > Kundenerlebnis. Erst die Prozesse, dann das Tool – und ein ehrliches Nein, wenn Sie keine
-> KI brauchen. Über 20 Jahre im regulierten Gesundheitsumfeld. Digitalisierung & KI,
-> kostenfreie Potenzialanalyse – Niederösterreich und Österreich/DACH.
+> KI brauchen. Über 20 Jahre Berufserfahrung, davon mehr als ein Jahrzehnt im regulierten
+> Gesundheits- und Pharmaumfeld. Digitalisierung & KI, kostenfreie Potenzialanalyse –
+> Niederösterreich und Österreich.
 
 *(Kürzere Variante ~350 Zeichen, falls gewünscht: „Digitalisierung & KI für kleine
 Privatpraxen in Gesundheit & Wohlbefinden: Termine, Aufnahme und Verwaltung laufen
 zuverlässiger, mit Blick auf Datenschutz von Anfang an – mehr Zeit fürs Kerngeschäft, ein
 reibungsloses Kundenerlebnis. Erst die Prozesse, dann das Tool. Kostenfreie
-Potenzialanalyse, Niederösterreich und Österreich/DACH.")*
+Potenzialanalyse, Niederösterreich und Österreich.")*
 
 > **Nische-Regel (offiziell vs. erweitert):** In den offiziellen Profil-Texten nur
 > **„Praxen in Gesundheit & Wohlbefinden"**. **Ästhetik** ist eine **erweiterte Zielgruppe** — die
@@ -102,7 +103,8 @@ Datenschutz ist überall drin, nicht daneben. Platziere es so:
 
 ## Servicegebiet, Kontakt & Buchung
 
-- **Servicegebiet** (statt fixer Adresse, da remote + vor Ort): Wien, Österreich, DACH.
+- **Servicegebiet** (statt fixer Adresse, da remote + vor Ort): Wien, Österreich (Markt-Scope
+  Österreich zuerst, `strategie-konzept.md` Kap. 3 — kein DACH mehr im Servicegebiet).
 - **Terminlink:** Calendly-Link der Potenzialanalyse als Buchungs-/Website-Button hinterlegen.
 - **Attribute** aktivieren: „Online-Termine", „Vor-Ort-Termine" sowie das Identitäts-Attribut
   **„Von Frauen geführt"** (echtes Signal, schafft Nähe zur Zielgruppe — kein Ranking-Hebel,
