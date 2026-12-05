@@ -39,7 +39,8 @@ eigene Stimme nur in Strategie-Dokumenten stand, nicht live).
 
 **Google Business Profile:** Vollständig abgeglichen (14.10.) — Name „Leonie Kaiser ·
 KI & Digitalisierung", Kategorie „Business management consultant", Beschreibung ohne
-Pauschal-Claims und ohne „Wien", Servicegebiet DACH-weit (Österreich, Deutschland, Schweiz),
+Pauschal-Claims und ohne „Wien", Servicegebiet **Österreich** (Markt-Scope-Entscheidung
+2026-12, vorher DACH-weit — siehe `google-business-profile.md`),
 drei Services hinterlegt, „Identifies as women-owned" aktiv, Adresse verborgen (Servicegebiet
 statt Fixadresse). Öffnungszeiten final gelöst: feste Hours Mo–Fr 09–17 **plus** Attribut
 „Appointment required" (Planning) **plus** „Offers online appointments" **plus** separate
