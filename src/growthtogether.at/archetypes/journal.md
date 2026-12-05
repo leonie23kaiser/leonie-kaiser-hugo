@@ -23,5 +23,5 @@ featured_image: ""
 
 ## Nächster Schritt
 
-Wenn Sie wissen wollen, wo genau KI in Ihrem Unternehmen den größten Hebel hat:
-in 30 Minuten zur Klarheit – [kostenfreie KI-Potenzialanalyse buchen](https://calendly.com/leonie-kaiser/ki-potentialanalyse).
+Wenn Sie wissen wollen, wo genau KI in Ihrer Praxis den größten Hebel hat:
+in 30 Minuten zur Klarheit, [kostenfreie Potenzialanalyse buchen](https://calendly.com/leonie-kaiser/ki-potentialanalyse).
