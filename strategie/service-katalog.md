@@ -28,7 +28,9 @@ ans Telefon muss.
 - **E-Mail-Assistent für eingehende Anfragen** — stuft jede Anfrage nach Thema und
   Dringlichkeit ein (direkt beantwortbar / Klärungsbedarf / dringend) und legt einen
   Antwortentwurf in der Tonalität der Praxis bereit, den sie nur noch prüft und freigibt.
-  Angelernt auf den Anfragen der letzten zwölf Monate.
+  Die Antwortbausteine entstehen aus anonymisierten Beispielen, nicht aus alten
+  Patientenmails — das wäre ein neuer Verarbeitungszweck mit Gesundheitsdaten. *(Quelle:
+  Angebots-Check „KI für Gesundheitspraxen", Stand 02.12.2026.)*
 
 *(Telefonassistent/Voicebot bewusst nicht im Angebot — im Gesundheitsbereich zu heikel,
 Entscheidung 05.12.2026, Änderungsauftrag Punkt 2.3.)*
@@ -67,9 +69,10 @@ rechtlich abgesichert ist.
 - **Tool-Auswahl & Integration** in Ihre bestehenden Systeme (tool-agnostisch).
 - **EU-Hosting oder lokale Lösung**, je nach Sensibilität der Daten — bei besonders sensiblen
   Daten eine lokale Lösung, bei der die Daten die Praxis nicht verlassen.
-- **EU-AI-Act-Einstufung & DSGVO-konforme Datenflüsse** — jedes Tool wird vor dem Einsatz
-  eingestuft; Auftragsverarbeitungsverträge mit allen Werkzeugen; eine feste Ansprechpartnerin
-  für Datenschutz-Fragen.
+- **EU-AI-Act-Einstufung** — jedes Tool wird vor dem Einsatz eingestuft. Datenarten,
+  Datenflüsse, Speicherort, Zugriffsrechte und erforderliche Verträge werden für den
+  konkreten Ablauf geklärt; Auftragsverarbeitungsverträge mit allen Werkzeugen; eine feste
+  Ansprechpartnerin für Datenschutz-Fragen zur eingerichteten Lösung.
 - **Wo Ihre Daten bleiben:** je Ablauf entschieden — für allgemeine Texte und Vorlagen eine
   KI-Plattform mit Sitz und Servern in Europa; für Abläufe mit Patientendaten ein Modell, das
   in Europa betrieben wird, oder eine lokale Lösung in der Praxis. Entscheidend ist dabei nicht
@@ -161,7 +164,9 @@ Bedarf verweise ich an passende Spezialistinnen und Spezialisten.*
   verstreuten Dateien.
 - **So setzen wir um:** die Notizen werden strukturiert aufbereitet (Sie lesen gegen und
   geben frei), dazu eine Vorlagen-Bibliothek für wiederkehrende Dokumente und ein zentrales
-  Praxis-Handbuch fürs Team. Alles Art.-9-konform aufgesetzt.
+  Praxis-Handbuch fürs Team. Vor dem Einsatz klären wir Datenarten, Datenflüsse,
+  Speicherort, Zugriffsrechte, erforderliche Verträge und Schutzmaßnahmen für den
+  konkreten Ablauf.
 - **Nachher:** kaum noch Arbeit nach Feierabend, einheitliche Dokumentation, und Vertretung
   oder Einarbeitung neuer Mitarbeitender wird deutlich einfacher.
 
