@@ -82,14 +82,22 @@ Lösung.
    Datenschutz als Ausgangspunkt (kein US-Cloud-Kippen); realistischer Plan entlang der
    vorhandenen Ressourcen.
 3. **Implementierung & Automatisierung.** Umsetzung mit No-Code (n8n, Make) und
-   KI-Workflows; Integration in Bestandstools; **Team-Einweisung** (Leonie richtet ein,
-   nicht die Inhaberin).
+   KI-Workflows; Integration in Bestandstools. **Probelauf vor Umstellung:** die neue
+   Automatisierung läuft 2–4 Wochen testweise neben dem gewohnten Ablauf (z. B. Entwürfe/
+   Log-Modus statt live), bevor scharf geschaltet wird — niemand verliert den gewohnten
+   Ablauf, bevor der neue sich bewährt hat. **Freigabe-Grundsatz: die Praxis hat das letzte
+   Wort** — Nachrichten an Patient:innen/Klient:innen gehen nur nach Freigabe raus, nie
+   automatisch ungeprüft. **Team-Einweisung** (Leonie richtet ein, nicht die Inhaberin).
 4. **Laufende Betreuung.** Monatlicher Check-in/Retainer; Systeme wachsen mit; niemand
    steht danach allein da.
 
 *Reproduzierbar heißt:* Eine außenstehende Person könnte mit diesen vier Schritten und
-den Kriterien (Hebel × Aufwand, Datenschutz-first, Team-Befähigung) dieselbe Beratung
-strukturieren.
+den Kriterien (Hebel × Aufwand, Datenschutz-first, Probelauf vor Umstellung,
+Freigabe-Grundsatz, Team-Befähigung) dieselbe Beratung strukturieren.
+
+*(Angelehnt an das Vorgehen von Ankerkern — einem KI-Umsetzer für Mittelstandsbetriebe ab
+~30 MA, kein direkter Konkurrent, aber mit übertragbarem Prinzip: erst verstehen, dann
+behutsam einführen. Details: Wettbewerbsanalyse, extern gepflegt, Stand 2026-12-01.)*
 
 ### B) KI-Tool-Bewertung „Hebel vs. Hype" (Vorlage — ab jetzt füllen)
 
