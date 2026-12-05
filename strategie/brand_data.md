@@ -75,9 +75,12 @@ Lösung.
 
 1. **Potenzialanalyse (30 Min, kostenlos).** Aufnahme von: Digitalisierungsgrad
    (Papier bis Cloud-Automatisierung), Zielen, den größten Zeitfressern und „hängt an
-   mir"-Stellen, sowie der Datenschutz-Lage (welche Gesundheitsdaten, wo). *Output:*
-   1–3 konkrete Quick-Wins + ehrliche Einschätzung, ob/wo KI lohnt (auch „brauchen Sie
-   nicht").
+   mir"-Stellen, sowie der Datenschutz-Lage (welche Gesundheitsdaten, wo). **Dazu gezielt
+   gefragt:** Nutzt das Team schon private KI-Tools (ChatGPT & Co.), ggf. auch mit
+   Patientendaten? Falls ja, wird das sofort als eigener Quick-Win benannt — Umstieg auf
+   den Geschäftstarif des Tools mit AV-Vertrag, unabhängig von einem größeren Projekt
+   (kein eigener Preis-Baustein, Teil der kostenlosen Analyse). *Output:* 1–3 konkrete
+   Quick-Wins + ehrliche Einschätzung, ob/wo KI lohnt (auch „brauchen Sie nicht").
 2. **Strategie & Roadmap.** Priorisierung jeder Idee nach **Hebel × Aufwand**;
    Datenschutz als Ausgangspunkt (kein US-Cloud-Kippen); realistischer Plan entlang der
    vorhandenen Ressourcen. **Je Prozess die Datenklasse bestimmen** (öffentlich/intern bis
