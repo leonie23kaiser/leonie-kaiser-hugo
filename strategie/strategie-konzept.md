@@ -277,8 +277,54 @@ ist nicht abtretbar. Leonie ist beim Verarbeiten personenbezogener Daten im Auft
 geeignete technische/organisatorische Maßnahmen, keine Lösung auf Datenschutz-Lücken. Sie
 übernimmt **nicht** die Gesamt-Haftung der Praxis. Konsequenzen bei Fehlern: Haftung/
 Schadenersatz für den eigenen Beitrag, im schlimmsten Fall DSGVO-Bußgelder und
-Reputationsschaden. Deshalb: **Berufshaftpflicht** abschließen, im Vertrag Leistungsumfang
-und Haftung klar begrenzen, und Datenschutz nie „mal eben" mitlaufen lassen.
+Reputationsschaden. Deshalb: **Berufshaftpflicht** abschließen (ob diese Gesundheitsdaten
+und KI-Einsatz abdeckt, prüfen — offener Punkt), im Vertrag Leistungsumfang und Haftung
+klar begrenzen, und Datenschutz nie „mal eben" mitlaufen lassen.
+
+### Rechtlicher Rahmen Österreich (Gesundheitsdaten) — was zusätzlich gilt
+
+*Quelle: Angebots-Check „KI für Gesundheitspraxen", Stand 02.12.2026, auf Basis
+Kursunterlagen Termin 11 & 13. Keine Rechtsberatung — Arbeitsgrundlage für Rückfragen
+beim Lehrgang und für die Abstimmung mit der Datenschutzberatung der Praxis.*
+
+Fast jeder Prozess einer kleinen Gesundheitspraxis landet in **Datenklasse 4** („besonders
+schützenswert") — schon die Tatsache, dass jemand Patient:in ist, verrät etwas über die
+Gesundheit. Vier Punkte gelten dadurch stärker als in anderen Branchen:
+
+- **Gesundheitsdaten (Art. 9 DSGVO):** Verarbeitung nur mit Ausnahme nach Art. 9 Abs. 2
+  (meist Behandlungsvertrag oder Einwilligung). **Jeder neue Zweck braucht eine eigene
+  Grundlage** — z. B. alte Patientenmails zum Anlernen eines Assistenten (deshalb nicht
+  Teil des E-Mail-Assistenten, siehe `service-katalog.md`).
+- **Berufsgeheimnis:** Gesundheitsberufe (z. B. Physiotherapeutinnen nach § 36
+  MTD-Gesetz) sind zur Verschwiegenheit verpflichtet; Gesundheitsgeheimnisse sind
+  zusätzlich nach § 121 StGB geschützt. **Das betrifft auch Leonie als Dienstleisterin**,
+  sobald sie beim Einrichten/Warten Zugriff auf Patientendaten hat — zusätzlich zum
+  AV-Vertrag braucht es eine eigene **Verschwiegenheitsvereinbarung**, plus eigene
+  Absicherung (Rechner, Zugänge, 2FA).
+- **Konzernsitz zählt, nicht nur der Server-Standort:** Ein US-Anbieter mit
+  Rechenzentrum in Frankfurt unterliegt trotzdem dem US Cloud Act. „EU-Hosting" allein
+  reicht bei Klasse-4-Daten nicht — der Sitz des Anbieters ist entscheidend (bereits in
+  `service-katalog.md`, „Wo Ihre Daten bleiben", berücksichtigt).
+- **Rollen:** Die Praxis ist Verantwortliche/Betreiberin nach AI Act; Leonie ist
+  Dienstleisterin bzw. Auftragsverarbeiterin, sobald sie Daten sieht — eigener AV-Vertrag
+  zwischen ihr und jeder Praxis.
+
+**Zwei zusätzliche Regeln für Nachsorge/Sichtbarkeit:** Werbe-Mails und -SMS brauchen nach
+**§ 174 TKG 2021** die vorherige Einwilligung (Ausnahmen nur eng für Bestandskunden) —
+betrifft die Nachsorge-/Reaktivierungs-/Bewertungs-Bausteine. Gesundheitsberufe nach
+MTD-Gesetz unterliegen zusätzlich einer **Werbebeschränkung (§ 39 MTD-Gesetz)**.
+
+**Offene Markt-Scope-Frage (noch zu entscheiden):** Die aktuelle Positionierung (Kap. 1)
+ist DACH-weit (AT/DE/CH) formuliert. Die hier zusammengetragene Rechtsgrundlage ist aber
+**rein österreichisch** (MTD-Gesetz, § 121 StGB, § 174 TKG 2021 — in Deutschland gelten
+andere Normen, z. B. § 203 StGB für die Schweigepflicht, BDSG, UWG § 7 für Werbung).
+**Empfehlung:** aktive Kundenakquise zunächst auf Österreich beschränken, dort echte
+Rechts-/Praxistiefe aufbauen (passt zur „Referenzen schlagen Nischen-Rätselraten"-Logik,
+siehe Kap. 1) — Deutschland erst aktiv bewerben, sobald die gleiche Compliance-Hausaufgabe
+für deutsches Recht gemacht ist. Das Zwei-Track-Netzwerk (Track B, Kap. 3) bleibt davon
+unberührt, da dort die Insider-Glaubwürdigkeit zählt, nicht die aktive Werbung. **Noch
+nicht final entschieden** — Leonie wägt das gegen die bisherige DACH-weite
+Markensprache ab.
 
 ---
 
