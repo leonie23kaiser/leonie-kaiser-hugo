@@ -97,7 +97,7 @@ drei unter einer Kategorie ist auch okay.)*
 ### Datenschutz & EU AI Act — **kein eigener Service**, sondern Querschnitt
 Datenschutz ist überall drin, nicht daneben. Platziere es so:
 - in der **Unternehmensbeschreibung** (steht schon drin),
-- als **Satz in jeder Service-Beschreibung** („… datenschutzkonform, EU AI Act & DSGVO"),
+- als **Satz in jeder Service-Beschreibung** („… mit Blick auf Datenschutz, EU AI Act & DSGVO"),
 - optional als **Google-Beitrag** und in **Fragen & Antworten** („Wie steht es um den Datenschutz
   meiner Patientendaten?" → deine Antwort).
 
@@ -126,7 +126,7 @@ Google-Bewertungen sind für lokale *und* KI-Empfehlungen entscheidend.
 ## Fragen & Antworten (Q&A selbst seeden)
 
 Stell dir die vier typischen Zweifel **selbst als Frage** und beantworte sie (das darfst du):
-- „Kostet mich das am Ende mehr Zeit?" → Die Einrichtung übernehme ich, Ihr Team wird eingewiesen.
+- „Kostet mich das am Ende mehr Zeit?" → Die Einrichtung übernehme ich, Ihr Team durchläuft die Schulung „KI sicher im Praxisalltag".
 - „Was ist mit dem Datenschutz meiner Patientendaten?" → Ausgangspunkt jedes Systems, EU-AI-Act/DSGVO.
 - „Gibt es versteckte Folgekosten?" → Transparente Fixpreise, vorab genannt.
 - „Wer betreut das danach?" → Laufende Betreuung, Sie stehen nie allein da.
