@@ -13,8 +13,10 @@ brand_position.md (Haltung), segmente.md (Zielgruppen-Schärfung), silicon-sampl
 
 Digitalisierungs- & KI-Beraterin für kleine, **inhabergeführte Gesundheitspraxen**
 (Wahlarzt / privat / Selbstzahler) — privat bzw. selbst bezahlte Gesundheit, nicht reine
-Hochvolumen-Kassen-Akutmedizin. Zielpraxen: **2–10 (max. ~12) Mitarbeitende**, DACH-Raum
-(AT/DE/CH).
+Hochvolumen-Kassen-Akutmedizin. Zielpraxen: **2–10 (max. ~12) Mitarbeitende**. **Markt-
+Scope: Österreich zuerst** (Entscheidung 2026-12, Kap. 3) — Ausbau nach Deutschland erst
+mit eigener Compliance-Grundlage für deutsches Recht. Track B (Kap. 3) bleibt davon
+unberührt und läuft weiterhin DACH-weit über das warme Branchennetzwerk.
 
 **Marken-/Gewerbe-Fahrplan (aktualisiert 05.12.2026, Änderungsauftrag nach dem
 Live-Event):** Bis 14.12.2026 Handelsgewerbe (historisch, zur aktuellen Bezeichnung nicht
@@ -314,17 +316,15 @@ Gesundheit. Vier Punkte gelten dadurch stärker als in anderen Branchen:
 betrifft die Nachsorge-/Reaktivierungs-/Bewertungs-Bausteine. Gesundheitsberufe nach
 MTD-Gesetz unterliegen zusätzlich einer **Werbebeschränkung (§ 39 MTD-Gesetz)**.
 
-**Offene Markt-Scope-Frage (noch zu entscheiden):** Die aktuelle Positionierung (Kap. 1)
-ist DACH-weit (AT/DE/CH) formuliert. Die hier zusammengetragene Rechtsgrundlage ist aber
-**rein österreichisch** (MTD-Gesetz, § 121 StGB, § 174 TKG 2021 — in Deutschland gelten
-andere Normen, z. B. § 203 StGB für die Schweigepflicht, BDSG, UWG § 7 für Werbung).
-**Empfehlung:** aktive Kundenakquise zunächst auf Österreich beschränken, dort echte
-Rechts-/Praxistiefe aufbauen (passt zur „Referenzen schlagen Nischen-Rätselraten"-Logik,
-siehe Kap. 1) — Deutschland erst aktiv bewerben, sobald die gleiche Compliance-Hausaufgabe
-für deutsches Recht gemacht ist. Das Zwei-Track-Netzwerk (Track B, Kap. 3) bleibt davon
-unberührt, da dort die Insider-Glaubwürdigkeit zählt, nicht die aktive Werbung. **Noch
-nicht final entschieden** — Leonie wägt das gegen die bisherige DACH-weite
-Markensprache ab.
+**Markt-Scope: Österreich zuerst (entschieden 2026-12).** Die aktuelle Rechtsgrundlage
+hier ist **rein österreichisch** (MTD-Gesetz, § 121 StGB, § 174 TKG 2021 — in Deutschland
+gelten andere Normen, z. B. § 203 StGB für die Schweigepflicht, BDSG, UWG § 7 für
+Werbung). Deshalb: **aktive Kundenakquise (Track A) zunächst nur in Österreich**, dort
+echte Rechts-/Praxistiefe aufbauen (passt zur „Referenzen schlagen
+Nischen-Rätselraten"-Logik, siehe Kap. 1) — Deutschland erst aktiv bewerben, sobald die
+gleiche Compliance-Hausaufgabe für deutsches Recht gemacht ist. Das Zwei-Track-Netzwerk
+(Track B, Kap. 3) bleibt davon unberührt und läuft weiterhin DACH-weit, da dort die
+Insider-Glaubwürdigkeit über das persönliche Netzwerk zählt, nicht aktive Werbung.
 
 ---
 
@@ -355,16 +355,17 @@ neutrale Begriffe sind barrierefrei (Screenreader), amtlich unkritisch und zeitl
 
 ### SEO-Regel: kein „Wien"
 In SEO-Metadaten und Marketing-Texten **kein „Wien"** (Leonie ist aus Niederösterreich,
-Nische ist DACH-weit). Stattdessen „Niederösterreich" bzw. „Österreich/DACH".
-Ausnahme: rechtliche Pflichtangaben (Impressum WKÖ-Bezirk Wiener Neustadt,
-Datenschutzbehörde-Adresse) bleiben korrekt.
+Nische ist Österreich-weit — Markt-Scope seit 2026-12, Kap. 3). Stattdessen
+„Niederösterreich" bzw. „Österreich". Ausnahme: rechtliche Pflichtangaben (Impressum
+WKÖ-Bezirk Wiener Neustadt, Datenschutzbehörde-Adresse) bleiben korrekt.
 
 **Zweiter Grund für die Regel:** Leonie arbeitet remote und ist nicht durchgehend in
 Österreich — eine Stadt zu nennen würde „vor Ort" suggerieren. Statt eines Orts explizit
-**„ortsunabhängig / remote, DACH-weit"** positionieren. Ausnahme: strukturierte,
+**„ortsunabhängig / remote, Österreich-weit"** positionieren. Ausnahme: strukturierte,
 nicht-prosaische Profilfelder wie das Google-Business-Profile-Servicegebiet, wo Google
 ein reales Gebiet verlangt (das ist ein Datenfeld, kein Marketing-Fließtext, und
-bedeutet dort nicht „vor Ort").
+bedeutet dort nicht „vor Ort"). Track B (Pharma-/Gesundheits-KMU, Kap. 3) bleibt
+DACH-weit — die Regel gilt für die **aktive** Praxis-Vermarktung (Track A).
 
 ### Ehrlichkeits-Regel: keine erfundenen Beweise
 Kein Fake-Social-Proof — weder als Text noch als strukturierte Daten (Schema.org).
@@ -502,9 +503,13 @@ anonymisiert) als Case zu zeigen.
 ### Phase 1 — Tag 1–14: Zielliste & Vorbereitung
 - Zielliste: **10–15 Praxen**, Schwerpunkt Tier 1 (Physio, privatärztliche Gesundheitszentren), Praxen mit
   **einer Inhaberin/einem Inhaber** bevorzugt (kurze Entscheidungswege) — primär aus dem
-  eigenen Netzwerk, sonst DACH-weit remote (kein Wien-/Vor-Ort-Fokus, siehe Kap. 4 SEO-Regel).
+  eigenen Netzwerk, sonst Österreich-weit remote (kein Wien-/Vor-Ort-Fokus, siehe Kap. 4
+  SEO-Regel; Markt-Scope Österreich zuerst, Kap. 3).
 - Pilot-Umfang grob festlegen (welcher Leistungsbereich mit 2–3 zusammenhängenden
-  Automatisierungen realistisch in 2–4 Wochen einzurichten ist).
+  Automatisierungen realistisch in 2–4 Wochen einzurichten ist — **„Notizen
+  strukturieren" nicht als ersten Pilot wählen**: höheres Risiko bei Behandlungsnotizen,
+  laut Angebots-Check erst ab Phase 2. Guter erster Pilot: Termine & Anfragen oder
+  Vorlagen-Bibliothek/Praxis-Handbuch, Datenklasse niedrig bis mittel).
 - **Datenschutz-Mappe vorbereiten** (AV-Verträge, EU-Hosting-Nachweis, EU-AI-Act-Einstufung)
   — das ist bei Compliance-first-Positionierung das zentrale Vertrauensmittel und muss vom
   ersten Gespräch an belegbar sein, nicht nur behauptet.
