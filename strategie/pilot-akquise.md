@@ -21,7 +21,7 @@ Brand Voice: Sie-Form, ruhig, kein Hype.*
 
 ## Das Pilot-Angebot (was Sie anbieten)
 
-Eine kompakte KI-Potenzialanalyse **plus 2–3 zusammenhängende, fertig eingerichtete
+Eine kompakte Potenzialanalyse **plus 2–3 zusammenhängende, fertig eingerichtete
 Automatisierungen in einem Themenfeld** (z. B. die gesamte Termin-Journey: Buchung,
 Erinnerung, Lückenfüllung, Recall — oder Erstanamnese + Dokumentations-Vorlage +
 Nachsorge) — kostenfrei oder stark vergünstigt. Im Gegenzug: ehrliches Feedback, ein

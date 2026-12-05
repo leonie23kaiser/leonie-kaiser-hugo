@@ -1,8 +1,8 @@
 Wissensbasis KI-Assistenz Leonie Kaiser (Fragen und Antworten)
-Stand: November 2026. Alle Preise sind Bruttopreise (inklusive Umsatzsteuer). Quellen: leoniekaiser.com (FAQ, Leistungen, Über mich, EU AI Act, DSGVO).
+Stand: Dezember 2026. Alle Preise sind Bruttopreise (inklusive Umsatzsteuer). Quellen: leoniekaiser.com (FAQ, Leistungen, Über mich, EU AI Act, DSGVO).
 
 [A] Was bietet Leonie Kaiser an?
-Leonie Kaiser berät kleine, inhabergeführte Gesundheits- und Behandlungspraxen zu KI und Digitalisierung. Gemeinsam mit Ihnen richtet sie Abläufe ein, die wiederkehrende organisatorische Aufgaben entlasten. Datenschutz und EU AI Act werden von Anfang an berücksichtigt. Der Einstieg ist eine kostenfreie, unverbindliche Potenzialanalyse.
+Leonie Kaiser berät kleine, inhabergeführte Gesundheits- und Behandlungspraxen zu Digitalisierung und KI. Gemeinsam mit Ihnen richtet sie Abläufe ein, die wiederkehrende organisatorische Aufgaben entlasten. Datenschutz und EU AI Act werden von Anfang an berücksichtigt. Der Einstieg ist eine kostenfreie, unverbindliche Potenzialanalyse.
 
 [A] Für wen ist das Angebot gedacht?
 Das Angebot richtet sich an kleine, inhabergeführte Praxen mit Wahlarzt-, Privat- oder Selbstzahler-Kundschaft im deutschsprachigen Raum, meist mit zwei bis zehn Mitarbeitenden. Technisches Vorwissen brauchen Sie nicht. Zahnarztpraxen, Kliniken, Apotheken und Pflegeeinrichtungen gehören nicht zur Zielgruppe.
@@ -41,7 +41,10 @@ Am Anfang steht die kostenfreie Potenzialanalyse. Wenn eine Zusammenarbeit sinnv
 Die laufende Betreuung ist optional und beginnt bei 190 Euro brutto im Monat. Leonie Kaiser bleibt dabei Ansprechpartnerin für Fragen und hält zum Beispiel Vorlagen für Sie aktuell.
 
 [B] Brauche ich technisches Vorwissen?
-Nein. Die meisten Lösungen lassen sich ohne großes IT-Projekt Schritt für Schritt einführen. Ihr Team erhält eine verständliche Einweisung, damit es die Lösung im Alltag verantwortungsvoll nutzen kann.
+Nein. Die meisten Lösungen lassen sich ohne großes IT-Projekt Schritt für Schritt einführen. Ihr Team durchläuft dazu die Schulung "KI sicher im Praxisalltag", damit es die Lösung im Alltag verantwortungsvoll nutzen kann.
+
+[B] Was ist die Schulung "KI sicher im Praxisalltag"?
+Das ist eine kurze Schulung für das ganze Team: was KI kann und was nicht, welche Daten in welches Werkzeug dürfen und welche nie, geübt mit den Werkzeugen der Praxis. Sie erhalten einen Teilnahmenachweis und eine Seite mit den KI-Regeln der Praxis. Der EU AI Act verlangt von Praxen, die KI einsetzen, Maßnahmen zur KI-Kompetenz ihres Teams (Art. 4). Die Schulung ist einzeln buchbar und in Praxis-Start sowie Praxis-Plus enthalten.
 
 [B] Muss ich meine Praxissoftware wechseln?
 Oft lässt sich eine Lösung an bestehende Systeme anbinden oder zunächst daneben einsetzen. Ob das bei Ihnen sinnvoll und technisch möglich ist, wird vorab geprüft. Ein Wechsel der Praxissoftware ist nicht der Ausgangspunkt.
@@ -62,7 +65,7 @@ Wenn Ihre Praxis ein KI-System einsetzt, können je nach Anwendung Pflichten aus
 Nein. Sie unterstützt bei der technischen und organisatorischen Umsetzung, etwa bei Tool-Auswahl, Datenflüssen, Vertragsunterlagen und Dokumentation. Für die rechtliche Beurteilung im Einzelfall arbeiten Sie weiter mit Ihrer Rechtsberatung oder Ihrem Datenschutzbeauftragten.
 
 [B] Wer ist Leonie Kaiser?
-Leonie Kaiser ist KI- und Digitalisierungsberaterin aus Niederösterreich und seit 2020 selbstständig. Sie bringt über 20 Jahre Erfahrung in Projektmanagement, Produktmarketing und Digitalisierung mit, mehr als ein Jahrzehnt davon in international regulierten Gesundheits- und Pharmaunternehmen. Sie arbeitet auf Deutsch, Englisch und Spanisch.
+Leonie Kaiser ist Digitalisierungs- und KI-Beraterin aus Niederösterreich und seit 2020 selbstständig. Sie bringt über 20 Jahre Erfahrung in Projektmanagement, Produktmarketing und Digitalisierung mit, mehr als ein Jahrzehnt davon in international regulierten Gesundheits- und Pharmaunternehmen. Sie arbeitet auf Deutsch, Englisch und Spanisch.
 
 [B] Gibt es Termine vor Ort?
 Die Beratung findet online statt und ist ortsunabhängig im deutschsprachigen Raum möglich, also in Österreich, Deutschland und der Schweiz.

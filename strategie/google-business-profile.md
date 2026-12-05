@@ -5,57 +5,68 @@ es eingeloggt in Google (business.google.com bzw. direkt in der Google-Suche). W
 Das Profil ist eine **starke Quelle für lokale *und* KI-Empfehlungen** — genau der Citation-Hebel
 aus dem `audits.md` (Teil 2, Citation-Magnet).*
 
+> **Hinweis 05.12.2026:** Diese Datei ist älter als der tatsächliche GBP-Umbau vom 14.10.2026
+> (Name, Servicegebiet, Öffnungszeiten wurden seitdem live bereits angepasst). Nur die beiden
+> im Änderungsauftrag genannten Punkte (Hauptkategorie, Beschreibung) wurden hier
+> nachgezogen — der Rest der Datei braucht bei Gelegenheit einen vollen Abgleich gegen das
+> tatsächliche Live-Profil.
+
 ## Dein aktuelles Profil — IST → SOLL (priorisiert)
 
-**Schon gut:** Kategorie „Unternehmensberater" passt · Einzugsgebiet (Wien + Niederösterreich)
-sauber gesetzt · Öffnungszeiten, Website und Telefon vorhanden.
+**Schon gut:** Einzugsgebiet (Wien + Niederösterreich) sauber gesetzt · Öffnungszeiten,
+Website und Telefon vorhanden.
 
-1. **Beschreibung ersetzen — größter Hebel.**
+1. **Hauptkategorie ändern (05.12.2026, Änderungsauftrag Kap. 3).** „Unternehmensberater"
+   passt ab 15.12.2026 nicht mehr zum Gewerbe (freies IT-Gewerbe, kein Wechsel zur
+   Unternehmensberatung). Durch eine passende IT-/Computer-Kategorie ersetzen, z. B.
+   „Computerberater" / „IT-Dienstleister" (je nachdem, was Google in deiner Region anbietet).
+2. **Beschreibung ersetzen — größter Hebel.**
    *IST:* „KI & Business Consulting für kleine Dienstleistungsunternehmen in Österreich …"
    (generisch, alte Zielgruppe). → *SOLL:* die neue Beschreibung unten (Nische + Haltung).
-2. **Leistungen hinzufügen — fehlen komplett.** Die 5 Services unten als „Services" eintragen.
-3. **Sekundäre Kategorien ergänzen:** „Marketingberater", „IT-Berater"/„Softwareberatung".
-4. **Foto + Logo hochladen** (hast du) — Profilfoto + Logo.
-5. **Bewertungen einholen** — einwilligende Alt-/Pilot-Kund:innen um eine Google-Rezension
+3. **Leistungen hinzufügen — fehlen komplett.** Die 5 Services unten als „Services" eintragen.
+4. **Sekundäre Kategorien ergänzen:** passend zur neuen Hauptkategorie, z. B. „Softwareberatung",
+   „Beratungsdienst".
+5. **Foto + Logo hochladen** (hast du) — Profilfoto + Logo.
+6. **Bewertungen einholen** — einwilligende Alt-/Pilot-Kund:innen um eine Google-Rezension
    bitten. Stärkster Ranking- und Vertrauens-Hebel.
-6. **Social-Profil ergänzen:** LinkedIn verlinken („Profile in sozialen Netzwerken").
-7. **Beiträge starten + Q&A selbst seeden** (siehe unten).
-8. **Buchung:** Calendly-Link der Potenzialanalyse hinterlegen.
-9. **Name — niedrige Priorität, aber Vorsicht:** „Leonie Kaiser KI-Beratung" ist grenzwertig
-   (Keyword im Namen). Kein Notfall — aber **mach es nicht schlimmer**. Sauber wäre dein echter
-   Brand „Leonie Kaiser · KI & Digitalisierung". Achtung: Namensänderung kann eine erneute
-   Google-Verifizierung auslösen — nur ändern, wenn dir das den Aufwand wert ist.
+7. **Social-Profil ergänzen:** LinkedIn verlinken („Profile in sozialen Netzwerken").
+8. **Beiträge starten + Q&A selbst seeden** (siehe unten).
+9. **Buchung:** Calendly-Link der Potenzialanalyse hinterlegen.
+10. **Name — niedrige Priorität, aber Vorsicht:** „Leonie Kaiser KI-Beratung" ist grenzwertig
+    (Keyword im Namen). Kein Notfall — aber **mach es nicht schlimmer**. Sauber wäre dein echter
+    Brand „Leonie Kaiser · Digitalisierung & KI". Achtung: Namensänderung kann eine erneute
+    Google-Verifizierung auslösen — nur ändern, wenn dir das den Aufwand wert ist.
 
 ---
 
 ## ⚠️ Zur Namens-Regel allgemein
 
-**Nur deinen echten Firmennamen verwenden** — z. B. „Leonie Kaiser" oder „Leonie Kaiser · KI &
-Digitalisierung". **Keine Keywords in den Namen stopfen** (nicht „Leonie Kaiser KI-Beratung
-für Praxen Wien"). Google verbietet das und **sperrt** Profile dafür. Keywords gehören in
-Beschreibung und Leistungen, nie in den Namen.
+**Nur deinen echten Firmennamen verwenden** — z. B. „Leonie Kaiser" oder „Leonie Kaiser ·
+Digitalisierung & KI". **Keine Keywords in den Namen stopfen** (nicht „Leonie Kaiser
+KI-Beratung für Praxen Wien"). Google verbietet das und **sperrt** Profile dafür. Keywords
+gehören in Beschreibung und Leistungen, nie in den Namen.
 
 ## Kategorien (der wichtigste Ranking-Hebel)
 
-- **Primär:** „Unternehmensberater". *(Nächstliegende passende Kategorie — eine reine
-  „KI-Beratung" gibt es nicht.)*
-- **Sekundär (2–3 wählen, was verfügbar ist):** „Marketingberater", „IT-Berater" /
-  „Softwareberatung", „Beratungsdienst".
+- **Primär (geändert 05.12.2026):** eine passende IT-/Computer-Kategorie, z. B.
+  „Computerberater" / „IT-Dienstleister" — „Unternehmensberater" passt ab 15.12.2026 nicht
+  mehr zum Gewerbe.
+- **Sekundär (2–3 wählen, was verfügbar ist):** „Softwareberatung", „Beratungsdienst".
 
 ## Beschreibung (fertig zum Einfügen, ~500 Zeichen)
 
-> Ich richte kleinen Privatpraxen in Gesundheit & Wohlbefinden datenschutzkonforme,
-> automatisierte Abläufe ein – Termine, Aufnahme und wiederkehrende Verwaltung laufen
-> zuverlässiger. Das schafft mehr Zeit fürs Kerngeschäft und ein reibungsloses Kundenerlebnis.
-> Erst die Prozesse, dann das Tool – und ein ehrliches Nein, wenn Sie keine KI brauchen.
-> Datenschutz (EU AI Act, DSGVO) ist der Ausgangspunkt. Über 20 Jahre im regulierten
-> Gesundheitsumfeld. Kostenfreie KI-Potenzialanalyse – Niederösterreich und Österreich/DACH.
+> Ich richte kleinen Privatpraxen in Gesundheit & Wohlbefinden automatisierte Abläufe ein,
+> mit Blick auf Datenschutz von Anfang an – Termine, Aufnahme und wiederkehrende Verwaltung
+> laufen zuverlässiger. Das schafft mehr Zeit fürs Kerngeschäft und ein reibungsloses
+> Kundenerlebnis. Erst die Prozesse, dann das Tool – und ein ehrliches Nein, wenn Sie keine
+> KI brauchen. Über 20 Jahre im regulierten Gesundheitsumfeld. Digitalisierung & KI,
+> kostenfreie Potenzialanalyse – Niederösterreich und Österreich/DACH.
 
-*(Kürzere Variante ~350 Zeichen, falls gewünscht: „Datenschutzkonforme Automatisierung für
-kleine Privatpraxen in Gesundheit & Wohlbefinden: Termine, Aufnahme und Verwaltung laufen
-zuverlässiger – mehr Zeit fürs Kerngeschäft, ein reibungsloses Kundenerlebnis. Erst die Prozesse,
-dann das Tool. Datenschutz (EU AI Act, DSGVO) von Anfang an. Kostenfreie KI-Potenzialanalyse,
-Niederösterreich und Österreich/DACH.")*
+*(Kürzere Variante ~350 Zeichen, falls gewünscht: „Digitalisierung & KI für kleine
+Privatpraxen in Gesundheit & Wohlbefinden: Termine, Aufnahme und Verwaltung laufen
+zuverlässiger, mit Blick auf Datenschutz von Anfang an – mehr Zeit fürs Kerngeschäft, ein
+reibungsloses Kundenerlebnis. Erst die Prozesse, dann das Tool. Kostenfreie
+Potenzialanalyse, Niederösterreich und Österreich/DACH.")*
 
 > **Nische-Regel (offiziell vs. erweitert):** In den offiziellen Profil-Texten nur
 > **„Praxen in Gesundheit & Wohlbefinden"**. **Ästhetik** ist eine **erweiterte Zielgruppe** — die
@@ -66,20 +77,21 @@ Niederösterreich und Österreich/DACH.")*
 In Google gehört jede Leistung unter eine **Kategorie** (die „Produktkategorie", nach der
 Google fragt). Vorschlag:
 
-**Kategorie „Unternehmensberater" (deine Primär-Kategorie):**
-- **KI-Potenzialanalyse für Ihre Praxis** — *30 Min, online, kostenfrei. Wir schauen, wo im
-  Praxisalltag Zeit verloren geht und wo KI wirklich hilft — datenschutzkonform. Ehrliche
-  Einschätzung, auch wenn sich etwas nicht lohnt.*
+**Deine neue Primär-Kategorie (IT-/Computer-Kategorie):**
+- **Potenzialanalyse für Ihre Praxis** — *30 Min, online, kostenfrei. Wir schauen, wo im
+  Praxisalltag Zeit verloren geht und wo KI wirklich hilft, mit Blick auf Datenschutz von
+  Anfang an. Ehrliche Einschätzung, auch wenn sich etwas nicht lohnt.*
 - **Laufende Betreuung** — *Monatlich. Ihre Systeme wachsen mit, ich bleibe Ihr Ansprechpartner —
   niemand steht nach dem Projekt allein da.*
 
-**Kategorie „IT-Berater" / „Softwareberatung" (als Sekundär-Kategorie hinzufügen):**
+**Kategorie „Softwareberatung" (als Sekundär-Kategorie hinzufügen):**
 - **Praxis-Automatisierung** — *Aufbau-Projekt: Analyse → Roadmap → fertige Umsetzung der ersten
-  Abläufe (Termine, Aufnahme, Nachfassen). Ich richte für Sie ein, Ihr Team wird eingewiesen. EU AI Act &
-  DSGVO von Anfang an.*
+  Abläufe (Termine, Aufnahme, Nachfassen). Ich richte für Sie ein, Ihr Team durchläuft die
+  Schulung „KI sicher im Praxisalltag". Mit Blick auf EU AI Act & DSGVO von Anfang an.*
 
-*(Falls du „IT-Berater" nicht als Kategorie anlegen willst, kannst du Praxis-Automatisierung auch
-unter „Unternehmensberater" führen — alle drei unter der Primär-Kategorie ist auch okay.)*
+*(Falls du „Softwareberatung" nicht als Kategorie anlegen willst, kannst du
+Praxis-Automatisierung auch unter der neuen IT-/Computer-Primär-Kategorie führen — alle
+drei unter einer Kategorie ist auch okay.)*
 
 ### Datenschutz & EU AI Act — **kein eigener Service**, sondern Querschnitt
 Datenschutz ist überall drin, nicht daneben. Platziere es so:

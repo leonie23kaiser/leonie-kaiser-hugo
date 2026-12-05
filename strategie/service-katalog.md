@@ -1,4 +1,4 @@
-# Service-Katalog, Retainer-Abdeckung & Beispiel-Szenarien
+# Service-Katalog, Betreuungs-Abdeckung & Beispiel-Szenarien
 
 *An die freigegebenen Website-Texte angeglichen (Stand 2026-07-17). Vier Leistungsbereiche
 + technisch-rechtliche Basis als Querschnitt. Brand Voice: `AGENTS.md` (Sie-Form, sachlich,
@@ -29,6 +29,9 @@ ans Telefon muss.
   Dringlichkeit ein (direkt beantwortbar / Klärungsbedarf / dringend) und legt einen
   Antwortentwurf in der Tonalität der Praxis bereit, den sie nur noch prüft und freigibt.
   Angelernt auf den Anfragen der letzten zwölf Monate.
+
+*(Telefonassistent/Voicebot bewusst nicht im Angebot — im Gesundheitsbereich zu heikel,
+Entscheidung 05.12.2026, Änderungsauftrag Punkt 2.3.)*
 
 ### 2 · Dokumentation & Wissen — *löst: Dokumentation nach Feierabend, „alles hängt an der Leitung"*
 Kaum noch Papierkram nach Feierabend, einheitliche Dokumentation, leichtere Vertretung und
@@ -67,6 +70,22 @@ rechtlich abgesichert ist.
 - **EU-AI-Act-Einstufung & DSGVO-konforme Datenflüsse** — jedes Tool wird vor dem Einsatz
   eingestuft; Auftragsverarbeitungsverträge mit allen Werkzeugen; eine feste Ansprechpartnerin
   für Datenschutz-Fragen.
+- **Wo Ihre Daten bleiben:** je Ablauf entschieden — für allgemeine Texte und Vorlagen eine
+  KI-Plattform mit Sitz und Servern in Europa; für Abläufe mit Patientendaten ein Modell, das
+  in Europa betrieben wird, oder eine lokale Lösung in der Praxis. Entscheidend ist dabei nicht
+  nur, wo der Server steht, sondern auch, wo der Anbieter seinen Sitz hat. (Keine Anbieternamen
+  im Außenauftritt, keine Demo erwähnen, solange es keine gibt — Stand 05.12.2026.)
+
+### Schulung: „KI sicher im Praxisalltag"
+Eine kurze Schulung für das ganze Team (2–3 Stunden, vor Ort oder online): was KI kann und was
+nicht, welche Daten in welches Werkzeug dürfen und welche nie, geübt mit den Werkzeugen der
+Praxis. Inhalt: Grundlagen, Datenampel der Praxis, Üben mit dem Praxis-Werkzeug, Kennzeichnung
+(Chatbot, KI-Bilder), Fragen. Ergebnis: Teilnahmeliste (wer, wann, was), KI-Regeln auf einer
+Seite, Kurz-Handout. Auffrischung einmal jährlich als Teil der laufenden Betreuung. Adressiert
+die EU-AI-Act-Pflicht zu Maßnahmen zur KI-Kompetenz des Teams (Art. 4). Einzeln buchbar (Preis
+auf Anfrage, siehe `strategie-konzept.md` Kap. 6) und in Praxis-Start sowie Praxis-Plus
+enthalten. **Nicht schreiben:** „Pflichtschulung", „Zertifikat für Ihr Team" oder
+„vorgeschrieben" — Art. 4 verlangt Maßnahmen, kein bestimmtes Niveau und kein Zertifikat.
 
 ---
 
@@ -104,6 +123,8 @@ Bedarf verweise ich an passende Spezialistinnen und Spezialisten.*
 - **Recruiting / HR-Beratung.**
 - **Allgemeiner IT-Support** (Hardware, Drucker, WLAN, Netzwerk) außerhalb der eingerichteten
   Automatisierung.
+- **Telefonassistent (Voicebot)** — im Gesundheitsbereich zu heikel, auch keine Demo
+  (Entscheidung 05.12.2026, Änderungsauftrag Punkt 2.3).
 
 ---
 
