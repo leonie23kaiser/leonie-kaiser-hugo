@@ -49,7 +49,7 @@ Das Kuriose daran: Meist fehlt es gar nicht an Informationen. Termine, Behandlun
 <figure class="float-right">
   <picture>
     <source srcset="/images/Bild-2.webp" type="image/webp">
-    <img src="/images/Bild-2.png" alt="Leonie Kaiser, Gründerin von Leonie Kaiser KI &amp; Digitalisierung, im Porträt" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:var(--r-xl);display:block">
+    <img src="/images/Bild-2.png" alt="Leonie Kaiser, Gründerin von Leonie Kaiser Digitalisierung &amp; KI, im Porträt" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:var(--r-xl);display:block">
   </picture>
 </figure>
 

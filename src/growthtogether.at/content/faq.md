@@ -1,6 +1,6 @@
 ---
-title: "FAQ – Häufige Fragen | Leonie Kaiser KI & Digitalisierung"
-description: "Antworten zu KI-Strategie, Kosten, EU AI Act und DSGVO. Leonie Kaiser, KI & Digitalisierung für kleine Privatpraxen in Gesundheit & Wohlbefinden."
+title: "FAQ – Häufige Fragen | Leonie Kaiser Digitalisierung & KI"
+description: "Antworten zu KI-Strategie, Kosten, EU AI Act und DSGVO. Leonie Kaiser, Digitalisierung & KI für kleine Privatpraxen in Gesundheit & Wohlbefinden."
 type: "faq"
 url: "/faq/"
 # WICHTIG: Diese faqs-Liste speist ausschliesslich das Schema.org-FAQPage-JSON-LD.
@@ -30,6 +30,9 @@ faqs:
     a: "Für mich bedeutet datenschutzbewusst arbeiten: Vor dem Einsatz klären wir, welche Daten verarbeitet werden, wo und durch wen sie verarbeitet werden, welche Zugriffsrechte und Schutzmaßnahmen nötig sind und ob eine lokale oder geeignete europäische Cloud-Lösung zum Ablauf passt. Wenn ein Anbieter personenbezogene Daten im Auftrag verarbeitet, prüfen wir die erforderlichen vertraglichen Regelungen. Bei rechtlichen Spezialfragen wird geeignete Fachberatung einbezogen."
     cat: "compliance"
   - q: "Brauche ich technisches Vorwissen für die Umsetzung?"
-    a: "Nein. Die meisten Lösungen lassen sich ohne großes IT-Projekt schrittweise einführen. Ich begleite die Einrichtung des vereinbarten Ablaufs und die erste Anwendung im Team. Ihr Team erhält eine verständliche Einweisung, damit es die Lösung im Alltag verantwortungsvoll nutzen kann."
+    a: "Nein. Die meisten Lösungen lassen sich ohne großes IT-Projekt schrittweise einführen. Ich begleite die Einrichtung des vereinbarten Ablaufs und die erste Anwendung im Team. Ihr Team durchläuft dazu die Schulung „KI sicher im Praxisalltag“, damit es die Lösung im Alltag verantwortungsvoll nutzen kann."
     cat: "tools"
+  - q: "Was ist die Schulung „KI sicher im Praxisalltag“?"
+    a: "Eine kurze Schulung für Ihr ganzes Team: was KI kann und was nicht, welche Daten in welches Werkzeug dürfen und welche nie, geübt mit den Werkzeugen Ihrer Praxis. Sie erhalten einen Teilnahmenachweis und eine Seite mit Ihren KI-Regeln. Der EU AI Act verlangt von Praxen, die KI einsetzen, Maßnahmen zur KI-Kompetenz ihres Teams (Art. 4). Die Schulung ist einzeln buchbar und in Praxis-Start sowie Praxis-Plus enthalten."
+    cat: "compliance"
 ---
