@@ -52,6 +52,10 @@ Der Kontakt bleibt bestehen, ohne extra Aufwand. Mehr Folgetermine, planbarere A
 - **Bewertungs- und Empfehlungsanfragen** automatisch nach dem Termin — einer der stärksten
   Hebel für neue Anfragen.
 
+*(Läuft per E-Mail mit vorheriger Einwilligung, nicht über WhatsApp — Werbe-Einwilligung
+§ 174 TKG 2021, Werbebeschränkung § 39 MTD-Gesetz beachten. Quelle: Angebots-Check „KI für
+Gesundheitspraxen", Stand 02.12.2026.)*
+
 ### 4 · Sichtbarkeit — *Inhalte, die nach Ihnen klingen*
 Werkzeuge zum Selbst-Befüllen. Kein laufender Redaktionsservice, sondern Vorlagen, die die
 Vorbereitung abnehmen.
@@ -96,6 +100,8 @@ enthalten. **Nicht schreiben:** „Pflichtschulung", „Zertifikat für Ihr Team
 
 *Optional, monatlich (ab ~190 €/Monat). Von Anfang an als Vertrauens-Anker angeboten — die
 Antwort auf „Wer betreut das danach?".*
+- **Betriebs- und Übergabehandbuch** — bei Projektabschluss übergeben: Zugänge,
+  Notfallablauf, Kosten, Ausstiegsweg. Wird in der Betreuung aktuell gehalten.
 - **Monatlicher Check-in:** Was läuft, was hakt, wo entsteht neuer Aufwand?
 - **Laufende Optimierung** bestehender Automatisierungen.
 - **Neue Bausteine** im vereinbarten Rahmen — die Systeme wachsen mit.
