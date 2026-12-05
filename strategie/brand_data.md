@@ -73,7 +73,7 @@ die Silicon-Sampling-Wahl von Physio als Tier-1-Segment mit echten Zahlen.
 Grundprinzip: **Erst der Prozess, dann das Tool.** KI ist der Verstärker, nicht die
 Lösung.
 
-1. **KI-Potenzialanalyse (30 Min, kostenlos).** Aufnahme von: Digitalisierungsgrad
+1. **Potenzialanalyse (30 Min, kostenlos).** Aufnahme von: Digitalisierungsgrad
    (Papier bis Cloud-Automatisierung), Zielen, den größten Zeitfressern und „hängt an
    mir"-Stellen, sowie der Datenschutz-Lage (welche Gesundheitsdaten, wo). *Output:*
    1–3 konkrete Quick-Wins + ehrliche Einschätzung, ob/wo KI lohnt (auch „brauchen Sie

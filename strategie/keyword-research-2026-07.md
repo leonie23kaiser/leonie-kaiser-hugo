@@ -187,11 +187,13 @@ automatisieren · mitgliedschaft erinnerung praxis automatisch · kundenbindung 
 mehraufwand praxis · nachsorge fällt hinten runter lösung · stammkundschaft praxis halten ki
 
 **Termine, Warteliste, Erstanfragen:** warteliste automatisch nachbesetzen praxis ·
-chat-assistent erstanfragen praxis website · telefonassistent praxis außerhalb
-öffnungszeiten · selbstbuchungslink praxis einrichten · terminausfälle reduzieren praxis ·
-rezeption entlasten telefon praxis · faq automatisiert beantworten praxis · anfragen per
-whatsapp automatisieren praxis · terminlücken automatisch füllen · erstanfrage ohne
-medizinische auskunft automatisieren
+chat-assistent erstanfragen praxis website · selbstbuchungslink praxis einrichten ·
+terminausfälle reduzieren praxis · rezeption entlasten telefon praxis · faq automatisiert
+beantworten praxis · anfragen per whatsapp automatisieren praxis · terminlücken automatisch
+füllen · erstanfrage ohne medizinische auskunft automatisieren
+
+*(„telefonassistent praxis außerhalb öffnungszeiten" am 05.12.2026 entfernt — Telefonassistent/
+Voicebot nicht mehr im Angebot, siehe Änderungsauftrag Punkt 2.3.)*
 
 **Abrechnung & Verwaltung:** kassenabrechnung automatisieren praxis · abrechnung praxis zeit
 sparen · verwaltungsaufgaben delegieren ohne personal · rechnungsstellung praxis

@@ -1,4 +1,4 @@
-# Strategisches Konzept — Leonie Kaiser · KI & Digitalisierung
+# Strategisches Konzept — Leonie Kaiser · Digitalisierung & KI
 
 *Internes Arbeitsdokument. Konsolidiert aus AGENTS.md (Brand Voice, kanonisch),
 brand_position.md (Haltung), segmente.md (Zielgruppen-Schärfung), silicon-sampling.md
@@ -11,16 +11,20 @@ brand_position.md (Haltung), segmente.md (Zielgruppen-Schärfung), silicon-sampl
 
 ## 1. Kurzfassung
 
-KI- & Digitalisierungs-Expertin für kleine, **inhabergeführte Gesundheitspraxen**
+Digitalisierungs- & KI-Beraterin für kleine, **inhabergeführte Gesundheitspraxen**
 (Wahlarzt / privat / Selbstzahler) — privat bzw. selbst bezahlte Gesundheit, nicht reine
 Hochvolumen-Kassen-Akutmedizin. Zielpraxen: **2–10 (max. ~12) Mitarbeitende**, DACH-Raum
 (AT/DE/CH).
 
-**Marken-/Gewerbe-Fahrplan:** aktuell freies Gewerbe „KI & Digitalisierung" (Bezeichnung
-„KI- & Digitalisierungs-Expertin"). **Ab November 2026** geplanter Wechsel der Sparte auf
-**Unternehmensberatung** → ab dann Bezeichnung **„KI & Business Consultant"**. Bis dahin
-bewusst kein „Consulting/Beratung" im Marken-Auftritt (Unternehmensberatung ist ein
-reglementiertes Gewerbe).
+**Marken-/Gewerbe-Fahrplan (aktualisiert 05.12.2026, Änderungsauftrag nach dem
+Live-Event):** Bis 14.12.2026 Handelsgewerbe (historisch, zur aktuellen Bezeichnung nicht
+mehr passend). **Ab 15.12.2026** freies Gewerbe „Dienstleistungen in der automatischen
+Datenverarbeitung und Informationstechnik" (Sparte Information und Consulting, Fachgruppe
+Unternehmensberatung, Buchhaltung und Informationstechnologie/UBIT). Bezeichnung ab dann
+**„Digitalisierung & KI"** — die zuvor geplante Bezeichnung „KI & Business Consultant"
+entfällt. Weiterhin kein „Consulting"/„Unternehmensberatung"/„Business Consultant" im
+Markenauftritt. Ein späterer Wechsel zur reglementierten Unternehmensberatung bleibt
+möglich, ist aber nicht geplant.
 
 **Positionierungs-Achse: schmerz-geführt + Compliance-first.** Nicht auf eine einzelne
 Nische festgelegt, sondern positioniert um (a) den **homogenen Kern-Schmerz**, der in jedem Segment gleich
@@ -329,7 +333,7 @@ Leitmotiv „Chaos reduzieren": klare Prozesse, weniger Zettelwirtschaft, Entlas
 Personal, sondern spürbar zufriedenere Kundschaft *und* freie Abende für die Person an
 der Spitze, die sonst die Admin-Überstunden auffängt.
 
-**Ein CTA pro Seite:** kostenlose 30-Min-KI-Potenzialanalyse via Calendly — flankiert
+**Ein CTA pro Seite:** kostenlose 30-Min-Potenzialanalyse via Calendly — flankiert
 mit konkretem, branchenspezifischem Ergebnis + Referenz, nie mit „kostenlos, kein
 Verkaufsgespräch".
 
@@ -340,26 +344,30 @@ siehe Website-Session.)*
 
 ## 5. Angebote & Preise
 
-Angebots-Architektur: **KI-Potenzialanalyse (Einstieg, kostenlos — der Nutzen selbst) →
-Praxis-Automatisierungs-Projekt (Strategie → Roadmap → Implementierung) → laufende
-Betreuung (Retainer).**
+Angebots-Architektur, einheitlicher Wortlaut überall (Änderungsauftrag 05.12.2026):
+**Potenzialanalyse (Einstieg, kostenlos — der Nutzen selbst) → Fahrplan → Umsetzung
+(Praxis-Start / Praxis-Plus) → laufende Betreuung.**
 
-1. **KI-Potenzialanalyse** — **30-Min-Videocall** (im Kalender 60 Min blocken, falls es
+1. **Potenzialanalyse** — **30-Min-Videocall** (im Kalender 60 Min blocken, falls es
    länger wird), Ist-Zustand + Zeitfresser + Datenschutz, 1–3 konkrete Ansatzpunkte.
    Kostenfrei. **Framing: „erste Klarheit / erste Einschätzung", nicht „vollständige
    Analyse"** — nimmt den „in 30 Min versteht die meine Praxis nicht"-Einwand vorweg.
    Verkaufslogik: die Analyse selbst ist der Wert (gebrandete PPTX) — kein Gratis-Aufbau
    ohne Vertrag. Details/Ablauf: `service-katalog.md`, `angebotsvorschlaege.md`.
-2. **Digitalisierung & Umsetzung** — Strategie → Roadmap → Implementierung →
-   Team-Einweisung. Als Website-Pakete: **Praxis-Start** (ein Leistungsbereich, ~1.490 €)
-   und **Praxis-Plus** (zwei bis drei Bereiche kombiniert, ~2.900–5.900 €). Konkrete
-   Bausteine: `service-katalog.md`, `angebotsvorschlaege.md`.
-3. **Laufende Betreuung (Retainer)** — monatlicher Check-in, Optimierung, feste
-   Ansprechpartnerin. Ab ~190 €/Monat. Von Anfang an als Vertrauens-Anker.
+2. **Fahrplan** — auf Basis der Potenzialanalyse, klare Reihenfolge der Umsetzung.
+3. **Umsetzung** — Implementierung inklusive der Schulung „KI sicher im Praxisalltag"
+   mit Teilnahmenachweis (ersetzt die frühere „Team-Einweisung"). Als Website-Pakete:
+   **Praxis-Start** (ein Leistungsbereich, ~1.490 €) und **Praxis-Plus** (zwei bis drei
+   Bereiche kombiniert, ~2.900–5.900 €), Schulung in beiden Paketen enthalten, einzeln
+   buchbar zum Preis auf Anfrage. Konkrete Bausteine: `service-katalog.md`,
+   `angebotsvorschlaege.md`.
+4. **Laufende Betreuung** — monatlicher Check-in, Optimierung, feste Ansprechpartnerin.
+   Ab ~190 €/Monat. Von Anfang an als Vertrauens-Anker.
 
 **Separat — Pilot-Angebot (die ersten 2–3 Praxen, gestaffelt):** ein **kostenfrei**
-umgesetztes Praxis-Start-Paket (ein Leistungsbereich, fertig eingerichtet und eingewiesen)
-im Austausch für Feedback und — bei Zufriedenheit — eine Referenz unter echtem Namen.
+umgesetztes Praxis-Start-Paket (ein Leistungsbereich, fertig eingerichtet, inklusive
+Schulung „KI sicher im Praxisalltag") im Austausch für Feedback und — bei Zufriedenheit —
+eine Referenz unter echtem Namen.
 Gestaffelt starten (nicht alle gleichzeitig), damit aus den ersten gelernt wird.
 
 **Preise: die Website-Pakete sind der verbindliche Stand:**
@@ -376,11 +384,13 @@ Physio ~1.528 € · privatärztliche Gesundheitszentren ~2.032 € · Longevity
 Ernährungsberatung ~804 €. Sie stützen die Paketpreise, ersetzen sie aber nicht — die
 Pakete oben gelten. Details/Vorbehalt: `silicon-sampling.md`.*
 
-**Service-Katalog & Retainer-Abdeckung:** ausführlich als eigenes Dokument
+**Service-Katalog & Betreuungs-Abdeckung:** ausführlich als eigenes Dokument
 `strategie/service-katalog.md` (an die Website-Texte angeglichen). Kurzüberblick — vier
-Bereiche: **Termine & Anfragen** (inkl. Chat-, E-Mail- und Telefonassistent), **Dokumentation &
-Wissen**, **Nachsorge & Kundenbindung**, **Sichtbarkeit** (Vorlagen + Auffindbarkeit in
-KI-Suchen/GEO) — plus **technische & rechtliche Basis** als Querschnitt in jedem Projekt.
+Bereiche: **Termine & Anfragen** (inkl. Chat- und E-Mail-Assistent; kein
+Telefonassistent/Voicebot — im Gesundheitsbereich zu heikel, Entscheidung 05.12.2026),
+**Dokumentation & Wissen**, **Nachsorge & Kundenbindung**, **Sichtbarkeit** (Vorlagen +
+Auffindbarkeit in KI-Suchen/GEO) — plus **technische & rechtliche Basis** und die Schulung
+**„KI sicher im Praxisalltag"** als Querschnitt in jedem Projekt.
 
 ---
 
