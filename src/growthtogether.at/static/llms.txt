@@ -1,19 +1,24 @@
-# Leonie Kaiser – KI & Digitalisierung
+# Leonie Kaiser – Digitalisierung & KI
 # https://leoniekaiser.com
 
 ## About
-Leonie Kaiser is an AI & digitalization consultant based in Lower Austria (Niederösterreich),
+Leonie Kaiser is a digitalization & AI consultant based in Lower Austria (Niederösterreich),
 specializing in AI strategy, EU AI Act and GDPR guidance, and process automation for
 small, owner-led health practices (Wahlarzt/private-pay/self-pay) in the DACH region
 (Austria, Germany, Switzerland).
 
 ## Services
-- AI Potential Analysis (free 30-minute online consultation, no obligation)
+- Potential Analysis (free 30-minute online consultation, no obligation)
 - Strategy & roadmap, tailored to small private practices
 - Process automation (No-Code), tool-agnostic, chosen per use case
 - EU AI Act and GDPR requirements considered from the start of every project,
   not an add-on
-- Implementation and team onboarding, no technical background required
+- Implementation, including the "KI sicher im Praxisalltag" team training,
+  no technical background required
+- AI literacy training "KI sicher im Praxisalltag" (bookable on its own, and
+  included in Praxis-Start and Praxis-Plus): what AI can and cannot do, which
+  data may go into which tool, practiced with the practice's own tools;
+  addresses the EU AI Act Art. 4 AI-literacy requirement
 - Optional ongoing support and maintenance
 
 ## Service areas
@@ -34,9 +39,12 @@ systems, EU hosting or a local setup depending on data sensitivity, EU AI Act
 risk classification, and data flows built with GDPR requirements in mind.
 
 ## Packages
-- Praxis-Start — EUR 1,490, up to three automations, freely combined across areas
-- Praxis-Plus — EUR 2,900 to 5,900, several automations across areas, priced by scope
+- Praxis-Start — EUR 1,490, up to three automations, freely combined across areas,
+  includes "KI sicher im Praxisalltag" team training
+- Praxis-Plus — EUR 2,900 to 5,900, several automations across areas, priced by scope,
+  includes "KI sicher im Praxisalltag" team training
 - Ongoing support — from EUR 190 per month, optional
+- "KI sicher im Praxisalltag" team training — bookable on its own, price on request
 
 ## Expertise
 - Strategy and digitalization for small, owner-led health practices
@@ -82,4 +90,4 @@ Booking: https://calendly.com/leonie-kaiser/ki-potentialanalyse
 Email: hello@leoniekaiser.com
 
 ## Last Updated
-2026-11-06
+2026-12-05
