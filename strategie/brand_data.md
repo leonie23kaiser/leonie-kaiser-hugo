@@ -80,24 +80,37 @@ Lösung.
    nicht").
 2. **Strategie & Roadmap.** Priorisierung jeder Idee nach **Hebel × Aufwand**;
    Datenschutz als Ausgangspunkt (kein US-Cloud-Kippen); realistischer Plan entlang der
-   vorhandenen Ressourcen.
+   vorhandenen Ressourcen. **Je Prozess die Datenklasse bestimmen** (öffentlich/intern bis
+   besonders schützenswert — Patientendaten landen fast immer in der höchsten Klasse);
+   danach Automatisierungs-Stufe und Modell/Anbieter passend dazu wählen, **so weit oben,
+   wie die Daten erlauben, so weit unten, wie nötig**; Anbieter-Check schriftlich
+   festhalten (nicht aus dem Gedächtnis — auch Anbietersitz prüfen, nicht nur
+   Server-Standort).
 3. **Implementierung & Automatisierung.** Umsetzung mit No-Code (n8n, Make) und
-   KI-Workflows; Integration in Bestandstools. **Probelauf vor Umstellung:** die neue
+   KI-Workflows; Integration in Bestandstools. **Mit Testdaten bauen, nicht mit echten
+   Patientendaten** — erst die Praxis gibt vor dem Livegang frei. **Verträge vorher
+   klären:** Auftragsverarbeitungsverträge mit allen eingesetzten Tools, bei Daten der
+   höchsten Klasse zusätzlich eine eigene Verschwiegenheitsvereinbarung, dazu der eigene
+   AV-Vertrag zwischen Leonie und der Praxis. **Probelauf vor Umstellung:** die neue
    Automatisierung läuft 2–4 Wochen testweise neben dem gewohnten Ablauf (z. B. Entwürfe/
    Log-Modus statt live), bevor scharf geschaltet wird — niemand verliert den gewohnten
    Ablauf, bevor der neue sich bewährt hat. **Freigabe-Grundsatz: die Praxis hat das letzte
    Wort** — Nachrichten an Patient:innen/Klient:innen gehen nur nach Freigabe raus, nie
-   automatisch ungeprüft. **Team-Einweisung** (Leonie richtet ein, nicht die Inhaberin).
+   automatisch ungeprüft. **Betriebs-/Übergabehandbuch + Team-Einweisung** (Leonie richtet
+   ein, nicht die Inhaberin) — inklusive Prüfung nötiger KI-Kennzeichnung (z. B.
+   Chatbot-Hinweis nach Art. 50 AI Act).
 4. **Laufende Betreuung.** Monatlicher Check-in/Retainer; Systeme wachsen mit; niemand
    steht danach allein da.
 
 *Reproduzierbar heißt:* Eine außenstehende Person könnte mit diesen vier Schritten und
-den Kriterien (Hebel × Aufwand, Datenschutz-first, Probelauf vor Umstellung,
-Freigabe-Grundsatz, Team-Befähigung) dieselbe Beratung strukturieren.
+den Kriterien (Hebel × Aufwand, Datenschutz-first, Datenklassen-Bestimmung, Probelauf vor
+Umstellung, Freigabe-Grundsatz, Team-Befähigung) dieselbe Beratung strukturieren.
 
 *(Angelehnt an das Vorgehen von Ankerkern — einem KI-Umsetzer für Mittelstandsbetriebe ab
 ~30 MA, kein direkter Konkurrent, aber mit übertragbarem Prinzip: erst verstehen, dann
-behutsam einführen. Details: Wettbewerbsanalyse, extern gepflegt, Stand 2026-12-01.)*
+behutsam einführen. Details: Wettbewerbsanalyse, extern gepflegt, Stand 2026-12-01. Die
+Datenklassen-/Vertrags-Schritte stammen aus dem Angebots-Check „KI für Gesundheitspraxen",
+Stand 02.12.2026, und `strategie-konzept.md` Kap. 3, „Rechtlicher Rahmen Österreich".)*
 
 ### B) KI-Tool-Bewertung „Hebel vs. Hype" (Vorlage — ab jetzt füllen)
 
