@@ -35,23 +35,26 @@ FAQ accordion + category filter (`Alle / KI-Strategie / Kosten / EU AI Act & DSG
 
 Schema.org JSON-LD `@graph` in `partials/schema.html`: Person + Organization + Service + FAQPage + AggregateRating + Reviews + BreadcrumbList + AboutPage + ContactPage + WebSite + Speakable. AI/GEO file at `static/llms.txt`; AI bots explicitly allowed in `layouts/robots.txt` (generiert, nicht statisch).
 
-## Brand tokens (mirror `params.toml`)
+## Brand tokens (Quelle der Wahrheit: `assets/css/brand.css`, `:root`)
 
 | Token | Value | Use |
 |---|---|---|
-| `--lk-teal-900` | `#086584` | Primary, buttons, links |
-| `--lk-teal-600` | `#5FA2A0` | Secondary, gradients, hover |
-| `--lk-teal-50` | `#EDF7F2` | Soft section background |
-| `--lk-teal-100` | `#E7F4F4` | Highlights |
-| `--lk-gold` | `#CF982B` | Labels |
-| `--lk-gold-soft` | `#F1C50E` | Sparse highlights |
-| `--lk-violet` | `#6B2C8C` | Eyebrows, secondary CTA |
-| `--lk-violet-soft` | `#EFE6F6` | Pill background |
-| `--lk-violet-line` | `#D9C5E8` | Pill border |
-| `--lk-beige` | `#FAF0E9` | Page background |
-| `--lk-ink` | `#1d2228` | Body text |
-| `--lk-mute` | `#5b6572` | Secondary text |
-| `--lk-line` | `#ece3d8` | Borders, separators |
+| `--teal-d` | `#086584` | Primär: Links, Überschriften-Akzente (Hover `#064e65`) |
+| `--teal` | `#5FA2A0` | Sekundär: Grafiken, Verläufe, Hover-Rahmen (nicht für Text) |
+| `--gold` | `#CF982B` | Akzent: Linien, Icons, Sterne (nicht für Text auf Hell) |
+| `--gold-text` | `#8A5F0A` | Gold als Textfarbe auf hellem Grund (Labels `.slabel`) |
+| `--goldl` | `#F1C50E` | Sparsame Highlights |
+| `--lgreen` / `--bg` | `#EDF7F2` | Weiche Sektionen, Hero-Hintergrund |
+| `--lblue` | `#E7F4F4` | Highlights, Karten |
+| `--beige` | `#FAF0E9` | Seitenhintergrund |
+| `--gray` | `#333333` | Dunkle Sektion (`.sec-dark`) |
+| `--text` | `#1c1c1c` | Fließtext |
+| `--muted` | `#5a5a5a` | Sekundärtext |
+| `--faint` | `#6f6f6f` | Hinweise (WCAG AA, vorher `#9a9a9a`) |
+| `--divider` / `--border` | `#ddd8d0` / `#ccc8bf` | Trennlinien, Rahmen |
+| Plum (Override, hartcodiert) | `#530049` | **Alle Buttons/CTAs**, Promo-Karte (Hover `#3a0033`, hell `#6a2070`) |
+
+Rollen: Petrol = Orientierung, Aubergine = nur Aktionen, Gold = sparsamer Akzent. Brand-Überblick als PDF: `strategie/brand-overview/`.
 
 Fonts: **Cabinet Grotesk** (display, self-hosted) + **Satoshi** (UI, self-hosted) — DSGVO-konform, no Google Fonts.
 

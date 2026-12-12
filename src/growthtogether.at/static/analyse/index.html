@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>KI-Potenzialanalyse · Leonie Kaiser</title>
+  <title>Potenzialanalyse · Leonie Kaiser</title>
   <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
   <style>
     :root {
@@ -190,7 +190,7 @@
 <div id="gate">
   <div class="gate-card">
     <img src="logo.png" alt="Leonie Kaiser">
-    <h1>KI-Potenzialanalyse</h1>
+    <h1>Potenzialanalyse</h1>
     <p>Dieses Tool ist nur für den internen Gebrauch.</p>
     <p class="err" id="pwErr">Falsches Passwort.</p>
     <input type="password" id="pwInput" placeholder="Passwort" autocomplete="off">
@@ -202,8 +202,8 @@
 <div id="tool">
   <header>
     <img src="logo.png" alt="Leonie Kaiser">
-    <h1>KI-Potenzialanalyse</h1>
-    <span>intern · KI & Digitalisierung</span>
+    <h1>Potenzialanalyse</h1>
+    <span>intern · Digitalisierung & KI</span>
   </header>
 
   <main id="formScreen">
@@ -675,7 +675,7 @@ async function buildPptx(d, logo, bg) {
   await slideWeiter(pptx, d);
 
   const name = d.unternehmen.name.replace(/[^a-zA-Z0-9äöüÄÖÜß\s\-]/g, "").replace(/\s+/g,"_");
-  await pptx.writeFile({ fileName: `KI-Potenzialanalyse_${name}.pptx` });
+  await pptx.writeFile({ fileName: `Potenzialanalyse_${name}.pptx` });
 }
 
 // Eyebrow-Zeile (kleine Violett-Überschrift)
@@ -720,7 +720,7 @@ async function slideTitel(pptx, d, logo, bg) {
   // Überschriften absetzt, ohne mit ihnen zu konkurrieren.
   s.addText([
     { text: "Leonie Kaiser\n", options: { fontSize: 24, bold: true, color: C.teal, breakLine: true } },
-    { text: "KI- & Digitalisierungs-Expertin\n", options: { fontSize: 18, color: C.text, breakLine: true } },
+    { text: "Digitalisierungs- & KI-Beraterin\n", options: { fontSize: 18, color: C.text, breakLine: true } },
     { text: "ortsunabhängig, DACH-weit  ·  leoniekaiser.com", options: { fontSize: 16, color: C.text } },
   ], { x: 0.9, y: 5.05, w: 6.0, h: 1.7, fontFace: "Arial", valign: "top", wrap: true });
 
@@ -1074,7 +1074,7 @@ async function slideWeiter(pptx, d, logo) {
     y += rh;
   });
 
-  s.addText("Leonie Kaiser · KI- & Digitalisierungs-Expertin · leoniekaiser.com",
+  s.addText("Leonie Kaiser · Digitalisierungs- & KI-Beraterin · leoniekaiser.com",
     { x: 0.9, y: 7.0, w: 11.5, h: 0.35, fontSize: 11, color: C.graublau, fontFace: "Arial" });
 }
 </script>

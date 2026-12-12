@@ -7,8 +7,9 @@ keine saloppen Wendungen). Direkt als Angebots-/Website-Rohmaterial nutzbar. Sta
 > **Menü, kein Pflichtprogramm.** Alle Bausteine sind einzeln wählbar und kombinierbar. In
 > der kostenfreien Potenzialanalyse wird ausgewählt, welche für die jeweilige Praxis am
 > meisten bringen. Grundprinzip überall: **erst die Prozesse, dann das Tool** ·
-> **datenschutzkonform von Anfang an** (EU AI Act & DSGVO) · **ich richte für Sie ein, das Team
-> wird eingewiesen — Sie werden nicht zur IT-Abteilung.**
+> **mit Blick auf Datenschutz von Anfang an** (EU AI Act & DSGVO) · **ich richte für Sie ein,
+> Ihr Team durchläuft die Schulung „KI sicher im Praxisalltag" — Sie werden nicht zur
+> IT-Abteilung.**
 
 ---
 
@@ -39,7 +40,7 @@ Entscheidung 05.12.2026, Änderungsauftrag Punkt 2.3.)*
 Kaum noch Papierkram nach Feierabend, einheitliche Dokumentation, leichtere Vertretung und
 Einarbeitung.
 - **Notizen strukturieren** — aus Gesprächs-/Behandlungsnotizen wird ein sauberes Protokoll,
-  das Sie nur noch gegenlesen. Die fachliche Beurteilung bleibt jederzeit bei Ihnen.
+  das Sie prüfen, ergänzen und freigeben. Die fachliche Beurteilung bleibt jederzeit bei Ihnen.
 - **Vorlagen-Bibliothek** für Berichte, Rückmeldungen an zuweisende Ärztinnen und Ärzte,
   Aufklärungen und individuelle Pläne — einmal aufgesetzt, in Ihrer Sprache, wiederverwendbar.
 - **Digitales Praxis-Handbuch fürs Team** — zentrale, lebende Ablage für wiederkehrende
@@ -150,7 +151,8 @@ Bedarf verweise ich an passende Spezialistinnen und Spezialisten.*
 - **So setzen wir um:** Online-Terminbuchung mit Selbstbuchungslink, automatische
   Terminerinnerungen über den bevorzugten Kanal und eine KI-gestützte Erstbeantwortung
   wiederkehrender E-Mail- und Formularanfragen mit vorbereiteten Antwortbausteinen. Alles
-  datenschutzkonform aufgesetzt, das Team wird eingewiesen.
+  mit Blick auf Datenschutz aufgesetzt, das Team durchläuft die Schulung „KI sicher im
+  Praxisalltag".
 - **Nachher:** spürbar weniger vergessene Termine, Standardanfragen werden zuverlässig und
   einheitlich beantwortet, deutlich weniger Rückfragen am Telefon — mehr Zeit für die
   Behandlung statt für die Organisation.
@@ -160,7 +162,8 @@ Bedarf verweise ich an passende Spezialistinnen und Spezialisten.*
   laufen manuell und verstreut über verschiedene Kanäle; Kundschaft geht still verloren.
 - **So setzen wir um:** eine automatisierte Nachsorge-Sequenz, ein Recall zum richtigen
   Zeitpunkt, eine Bewertungsanfrage nach dem Termin und Erinnerungen an auslaufende
-  Mitgliedschaften. Alles datenschutzkonform aufgesetzt, das Team wird eingewiesen.
+  Mitgliedschaften. Alles mit Blick auf Datenschutz aufgesetzt, das Team durchläuft die
+  Schulung „KI sicher im Praxisalltag".
 - **Nachher:** mehr Folgetermine und eine planbarere Auslastung. Die Nachsorge läuft
   zuverlässig, ohne dass jemand aktiv daran denken und sie umsetzen muss.
 
