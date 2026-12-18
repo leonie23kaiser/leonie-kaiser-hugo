@@ -2,7 +2,11 @@
 
 *Internes Arbeitsdokument. Konsolidiert aus AGENTS.md (Brand Voice, kanonisch),
 brand_position.md (Haltung), segmente.md (Zielgruppen-Schärfung), silicon-sampling.md
-(Marktforschung, synthetisch), Angebotsvorschläge und pilot-akquise.md. Stand: 2026-07-20.*
+(Marktforschung, synthetisch), Angebotsvorschläge und pilot-akquise.md. Stand: 2026-07-20,
+durchgesehen und aktualisiert 2026-12-18 (Jahreswechsel-Konsolidierung: Markt-Scope
+Österreich, Gewerbe-Status, Projektakte, Praxis-Kompass). Die konkreten, datierten
+nächsten Schritte stehen separat in `aktionsplan-start-2027.md` — dieses Dokument bleibt
+die Strategie, nicht die Checkliste.*
 
 > Preiszahlen sind synthetische Orientierungs-Korridore (Silicon Sampling / ESOMAR)
 > und mit echten Kundengesprächen zu validieren.
@@ -18,15 +22,14 @@ Scope: Österreich zuerst** (Entscheidung 2026-12, Kap. 3) — Ausbau nach Deuts
 mit eigener Compliance-Grundlage für deutsches Recht. Track B (Kap. 3) bleibt davon
 unberührt und läuft weiterhin DACH-weit über das warme Branchennetzwerk.
 
-**Marken-/Gewerbe-Fahrplan (aktualisiert 05.12.2026, Änderungsauftrag nach dem
-Live-Event):** Bis 14.12.2026 Handelsgewerbe (historisch, zur aktuellen Bezeichnung nicht
-mehr passend). **Ab 15.12.2026** freies Gewerbe „Dienstleistungen in der automatischen
-Datenverarbeitung und Informationstechnik" (Sparte Information und Consulting, Fachgruppe
-Unternehmensberatung, Buchhaltung und Informationstechnologie/UBIT). Bezeichnung ab dann
-**„Digitalisierung & KI"** — die zuvor geplante Bezeichnung „KI & Business Consultant"
-entfällt. Weiterhin kein „Consulting"/„Unternehmensberatung"/„Business Consultant" im
-Markenauftritt. Ein späterer Wechsel zur reglementierten Unternehmensberatung bleibt
-möglich, ist aber nicht geplant.
+**Marken-/Gewerbe-Status (Stand 18.12.2026):** **Seit 15.12.2026 aktiv:** freies Gewerbe
+„Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik" (Sparte
+Information und Consulting, Fachgruppe Unternehmensberatung, Buchhaltung und
+Informationstechnologie/UBIT). Bezeichnung **„Digitalisierung & KI"** — kein
+„Consulting"/„Unternehmensberatung"/„Business Consultant" im Markenauftritt. Deshalb wird
+„Strategie"/„Beratung" bewusst nicht als eigenständiges, separat verrechnetes Produkt
+verkauft (geprüft 12.12.2026, siehe Kap. 5) — ein späterer Wechsel zur reglementierten
+Unternehmensberatung bleibt möglich, ist aber nicht geplant.
 
 **Positionierungs-Achse: schmerz-geführt + Compliance-first.** Nicht auf eine einzelne
 Nische festgelegt, sondern positioniert um (a) den **homogenen Kern-Schmerz**, der in jedem Segment gleich
@@ -291,7 +294,9 @@ beim Lehrgang und für die Abstimmung mit der Datenschutzberatung der Praxis.*
 
 Fast jeder Prozess einer kleinen Gesundheitspraxis landet in **Datenklasse 4** („besonders
 schützenswert") — schon die Tatsache, dass jemand Patient:in ist, verrät etwas über die
-Gesundheit. Vier Punkte gelten dadurch stärker als in anderen Branchen:
+Gesundheit. Welche Betriebsstufe/welcher Anbieter und welches Architektur-Muster dafür
+jeweils infrage kommen: `datenklassen-und-anbieter.md`. Vier Punkte gelten dadurch stärker
+als in anderen Branchen:
 
 - **Gesundheitsdaten (Art. 9 DSGVO):** Verarbeitung nur mit Ausnahme nach Art. 9 Abs. 2
   (meist Behandlungsvertrag oder Einwilligung). **Jeder neue Zweck braucht eine eigene
@@ -391,20 +396,36 @@ siehe Website-Session.)*
 
 ## 5. Angebote & Preise
 
-Angebots-Architektur, einheitlicher Wortlaut überall (Änderungsauftrag 05.12.2026):
-**Potenzialanalyse (Einstieg, kostenlos — der Nutzen selbst) → Fahrplan → Umsetzung
+Angebots-Architektur, einheitlicher Wortlaut überall (Änderungsauftrag 05.12.2026,
+Umbenennung Schritt 2 am 18.12.2026):
+**Potenzialanalyse (Einstieg, kostenlos — der Nutzen selbst) → Praxis-Kompass → Umsetzung
 (Praxis-Start / Praxis-Plus) → laufende Betreuung.**
+
+*„Praxis-Kompass" ersetzt die frühere Bezeichnung „Fahrplan" (Entscheidung 18.12.2026).
+Der Name steht noch auf der Website-FAQ als „Fahrplan" — dort gesondert nachziehen,
+sobald der neue Name final ist.*
 
 1. **Potenzialanalyse** — **30-Min-Videocall** (im Kalender 60 Min blocken, falls es
    länger wird), Ist-Zustand + Zeitfresser + Datenschutz, 1–3 konkrete Ansatzpunkte —
    darunter immer die Frage nach bereits privat genutzten KI-Tools mit Patientendaten
    (Quick-Win: Umstieg auf Geschäftstarif + AV-Vertrag, kein eigener Preis-Baustein,
-   Details: `brand_data.md` Methodik Schritt 1). Kostenfrei. **Framing: „erste Klarheit /
-   erste Einschätzung", nicht „vollständige Analyse"** — nimmt den „in 30 Min versteht die
-   meine Praxis nicht"-Einwand vorweg. Verkaufslogik: die Analyse selbst ist der Wert
-   (gebrandete PPTX) — kein Gratis-Aufbau ohne Vertrag. Details/Ablauf:
-   `service-katalog.md`, `angebotsvorschlaege.md`.
-2. **Fahrplan** — auf Basis der Potenzialanalyse, klare Reihenfolge der Umsetzung.
+   Details: `brand_data.md` Methodik Schritt 1) sowie nach der genutzten Praxissoftware.
+   Kostenfrei. **Framing: „erste Klarheit / erste Einschätzung", nicht „vollständige
+   Analyse"** — nimmt den „in 30 Min versteht die meine Praxis nicht"-Einwand vorweg.
+   **Direktübergang in den Praxis-Kompass, möglichst im selben Termin:** ein kurzes,
+   gebrandetes 1–2-seitiges Dokument (Ist-Zustand, 1–3 priorisierte Ansatzpunkte) wird
+   noch im Call gezeigt/besprochen und danach zugeschickt — Idee: Entscheidung fällt
+   leichter, wenn die Praxis das Ergebnis live sieht, statt es isoliert später per Mail zu
+   bekommen (Erfahrungswert, noch nicht mit echten Terminen getestet). Technisch dafür ein
+   **vorbereitetes Template** nutzen (feste Struktur, nur Inhalte live ergänzen) statt pro
+   Termin ein Dokument von Grund auf neu zu generieren — in 30–60 Minuten ist für
+   Letzteres meist zu wenig Zeit. Kein Gratis-Aufbau ohne Vertrag; der Praxis-Kompass
+   selbst bleibt kostenlos, keine eigene Preis-Stufe. Details/Ablauf: `service-katalog.md`,
+   `angebotsvorschlaege.md`.
+2. **Praxis-Kompass** — auf Basis der Potenzialanalyse, klare Reihenfolge der Umsetzung.
+   Datenklassen-Bestimmung je Prozess, Details: `datenklassen-und-anbieter.md`. Alles
+   Schriftliche dazu wandert in die **Projektakte** (`brand_data.md` Methodik,
+   Abschnitt C).
 3. **Umsetzung** — Implementierung inklusive der Schulung „KI sicher im Praxisalltag"
    mit Teilnahmenachweis (ersetzt die frühere „Team-Einweisung"). Als Website-Pakete:
    **Praxis-Start** (ein Leistungsbereich, ~1.490 €) und **Praxis-Plus** (zwei bis drei
@@ -564,6 +585,8 @@ Volle Vorlage inkl. Musterformulierung: `strategie/pilot-akquise.md`.
 
 *Quellen: `AGENTS.md`, `strategie/brand_position.md`, `strategie/segmente.md`,
 `strategie/silicon-sampling.md`, `strategie/brand_data.md`, `strategie/angebotsvorschlaege.md`,
-`strategie/pilot-akquise.md`. Marktzahlen synthetisch (ESOMAR ICC Code 2025), vor
+`strategie/pilot-akquise.md`, `strategie/datenklassen-und-anbieter.md`,
+`strategie/service-katalog.md`. Marktzahlen synthetisch (ESOMAR ICC Code 2025), vor
 Festlegung mit echten Gesprächen validieren. Umsetzungs-Status der Website wird in der
-separaten Website-Session getrackt, nicht hier.*
+separaten Website-Session getrackt, nicht hier. Konkrete, datierte nächste Schritte:
+`strategie/aktionsplan-start-2027.md`.*
