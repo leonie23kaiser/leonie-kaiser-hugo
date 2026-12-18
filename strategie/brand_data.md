@@ -135,6 +135,32 @@ den nächsten 4 Wochen einmal durchbewerten. Danach hast du eine eigene Vergleic
 → **Excel-Vorlage** dafür: `KI-Tool-Bewertung_Hebel-vs-Hype.xlsx` (Auto-Score + Urteil,
 Datenschutz als K.-o.-Kriterium; separater Download, wird lokal gepflegt wie der Testimonial-Tracker).
 
+### C) Die Projektakte (pro Projekt, ab Schritt 1)
+
+Jedes Projekt bekommt von Anfang an eine eigene Akte — Papier oder digitaler Ordner,
+Hauptsache an einem Ort. Dient als Nachweis bei Rückfragen (Praxis, einbezogene
+Datenschutzberatung, spätere Retainer-Übergabe) und als eigene Dokumentation der
+Verantwortlichkeiten.
+
+Enthält:
+- Potenzialanalyse-Output (Datenschutz-Lage, Quick-Wins, Ansatzpunkte) — Schritt 1.
+- Datenklassen-Einstufung je Prozess + Anbieter-Check schriftlich — Schritt 2, Details:
+  `datenklassen-und-anbieter.md`.
+- Auftragsverarbeitungsverträge, ggf. eigene Verschwiegenheitsvereinbarung — Schritt 3.
+- Nachweis, dass mit Testdaten gebaut wurde (kein Livegang mit echten Patientendaten vor
+  Freigabe) — Schritt 3.
+- Probelauf-Ergebnis + Freigabe-Vermerk der Praxis — Schritt 3.
+- Betriebs-/Übergabehandbuch + Schulungsnachweis „KI sicher im Praxisalltag" — Schritt 3.
+- Vermerk zur Datenschutz-Abstimmung, falls eine externe Fachperson einbezogen wurde
+  (Referral-Modell, Details: `service-katalog.md`).
+- Bei laufender Betreuung: Recheck-Protokolle. **Ohne Retainer:** schriftlicher Vermerk,
+  dass die laufende Überprüfung der Maßnahmen ab Übergabe bei der Praxis liegt (DSGVO
+  Art. 32 Abs. 1 lit. d trifft die verantwortliche Stelle, nicht Leonie — keine
+  Rechtsberatung, zur Einordnung).
+
+Keine eigene Preis-Position — die Akte entsteht als Teil der Umsetzung, nicht zusätzlich
+verrechnet.
+
 ---
 
 ## Quellen-Hierarchie (KI-Zitier-Regel)

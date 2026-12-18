@@ -109,7 +109,10 @@ Antwort auf „Wer betreut das danach?".*
 - **Ansprechpartnerin bei Änderungen:** neue Mitarbeitende, neues Tool, geänderte Abläufe.
 - **Reaktion bei Tool-Änderungen/-Ausfällen**, damit Ihr Ablauf nicht stehen bleibt.
 - **Datenschutz-Nachpflege:** AV-Verträge aktuell halten, neue Tools einstufen, bei
-  Rechtsänderungen (EU AI Act) nachziehen.
+  Rechtsänderungen (EU AI Act) nachziehen. **Ohne laufende Betreuung** übernimmt das
+  niemand automatisch weiter — die Pflicht zur regelmäßigen Überprüfung der Maßnahmen
+  (DSGVO Art. 32 Abs. 1 lit. d) liegt dann bei der Praxis als verantwortlicher Stelle; das
+  steht klar im Betriebs-/Übergabehandbuch, keine Rechtsberatung.
 
 ---
 
@@ -130,6 +133,12 @@ Bedarf verweise ich an passende Spezialistinnen und Spezialisten.*
   Automatisierung dafür kann eingerichtet werden.
 - **Steuer-, Buchhaltungs- oder Rechtsberatung** — Abrechnungs-*Automatisierung* ja,
   Steuer-/Rechtsberatung nein. (Datenschutz nur als Setup, keine Rechtsberatung.)
+- **Datenschutzberatung als eigene Leistung.** Fehlt einer Praxis eine eigene
+  Datenschutzberatung, wird bei Bedarf eine passende Fachperson genannt (Referral) — die
+  Praxis beauftragt und bezahlt diese direkt, keine Bündelung in meinen Preis-Paketen,
+  keine Provision. Vor dem Livegang von Abläufen mit Daten der höchsten Klasse ist ein
+  kurzer dreiseitiger Abstimmungstermin (Praxis, Datenschutzperson, ich) sinnvoll, aber
+  nicht zwingend vorgeschrieben.
 - **Recruiting / HR-Beratung.**
 - **Allgemeiner IT-Support** (Hardware, Drucker, WLAN, Netzwerk) außerhalb der eingerichteten
   Automatisierung.
