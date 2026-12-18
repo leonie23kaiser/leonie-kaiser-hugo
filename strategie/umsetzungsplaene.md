@@ -6,6 +6,72 @@ Leistung konkret durchdacht ist. Stand: 2026-12-12.*
 
 ---
 
+## Tool-Zuordnung je Leistungsbaustein (Überblick)
+
+*Antwort auf die Frage „Was brauche ich wirklich, um das anzubieten?" — pro Baustein aus
+`service-katalog.md`, inklusive Werkzeugen, die keine KI sind. Tool-Bewertung
+(Kernwerkzeug/Bei Bedarf/Kennen) aus der offiziellen Kurs-Tool-Übersicht
+(`ki-consultant-lehrgang/00-allgemein/KI-Consultant-12_Tool-Uebersicht.pdf`, Stand
+01.12.2026), ergänzt 18.12.2026. **Grundsatz: der Praxis nie mehr als ein sichtbares Tool
+pro Baustein zumuten** — alles Technische (n8n, Pseudonymisierung, Gateway) läuft
+unsichtbar im Hintergrund bei dir, die Praxis sieht nur das Ergebnis (E-Mail, Kalender,
+Dokument).*
+
+### 1 · Termine & Anfragen
+
+| Baustein | Dein Werkzeug (unsichtbar) | Sichtbar für die Praxis | Hinweis |
+|---|---|---|---|
+| Online-Terminbuchung | — | **Cal.com** (Kernwerkzeug, Open Source) oder das bestehende System der Praxis | in Bestandssystem integrieren, kein Parallel-Tool aufzwingen |
+| Automatische Terminerinnerungen | **n8n** (Kernwerkzeug) | E-Mail/SMS, kein neues Login für die Praxis | |
+| KI-Erstbeantwortung + E-Mail-Assistent | **n8n** (Workflow) + **Claude** (Kernwerkzeug, Textentwurf) | nichts Neues — Antwortentwurf landet im gewohnten Postfach | bei Klasse-4-Inhalten: Pseudonymisierungs-Workflow, siehe unten |
+| Chat-Assistent Website | Chatbase oder moin.ai (Bei Bedarf, deutsche Server) | ein Chat-Widget auf der Website | nur allgemeine Infos, nie Gesundheitsdaten |
+
+### 2 · Dokumentation & Wissen
+
+| Baustein | Dein Werkzeug | Sichtbar für die Praxis | Hinweis |
+|---|---|---|---|
+| Notizen strukturieren | **Claude** (Kernwerkzeug) + ggf. Gemini-Meeting-Notizen/Fireflies (Bei Bedarf) | strukturiertes Protokoll zum Gegenlesen | bei Diktat mit Behandlungsinhalt: Datenklasse 4 prüfen |
+| Vorlagen-Bibliothek | Claude (Textentwürfe) | fertige Vorlagen in Word/Google Docs | kein neues Tool für die Praxis |
+| Digitales Praxis-Handbuch | **Scribe** (Bei Bedarf — „gut für Praxis-Abläufe und Onboarding") + Ablage in Google Workspace/Notion | ein Handbuch-Dokument | |
+
+### 3 · Nachsorge & Kundenbindung
+
+| Baustein | Dein Werkzeug | Sichtbar für die Praxis | Hinweis |
+|---|---|---|---|
+| Nachsorge-Sequenzen, Reaktivierung, Bewertungsanfragen | **n8n** (Kernwerkzeug) + Google Workspace/E-Mail-Versand | E-Mails im gewohnten Erscheinungsbild | Mailchimp laut Kurs nur „Bei Bedarf" — US-Anbieter, Datenschutz vorher prüfen |
+
+### 4 · Sichtbarkeit
+
+| Baustein | Dein Werkzeug | Sichtbar für die Praxis | Hinweis |
+|---|---|---|---|
+| Content-Bausteine | Claude + **Brand Voice Generator** (Kernwerkzeug, einmal erstellen) | fertige Textbausteine | |
+| Bild-/Grafikvorlagen | **Canva** (Kernwerkzeug) | Vorlagen zum Selbst-Befüllen | |
+| AI-Suchpräsenz-Check / SEO-Audit | ChatGPT/Perplexity (Kernwerkzeug, Recherche) | ein Befund-Dokument | Details: UP-01/UP-02 unten |
+
+### Technische & rechtliche Basis (Querschnitt, jedes Projekt)
+
+| Aufgabe | Dein Werkzeug | Quelle |
+|---|---|---|
+| Datenklassen/Betriebsstufen bestimmen | eigene Entscheidungshilfe | `datenklassen-und-anbieter.md` |
+| Anbieter-Check vor jedem Vertrag | Checkliste aus dem Kurs | `ki-consultant-lehrgang`, Termin 13 |
+| EU-AI-Act-Einstufung | **Agentenchecker** (Smart Hub, Bei Bedarf) | Kurs-Tool-Übersicht |
+| Pseudonymisierung (Klasse 4, Stufe ≤3) | **n8n**-Workflow „Pseudonymisierung vor dem Modell" | `ki-consultant-lehrgang`, Termin 13, Datei `KIC12-T13-n8n-Pseudonymisierung.json` |
+| Schulung „KI sicher im Praxisalltag" | eigenes Material, ggf. **Kahoot** (Bei Bedarf, Quiz) | |
+
+### Zu n8n: lohnt sich das Spezialisieren?
+
+**Ja.** n8n ist in der Kurs-Tool-Übersicht selbst als **Kernwerkzeug** eingestuft
+(„Workflows und KI-Agenten, selbst hostbar"), und der offizielle Pseudonymisierungs-Workflow
+aus Termin 13 ist exakt für sensible Daten gebaut — das ist genau dein Fall. Wichtig: **n8n
+ist für die Praxis unsichtbar** — es läuft bei dir im Hintergrund, die Praxis sieht nur das
+Ergebnis. Das Tool-Überladungs-Risiko entsteht nicht durch n8n selbst, sondern nur, wenn
+zusätzlich noch ein *sichtbares* Tool pro Baustein dazukommt. Langdock ist kein Ersatz für
+n8n, sondern optional eine zweite, separate Empfehlung: falls eine Praxis selbst einen
+DSGVO-konformen Chat-Zugang für ihr Team möchte (nicht für eine bestimmte Automatisierung),
+kann Langdock das sein — unabhängig davon, ob du n8n im Hintergrund nutzt.
+
+---
+
 ## UP-01 — AI-Suchpräsenz-Check (GEO)
 
 **Gehört zu:** Service-Katalog, Leistungsbereich *4 · Sichtbarkeit* → bestehender Punkt
