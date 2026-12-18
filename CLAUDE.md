@@ -175,3 +175,12 @@ stilles Auto-Publish.
 - Zielgruppe und Ausschlüsse (`AGENTS.md`)
 
 Der System-Prompt im Chatbase-Feld (max. 2000 Zeichen) liegt nicht im Repo; Änderungen an Brand Voice oder Guardrails (`AGENTS.md`) ebenfalls melden.
+
+---
+
+## Offene Punkte (zentrale Liste)
+
+- Leonies zentrale Liste offener Punkte ist `offene-punkte.md` im privaten Repo `leonie23kaiser/lk-business` (Branch `main`).
+- Bleibt am Ende einer Antwort etwas offen (unbeantwortete Frage, nicht umgesetzter Vorschlag, nächster Schritt), ohne Nachfrage dort eintragen: `- [ ] JJJJ-MM-TT · Thema · was offen ist · Quelle: <Repo/Session>`. Keine Doppelungen, keine Kundendaten, keine Beträge oder Kontodaten.
+- Kein Zugriff auf `lk-business` in dieser Session? Dann am Ende der Antwort die fertigen Zeilen unter „Für offene-punkte.md:“ ausgeben, damit Leonie sie weitergeben kann.
+- Sagt Leonie „erledigt“, den Punkt dort abhaken. Commit-Präfix in lk-business: `offen:`.
