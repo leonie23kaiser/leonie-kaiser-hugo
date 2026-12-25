@@ -178,9 +178,13 @@ Der System-Prompt im Chatbase-Feld (max. 2000 Zeichen) liegt nicht im Repo; Änd
 
 ---
 
-## Offene Punkte (zentrale Liste)
+## Offene Punkte → Asana (ab 25.12.2026)
 
-- Leonies zentrale Liste offener Punkte ist `offene-punkte.md` im privaten Repo `leonie23kaiser/lk-business` (Branch `main`).
-- Bleibt am Ende einer Antwort etwas offen (unbeantwortete Frage, nicht umgesetzter Vorschlag, nächster Schritt), ohne Nachfrage dort eintragen: `- [ ] JJJJ-MM-TT · Thema · was offen ist · Quelle: <Repo/Session>`. Keine Doppelungen, keine Kundendaten, keine Beträge oder Kontodaten.
-- Kein Zugriff auf `lk-business` in dieser Session? Dann am Ende der Antwort die fertigen Zeilen unter „Für offene-punkte.md:“ ausgeben, damit Leonie sie weitergeben kann.
-- Sagt Leonie „erledigt“, den Punkt dort abhaken. Commit-Präfix in lk-business: `offen:`.
+- Leonies einzige To-do-Liste ist **Asana**. Offene Punkte, die sie nicht sofort erledigt, werden Asana-Aufgaben.
+- Ablauf: zuerst die Liste mit Datumsvorschlägen zeigen, nach Leonies Freigabe anlegen.
+- Pro Aufgabe: Leonie zugewiesen (`me`); Beschreibung = was genau zu tun ist + `Quelle: <Repo/Session>` + Link zur Session, wenn Leonie ihn genannt hat (den eigenen Link kennt Claude nicht: nie raten).
+- Fälligkeit realistisch verteilen (nicht alles in diese Woche).
+- Zeitkritisch (Behördenfrist, muss genau an diesem Tag passieren): Asana-Tag `deadline`. Der Connector kann keine Tags setzen: den Namen mit „⏰ “ beginnen und Leonie sagen, bei welchen Aufgaben sie den Tag setzen soll.
+- Abschluss immer mit dem Satz: „✅ Alle offenen Punkte aus diesem Thread sind in Asana angelegt.“ und der Liste (Name, Datum, ⏰).
+- `offene-punkte.md` im Repo `lk-business` ist eine Altliste, die aufgelöst wird: keine neuen Einträge mehr.
+
