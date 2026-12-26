@@ -182,7 +182,7 @@ Der System-Prompt im Chatbase-Feld (max. 2000 Zeichen) liegt nicht im Repo; Änd
 
 - Leonies einzige To-do-Liste ist **Asana**. Offene Punkte, die sie nicht sofort erledigt, werden Asana-Aufgaben.
 - Ablauf: zuerst die Liste mit Datumsvorschlägen zeigen, nach Leonies Freigabe anlegen.
-- Pro Aufgabe: Leonie zugewiesen (`me`); Beschreibung = was genau zu tun ist + `Quelle: <Repo/Session>` + Link zur Session, wenn Leonie ihn genannt hat (den eigenen Link kennt Claude nicht: nie raten).
+- Pro Aufgabe: Leonie zugewiesen (`me`); Beschreibung = was genau zu tun ist + `Quelle: <Repo/Session>` + Link zum aktuellen Chat, den Claude selbst einfügt. Lässt er sich nicht ermitteln: Leonie danach fragen, nie erfinden.
 - Fälligkeit realistisch verteilen (nicht alles in diese Woche).
 - Zeitkritisch (Behördenfrist, muss genau an diesem Tag passieren): Asana-Tag `deadline`. Der Connector kann keine Tags setzen: den Namen mit „⏰ “ beginnen und Leonie sagen, bei welchen Aufgaben sie den Tag setzen soll.
 - Abschluss immer mit dem Satz: „✅ Alle offenen Punkte aus diesem Thread sind in Asana angelegt.“ und der Liste (Name, Datum, ⏰).
