@@ -93,8 +93,8 @@ Leonie's repo has two image folders. **This is intentional but messy** — futur
 
 | Folder | Contents | Notes |
 |---|---|---|
-| `assets/images/` | Testimonial photos (`Angela-Caine.png`, `Megan-Bailey.png`, `Mor-Yelvington.png`), `Bild-1.png`, `logo.png`, `leonie-kaiser-portrait.png`, `simply-ai-banner.png`, `workshop-unique-genius.png`, `reserve/` (alternates), and `blog/` (blog post covers + `CREDITS.md`) | Goes through Hugo's asset pipeline when referenced via `picture.html` |
-| `static/images/` | Pre-rendered `.png` + `.webp` pairs (`Bild-1`, `Bild-2`, `Logo`, `CCC-Stempel`, `background`, `leonie-portrait-hero`, `leonie-about-thoughtful`, `conscious-consultant-badge`, mobile-specific hero variants, `simply-ai-banner-new`, `workshop-unique-genius`) + `og-default.png`, plus a `blog/` subfolder with SVG placeholder covers | Copied as-is to `public/` — bypasses the pipeline entirely |
+| `assets/images/` | Testimonial photos (`Angela-Caine.png`, `Megan-Bailey.png`, `Mor-Yelvington.png`), `Bild-1.png`, `logo.png`, `leonie-kaiser-portrait.png`, `reserve/` (alternates), and `blog/` (blog post covers + `CREDITS.md`) | Goes through Hugo's asset pipeline when referenced via `picture.html` |
+| `static/images/` | Pre-rendered `.png` + `.webp` pairs (`Bild-1`, `Bild-2`, `Logo`, `CCC-Stempel`, `background`, `leonie-portrait-hero`, `leonie-about-thoughtful`, `conscious-consultant-badge`, mobile-specific hero variants) + `og-default.png`, plus a `blog/` subfolder with SVG placeholder covers | Copied as-is to `public/` — bypasses the pipeline entirely |
 
 `home.html` and most other layouts reference the **`static/` pre-renders** directly via inline `<picture>` blocks, not via `picture.html`. This predates the current codebase and hasn't been cleaned up.
 
@@ -109,7 +109,7 @@ Until then: when adding a new image, prefer the pipeline path (`assets/` + `pict
 
 ### `assets/images/reserve/`
 
-The `reserve/` subfolder holds 11 alternate / unused photos kept on disk for fast swaps without re-export from the source files. Examples: alternate hero portraits, the previous Simply AI banner, the previous workshop image. Do not delete — they're our fallback library.
+The `reserve/` subfolder holds 11 alternate / unused photos kept on disk for fast swaps without re-export from the source files. Examples: alternate hero portraits and the badge variants. Do not delete — they're our fallback library.
 
 ## Static files
 
