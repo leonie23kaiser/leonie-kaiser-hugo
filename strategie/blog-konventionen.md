@@ -62,6 +62,72 @@ vor …") · symmetrische Dreier-Aufzählungen · Floskeln („spielt eine entsc
 beachten, dass …") · generische Beispiele. **Stattdessen:** konkreter Praxisalltag, klare
 Haltung, Sie-Anrede, aktive Verben, Rhythmus variieren, gelegentlich direkte Ansprache.
 
+**Ergänzung nach AI-Detection-Check Post #6 (Leonie, 2026-09):** Ein AI-Detection-Tool hat
+ganze Absätze als „Strong/Moderate AI patterns" markiert. Betroffen waren vor allem zwei
+Muster: (1) glatte Gegensatz-Sätze nach dem Schema „nicht X, sondern Y" / „dort ergänzen,
+wo X, nicht dort ersetzen, wo Y" statt einer konkreten Situation; (2) Aufzählungen/
+Schritt-Listen, bei denen jede Zeile exakt demselben Satzbau folgt („Tun Sie X, bevor/statt
+Y"). Vor Abgabe gegenlesen: Kommt „nicht X, sondern Y" mehrfach im selben Abschnitt vor?
+Lesen sich alle Punkte einer Liste syntaktisch identisch? Beides umformulieren — mit einer
+einzelnen, konkreten Situation (eine Kundin, ein Montag, ein Beispiel-Tool) statt einer
+abstrakten Regel, und mit unterschiedlichem Satzanfang je Listenpunkt. Details/Beispiele:
+`AGENTS.md` §9.
+
+**Nachtrag (Leonie, 2026-09):** Wortweises Umformulieren reicht oft nicht — der Detector
+flaggt danach die nächste Stelle. Was tatsächlich half (Post #6, zweite Prüfrunde): eine
+**durchgehende Beispiel-Szene** über mehrere Absätze ziehen statt pro Absatz ein neues
+generisches Beispiel; in Listen **Satztyp mischen** (Imperativ, Aussagesatz, Zitat, kurzer
+Satz — nicht jede Zeile im selben Muster); die Kontrast-Aussage einer Zwischenüberschrift
+**nicht direkt danach im Fließtext wiederholen**; **keine zwei+ rhetorischen Fragen**
+hintereinander. Details: `AGENTS.md` §9.
+
+**Zweiter Nachtrag nach externem Lektorat (Leonie, 2026-09):** Kontrast-Sätze sind an
+sich kein Problem — problematisch wird es erst, wenn ein Text durchgehend nach demselben
+Schema Gegensatz → Verallgemeinerung → Schlussfolgerung läuft. Zusätzlich beachten: dieselbe
+Beispiel-Szene nicht zwei-, dreimal in verschiedenen Abschnitten neu erzählen (ein starkes
+Beispiel reicht, spätere Abschnitte bauen darauf auf); keine absoluten Verallgemeinerungen
+(„merkt sofort", „fast immer", „meist von selbst" — stattdessen „wird meist schnell
+sichtbar", „entsteht häufig, wenn …"); wiederkehrende Formeln („Das ist kein Grund …",
+„Entscheidend ist …", „Genau an dieser Stelle …") nicht mehrfach im selben Text. Externes
+Lektorat auch kritisch prüfen: Vorschläge, die der Zielgruppen-Sprache (Kundin/Kundschaft
+statt Patientin, siehe `AGENTS.md` §1) oder dem Angst-Verbot (§9) widersprechen, **nicht**
+übernehmen. Details: `AGENTS.md` §9.
+
+**Dritter Nachtrag (Leonie, 2026-09):** Wenn derselbe Text mehrfach flaggt wird, liegt es
+meist an einem **Makro-Muster pro Absatz** (abstrakte These → Beispiel → verallgemeinernder
+Schluss-Satz), nicht mehr an einzelnen Wörtern. Konkret: keinen generalisierenden Schluss-Satz
+an jeden Absatz hängen (auf dem konkreten Detail enden reicht); FAQ-Antworten mit der Handlung
+beginnen, nicht mit einer Diagnose-These davor; Listenpunkte wirklich unterschiedlich bauen
+(Länge, Beispiel ja/nein, Handlung vs. Konsequenz); konkrete, leicht „unrunde" Details (eine
+Zahl, ein beiläufiger Nebensatz) statt glatter Kausalketten. Details: `AGENTS.md` §9.
+
+**Vierter Nachtrag — Grundproblem (Leonie, 2026-09), nach fünf Prüfrunden am selben Text:**
+Wortweises Umformulieren hat wiederholt nicht gereicht, weil der Fehler nicht in einzelnen
+Wörtern lag, sondern in einer **Satzbau-Gewohnheit**: fast jeder Satz ist ein in sich
+geschlossenes, sauber aufgelöstes Mini-Argument (Situation nennen, im selben/nächsten
+Halbsatz tidy erklären). Jede Korrekturrunde hat neue Wörter in dieselbe Satzarchitektur
+eingesetzt — deshalb flaggte dieselbe Stelle immer wieder neu. **Wichtig:** Ein
+Grammarly-artiges Tool wird bei klarer, professionell strukturierter B2B-Sprache vermutlich
+nie auf null gehen — genau diese Klarheit verlangt auch Abschnitt 4 der Brand Voice, und das
+externe Lektorat riet ausdrücklich davon ab, den Text künstlich unperfekt zu machen. Flaggt
+eine Stelle nach zwei Überarbeitungsrunden **am Satzbau** (nicht nur am Wortlaut) weiterhin,
+ist das kein Signal für eine dritte Wortersatz-Runde, sondern ein Punkt, an dem Leonie aktiv
+gefragt wird, wie weit Richtung „bewusst unperfekt" gegangen werden soll. Details: `AGENTS.md`
+§9.
+
+**Fünfter Nachtrag — fachliche Präzision statt AI-Detection (Leonie, 2026-09):** Ein
+drittes, inhaltlich orientiertes Lektorat (kein AI-Detector) hat einen anderen Fehlertyp
+gefunden: zu absolute Alleinursache-Aussagen („X, das war der ganze Grund"), eine
+Formulierung, die implizit einen bestehenden Kanal komplett abschafft (Telefon-Terminvergabe
+klang wie abgeschafft, obwohl nur die parallele Handübertragung gemeint war), ein
+Rollen-Label, das nicht zur beschriebenen Aufgabe passte („Umsetzer" für reines
+Selbst-Ausprobieren), und eine zu binär formulierte Datenschutz-Frage bei Gesundheitsdaten
+(„passt das Tool, oder nicht?" statt eines Prüfauftrags). Vor Abgabe gegenlesen: Klingt eine
+Aussage nach der einzigen Ursache für ein mehrursächliches Problem? Klingt ein Umsetzungsschritt
+nach Abschaffung eines Kanals, den er nicht abschaffen soll? Passt ein Rollen-Label exakt zur
+beschriebenen Aufgabe? Ist eine Datenschutz-Aussage bei Gesundheitsdaten ein echter Prüfauftrag
+statt einer Ja/Nein-Frage? Details: `AGENTS.md` §9.
+
 ### 2d. Brand-Blacklist (AGENTS.md §9)
 Superlative („die beste Lösung", „einzigartig", „revolutionär") · Hype („disruptiv",
 „Gamechanger", „KI-Revolution") · Floskeln („state of the art") · Anglizismen („booken",
@@ -148,8 +214,11 @@ draft: true
 ```
 - **Titel = H1 = `<title>`-Tag** (kein separates SEO-Feld). ≤ 60 Zeichen ideal; evokativ
   länger ist bei persönlichen/Marken-Posts ok (Google kürzt in der SERP).
-- **Länge nach Beitragsart:** Fachbeitrag 900–1.400 · tiefer Leitfaden 1.500–2.200 ·
-  persönlicher Post 600–1.000 Wörter.
+- **Länge nach Beitragsart:** Fachbeitrag **1.300–1.800** · tiefer Leitfaden 1.500–2.200 ·
+  persönlicher Post 600–1.000 Wörter. **Korrektur (Leonie, 2026-09):** Fachbeitrag-Spanne
+  angehoben, war zu niedrig — mehrfach als zu kurz/oberflächlich zurückgemeldet, auch noch
+  bei ~1.200 Wörtern. Wortzahl ist aber nur ein Signal, nicht das Ziel selbst: Tiefe zuerst
+  (konkrete Beispiele, Gegenszenarien mitdenken, siehe §4), dann erst die Zahl prüfen.
 - **Build zur Kontrolle:** `hugo --source src/growthtogether.at -D -F` (extended,
   `--buildFuture` wegen Zukunftsdatum). Fehlt Hugo im Container → extended-Binary von
   GitHub-Releases laden. Der CI-Deploy hat Hugo ohnehin.
