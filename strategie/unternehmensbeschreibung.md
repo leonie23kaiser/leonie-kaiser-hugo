@@ -1,6 +1,6 @@
 # Unternehmensbeschreibung, Motivations-Text & Farbpalette
 
-*Fertige Bausteine für externe Profile (Verzeichnisse, EPU-Netzwerke, Canva, Social).
+*Fertige Bausteine für externe Profile (Verzeichnisse, EPU-Netzwerke, Social).
 Sie-Form, Brand Voice (`AGENTS.md`), externe Kurz-Copy **Praxen in Gesundheit & Wohlbefinden**
 (Ästhetik nur über Blog/Case Studies, nicht in offiziellen Texten). Stand: 2026-10-15
 (Sprache an aktuellen Standard angeglichen, siehe AGENTS.md §9).*
@@ -37,7 +37,9 @@ Sie-Form, Brand Voice (`AGENTS.md`), externe Kurz-Copy **Praxen in Gesundheit & 
 
 *(Bewusst als **Ziel/Vision** formuliert – behauptet keine Kundenfälle, die es noch nicht gibt.)*
 
-## Farbpalette (für Canva, max. 5 Farben)
+## Brand-Farbpalette (Kurzfassung)
+
+Quelle der Wahrheit ist `assets/css/brand.css` (`:root`), Übersicht in `CLAUDE.md`. Die Kurzfassung hier gilt für externe Profile und Bilder.
 
 | # | Hex | Name | Verwendung |
 |---|---|---|---|
@@ -47,9 +49,9 @@ Sie-Form, Brand Voice (`AGENTS.md`), externe Kurz-Copy **Praxen in Gesundheit & 
 | 4 | `#CF982B` | Gold | Labels, sparsame Highlights |
 | 5 | `#FAF0E9` | Beige | Heller Hintergrund |
 
-- **Textfarbe (Neutral):** `#1D2228` (fast-schwarz) – falls Canva einen 6. Slot erlaubt.
+- **Textfarbe (Neutral):** `#1D2228` (fast-schwarz).
 - Website-Basisviolett ist eigentlich `#6B2C8C`; fürs neue Hero-Bild wurde das tiefere
-  `#530049` verwendet. Für Canva `#530049` empfohlen (passt zum aktuellen Hero).
+  `#530049` verwendet (passt zum aktuellen Hero).
 
 ---
 

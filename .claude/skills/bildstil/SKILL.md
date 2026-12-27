@@ -13,9 +13,26 @@ Bei jedem Bildauftrag den Stilblock (A) an das Motiv hängen, eine Vorlage aus B
 nutzen und bei mitgegebenen Referenzbildern die Zeilen und Regeln aus C anwenden.
 Der Stilblock wird ohne Änderung angehängt.
 
+## Grundsatz: stimmig, nicht gleich (Leonie, 2026-12)
+
+Die Bilder eines Blogs dürfen verschieden aussehen (Person in der Praxis, Stillleben als
+Sinnbild, Detail, Schaubild), müssen aber als Reihe zusammenpassen: gleiche Farbwelt, gleiches
+Licht und ein paar wiederkehrende Elemente, damit man ein System dahinter erkennt und nichts
+willkürlich zusammengestellt wirkt. Stillleben sind eine Anregung von Ankerkern, aber keine
+Kopie: Deine Version ist wärmer (helles Holz, Grünpflanze, Petrol statt Dunkelblau) und passt
+zu den Praxisfotos. Nichts Technisches oder Roboterhaftes.
+
+Wiederkehrende Elemente (Vorschlag von Claude, Leonie hatte nur das Prinzip genannt; im
+Stilblock verankert): Licht von links, helles Holz, eine Grünpflanze (auch nur angedeutet),
+Petrol als einziger kräftiger Farbton, Senfgold nur als kleiner Akzent. Die Brand-Farbpalette
+liegt in `assets/css/brand.css` und `CLAUDE.md`.
+
+Ärztinnen und Ärzte dürfen nur bei Posts über privatärztliche Gesundheitszentren vorkommen,
+dann ohne Stethoskop und Spritze.
+
 ## Block A, Stilblock
 
-Erzeuge ein ruhiges, dokumentarisches Foto aus dem Alltag einer kleinen Gesundheitspraxis (die Praxisart steht im Motiv, zum Beispiel Physiotherapie, Ergotherapie oder Ernährungsberatung). Verlangt das Motiv ein Schaubild, erzeuge stattdessen eine flache Vektorgrafik. Verlangt es ein Sinnbild, erzeuge ein ruhiges Stillleben aus zwei bis drei einfachen Gegenständen (Holz, Papier, Glas, einer davon in Petrol) auf hellem Holztisch vor heller Wand, fotorealistisch wie ein sauberes 3D-Rendering, ohne Personen. Licht beim Foto: weiches, warmes Tageslicht seitlich vom Fenster, keine harten Schatten, geringe Schärfentiefe, Ausschnitt halbnah bis halbtotal. Personen sind erfunden, Anfang bis Mitte 40, mit ruhigem, freundlichem Ausdruck und schlichter Kleidung in Petrol, Weiß und Beige. Farbwelt: Petrol #086584, Salbei-Türkis #5FA2A0, Beige #FAF0E9, Senfgold #CF982B als sparsamer Akzent, Dunkelgrau #1D2228 für Linien. Violett #6B2C8C kommt nur als kleiner Akzent in Grafiken vor. Grafiken bestehen aus flachen Flächen ohne Verlauf, gleichmäßig dicken Linien, abgerundeten Ecken und drei bis vier einfachen Symbolen. Der Hintergrund ist hell und aufgeräumt: helle Wände, helles Holz, Grünpflanzen, bei Grafiken Beige oder Weiß. Ein Drittel des Bildes bleibt ruhige, leere Fläche für eine später aufgesetzte Überschrift. Motivfelder: 1. Inhaberin oder Therapeut:in am Empfang oder Schreibtisch, 2. Behandlungsraum mit Therapeut:in und Patient:in, 3. Schaubild mit Symbolen, 4. Stillleben als Sinnbild. Standardformat: Querformat 16 zu 9.
+Erzeuge ein ruhiges, dokumentarisches Foto aus dem Alltag einer kleinen Gesundheitspraxis (die Praxisart steht im Motiv, zum Beispiel Physiotherapie, Ergotherapie oder Ernährungsberatung). Verlangt das Motiv ein Schaubild, erzeuge stattdessen eine flache Vektorgrafik. Verlangt es ein Sinnbild, erzeuge ein ruhiges Stillleben aus zwei bis drei einfachen Gegenständen (Holz, Papier, Glas, einer davon in Petrol) auf hellem Holztisch vor heller Wand, fotorealistisch wie ein sauberes 3D-Rendering, ohne Personen. Licht beim Foto: weiches, warmes Tageslicht seitlich vom Fenster, keine harten Schatten, geringe Schärfentiefe, Ausschnitt halbnah bis halbtotal. Personen sind erfunden, Anfang bis Mitte 40, mit ruhigem, freundlichem Ausdruck und schlichter Kleidung in Petrol, Weiß und Beige. Farbwelt: Petrol #086584, Salbei-Türkis #5FA2A0, Beige #FAF0E9, Senfgold #CF982B als sparsamer Akzent, Dunkelgrau #1D2228 für Linien. Violett #6B2C8C kommt nur als kleiner Akzent in Grafiken vor. Grafiken bestehen aus flachen Flächen ohne Verlauf, gleichmäßig dicken Linien, abgerundeten Ecken und drei bis vier einfachen Symbolen. Der Hintergrund ist hell und aufgeräumt: helle Wände, helles Holz, Grünpflanzen, bei Grafiken Beige oder Weiß. Ein Drittel des Bildes bleibt ruhige, leere Fläche für eine später aufgesetzte Überschrift. Wiederkehrende Elemente in Fotos und Stillleben: Licht von links, helles Holz, eine Grünpflanze (auch nur angedeutet), Petrol als einziger kräftiger Farbton. Motivfelder: 1. Inhaberin oder Therapeut:in am Empfang oder Schreibtisch, 2. Behandlungsraum mit Therapeut:in und Patient:in, 3. Schaubild mit Symbolen, 4. Stillleben als Sinnbild. Standardformat: Querformat 16 zu 9.
 
 Nicht im Bild: Schrift und Text (auch Logos, Beschriftungen, Zahlen und Preisanzeigen), Roboter, Hologramme, abstrakte Technik, Neonfarben, medizinische Geräte wie Spritzen, Stethoskop, Schloss, Schutzschild, Sternenkranz, Hacker-Hoodie, Panik-Mimik, Zettelstapel-Chaos.
 

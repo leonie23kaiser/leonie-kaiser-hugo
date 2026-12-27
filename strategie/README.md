@@ -47,7 +47,7 @@ Anfrage generierbar, nicht dauerhaft im Repo.
 | Datei | Zweck |
 |---|---|
 | [`linkedin-profil.md`](linkedin-profil.md) · [`linkedin-profil-en.md`](linkedin-profil-en.md) | LinkedIn-Headline, Info, Positionen (DE/EN). |
-| [`unternehmensbeschreibung.md`](unternehmensbeschreibung.md) | Verzeichnisse/Canva/Social + Farbpalette. |
+| [`unternehmensbeschreibung.md`](unternehmensbeschreibung.md) | Verzeichnisse/Social + Brand-Farbpalette. |
 | [`google-business-profile.md`](google-business-profile.md) | GBP: Kategorien, Beschreibung, Leistungen, Q&A. |
 | [`fotoshooting-leitfaden.md`](fotoshooting-leitfaden.md) | Praktischer Leitfaden für den Fotoshoot (GBP, LinkedIn, Website) — Shotlist, Bildsprache, Selbst vs. Fotograf:in. |
 

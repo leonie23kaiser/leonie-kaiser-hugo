@@ -246,7 +246,9 @@ senken".)
     nachsehen, welcher Typ zuletzt kam. Bei Typ 1 und 3 die **Praxisart nach dem Segment des
     Posts** wählen (Physiotherapie, Ergo, Osteopathie, Podologie, Ernährungsberatung,
     Heilpraktik/TCM, Hebammen, Massage, Logopädie, privatärztliches Gesundheitszentrum,
-    private Zahnmedizin; siehe `strategie/segmente.md`), nicht immer Physiotherapie.
+    private Zahnmedizin; siehe `strategie/segmente.md`), nicht immer Physiotherapie. Alle Typen müssen als Reihe zusammenpassen (gleiche
+    Farbwelt, gleiches Licht, wiederkehrende Elemente, siehe Grundsatz in `bildstil`), die
+    Bilder dürfen verschieden sein, aber nicht willkürlich wirken.
   - **Zwischenbild im Fließtext:** je nach Inhalt Vorlage 2 „Schaubild" (flache Vektorgrafik,
     drei bis vier Symbole, ohne Text, Querformat 16 zu 9) oder Vorlage 3 „Detail- oder
     Personenbild" (Foto im Nahbereich, Hochformat 4 zu 5). Enthält der Post konkrete Zahlen
