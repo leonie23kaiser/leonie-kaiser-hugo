@@ -50,8 +50,7 @@ Quelle der Wahrheit ist `assets/css/brand.css` (`:root`), Übersicht in `CLAUDE.
 | 5 | `#FAF0E9` | Beige | Heller Hintergrund |
 
 - **Textfarbe (Neutral):** `#1D2228` (fast-schwarz).
-- Website-Basisviolett ist eigentlich `#6B2C8C`; fürs neue Hero-Bild wurde das tiefere
-  `#530049` verwendet (passt zum aktuellen Hero).
+- Aubergine `#530049` ist die einzige Lila-Farbe der Marke (nur für Aktionen). Das frühere hellere Violett `#6B2C8C` wurde 2026-12 entfernt.
 
 ---
 

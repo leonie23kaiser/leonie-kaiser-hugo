@@ -87,7 +87,7 @@ Fertig. Ab jetzt kann Claude in jedem Chat das Repo sehen.
 Im Repo liegen zwei Dateien, die Claude bei **jedem Chat** mitliest:
 
 - **`AGENTS.md`** — dein Brand-Voice-Vertrag: Sie-Form, kein Sternchen-Gendern, „Chaos reduzieren"-Motiv, Wort-Whitelist, Wort-Blacklist (kein „revolutionär", kein „Gamechanger" usw.), Conversion-Ziel = Potenzialanalyse. **Diese Datei ist kanonisch** — bei Konflikt mit anderen Anweisungen gewinnt sie.
-- **`CLAUDE.md`** — die technischen Repo-Regeln: Brand-Farben (#086584 Teal, #CF982B Gold, #6B2C8C Violett), Schriftarten, FAQ-Kategorien, was Tabu ist (z.B. nie `git add -A`).
+- **`CLAUDE.md`** — die technischen Repo-Regeln: Brand-Farben (#086584 Teal, #CF982B Gold, #530049 Aubergine), Schriftarten, FAQ-Kategorien, was Tabu ist (z.B. nie `git add -A`).
 
 Du musst Brand-Voice also nicht jedes Mal erklären. Wenn Claude trotzdem mal abdriftet (z.B. duzt statt siezt): einfach sagen *„AGENTS.md beachten"* — sitzt sofort wieder.
 

@@ -23,9 +23,7 @@ These mirror `params.toml`. **If a colour changes, update both files.**
   --lk-teal-100:    #E7F4F4;   /* highlights */
   --lk-gold:        #CF982B;   /* labels */
   --lk-gold-soft:   #F1C50E;   /* sparse highlights */
-  --lk-violet:      #6B2C8C;   /* eyebrows, secondary CTA */
-  --lk-violet-soft: #EFE6F6;   /* pill background */
-  --lk-violet-line: #D9C5E8;   /* pill border */
+  --lk-plum:        #530049;   /* Aubergine: nur Aktionen (Buttons, CTAs) */
   --lk-beige:       #FAF0E9;   /* page background */
   --lk-ink:         #1d2228;   /* body text */
   --lk-mute:        #5b6572;   /* secondary text */
