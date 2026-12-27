@@ -1,8 +1,12 @@
-# Strategisches Konzept — Leonie Kaiser · KI & Digitalisierung
+# Strategisches Konzept — Leonie Kaiser · Digitalisierung & KI
 
 *Internes Arbeitsdokument. Konsolidiert aus AGENTS.md (Brand Voice, kanonisch),
 brand_position.md (Haltung), segmente.md (Zielgruppen-Schärfung), silicon-sampling.md
-(Marktforschung, synthetisch), Angebotsvorschläge und pilot-akquise.md. Stand: 2026-07-20.*
+(Marktforschung, synthetisch), Angebotsvorschläge und pilot-akquise.md. Stand: 2026-07-20,
+durchgesehen und aktualisiert 2026-12-18 (Jahreswechsel-Konsolidierung: Markt-Scope
+Österreich, Gewerbe-Status, Projektakte, Praxis-Kompass). Die konkreten, datierten
+nächsten Schritte stehen separat in `aktionsplan-start-2027.md` — dieses Dokument bleibt
+die Strategie, nicht die Checkliste.*
 
 > Preiszahlen sind synthetische Orientierungs-Korridore (Silicon Sampling / ESOMAR)
 > und mit echten Kundengesprächen zu validieren.
@@ -11,16 +15,21 @@ brand_position.md (Haltung), segmente.md (Zielgruppen-Schärfung), silicon-sampl
 
 ## 1. Kurzfassung
 
-KI- & Digitalisierungs-Expertin für kleine, **inhabergeführte Gesundheitspraxen**
+Digitalisierungs- & KI-Beraterin für kleine, **inhabergeführte Gesundheitspraxen**
 (Wahlarzt / privat / Selbstzahler) — privat bzw. selbst bezahlte Gesundheit, nicht reine
-Hochvolumen-Kassen-Akutmedizin. Zielpraxen: **2–10 (max. ~12) Mitarbeitende**, DACH-Raum
-(AT/DE/CH).
+Hochvolumen-Kassen-Akutmedizin. Zielpraxen: **2–10 (max. ~12) Mitarbeitende**. **Markt-
+Scope: Österreich zuerst** (Entscheidung 2026-12, Kap. 3) — Ausbau nach Deutschland erst
+mit eigener Compliance-Grundlage für deutsches Recht. Track B (Kap. 3) bleibt davon
+unberührt und läuft weiterhin DACH-weit über das warme Branchennetzwerk.
 
-**Marken-/Gewerbe-Fahrplan:** aktuell freies Gewerbe „KI & Digitalisierung" (Bezeichnung
-„KI- & Digitalisierungs-Expertin"). **Ab November 2026** geplanter Wechsel der Sparte auf
-**Unternehmensberatung** → ab dann Bezeichnung **„KI & Business Consultant"**. Bis dahin
-bewusst kein „Consulting/Beratung" im Marken-Auftritt (Unternehmensberatung ist ein
-reglementiertes Gewerbe).
+**Marken-/Gewerbe-Status (Stand 18.12.2026):** **Seit 15.12.2026 aktiv:** freies Gewerbe
+„Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik" (Sparte
+Information und Consulting, Fachgruppe Unternehmensberatung, Buchhaltung und
+Informationstechnologie/UBIT). Bezeichnung **„Digitalisierung & KI"** — kein
+„Consulting"/„Unternehmensberatung"/„Business Consultant" im Markenauftritt. Deshalb wird
+„Strategie"/„Beratung" bewusst nicht als eigenständiges, separat verrechnetes Produkt
+verkauft (geprüft 12.12.2026, siehe Kap. 5) — ein späterer Wechsel zur reglementierten
+Unternehmensberatung bleibt möglich, ist aber nicht geplant.
 
 **Positionierungs-Achse: schmerz-geführt + Compliance-first.** Nicht auf eine einzelne
 Nische festgelegt, sondern positioniert um (a) den **homogenen Kern-Schmerz**, der in jedem Segment gleich
@@ -273,8 +282,54 @@ ist nicht abtretbar. Leonie ist beim Verarbeiten personenbezogener Daten im Auft
 geeignete technische/organisatorische Maßnahmen, keine Lösung auf Datenschutz-Lücken. Sie
 übernimmt **nicht** die Gesamt-Haftung der Praxis. Konsequenzen bei Fehlern: Haftung/
 Schadenersatz für den eigenen Beitrag, im schlimmsten Fall DSGVO-Bußgelder und
-Reputationsschaden. Deshalb: **Berufshaftpflicht** abschließen, im Vertrag Leistungsumfang
-und Haftung klar begrenzen, und Datenschutz nie „mal eben" mitlaufen lassen.
+Reputationsschaden. Deshalb: **Berufshaftpflicht** abschließen (ob diese Gesundheitsdaten
+und KI-Einsatz abdeckt, prüfen — offener Punkt), im Vertrag Leistungsumfang und Haftung
+klar begrenzen, und Datenschutz nie „mal eben" mitlaufen lassen.
+
+### Rechtlicher Rahmen Österreich (Gesundheitsdaten) — was zusätzlich gilt
+
+*Quelle: Angebots-Check „KI für Gesundheitspraxen", Stand 02.12.2026, auf Basis
+Kursunterlagen Termin 11 & 13. Keine Rechtsberatung — Arbeitsgrundlage für Rückfragen
+beim Lehrgang und für die Abstimmung mit der Datenschutzberatung der Praxis.*
+
+Fast jeder Prozess einer kleinen Gesundheitspraxis landet in **Datenklasse 4** („besonders
+schützenswert") — schon die Tatsache, dass jemand Patient:in ist, verrät etwas über die
+Gesundheit. Welche Betriebsstufe/welcher Anbieter und welches Architektur-Muster dafür
+jeweils infrage kommen: `datenklassen-und-anbieter.md`. Vier Punkte gelten dadurch stärker
+als in anderen Branchen:
+
+- **Gesundheitsdaten (Art. 9 DSGVO):** Verarbeitung nur mit Ausnahme nach Art. 9 Abs. 2
+  (meist Behandlungsvertrag oder Einwilligung). **Jeder neue Zweck braucht eine eigene
+  Grundlage** — z. B. alte Patientenmails zum Anlernen eines Assistenten (deshalb nicht
+  Teil des E-Mail-Assistenten, siehe `service-katalog.md`).
+- **Berufsgeheimnis:** Gesundheitsberufe (z. B. Physiotherapeutinnen nach § 36
+  MTD-Gesetz) sind zur Verschwiegenheit verpflichtet; Gesundheitsgeheimnisse sind
+  zusätzlich nach § 121 StGB geschützt. **Das betrifft auch Leonie als Dienstleisterin**,
+  sobald sie beim Einrichten/Warten Zugriff auf Patientendaten hat — zusätzlich zum
+  AV-Vertrag braucht es eine eigene **Verschwiegenheitsvereinbarung**, plus eigene
+  Absicherung (Rechner, Zugänge, 2FA).
+- **Konzernsitz zählt, nicht nur der Server-Standort:** Ein US-Anbieter mit
+  Rechenzentrum in Frankfurt unterliegt trotzdem dem US Cloud Act. „EU-Hosting" allein
+  reicht bei Klasse-4-Daten nicht — der Sitz des Anbieters ist entscheidend (bereits in
+  `service-katalog.md`, „Wo Ihre Daten bleiben", berücksichtigt).
+- **Rollen:** Die Praxis ist Verantwortliche/Betreiberin nach AI Act; Leonie ist
+  Dienstleisterin bzw. Auftragsverarbeiterin, sobald sie Daten sieht — eigener AV-Vertrag
+  zwischen ihr und jeder Praxis.
+
+**Zwei zusätzliche Regeln für Nachsorge/Sichtbarkeit:** Werbe-Mails und -SMS brauchen nach
+**§ 174 TKG 2021** die vorherige Einwilligung (Ausnahmen nur eng für Bestandskunden) —
+betrifft die Nachsorge-/Reaktivierungs-/Bewertungs-Bausteine. Gesundheitsberufe nach
+MTD-Gesetz unterliegen zusätzlich einer **Werbebeschränkung (§ 39 MTD-Gesetz)**.
+
+**Markt-Scope: Österreich zuerst (entschieden 2026-12).** Die aktuelle Rechtsgrundlage
+hier ist **rein österreichisch** (MTD-Gesetz, § 121 StGB, § 174 TKG 2021 — in Deutschland
+gelten andere Normen, z. B. § 203 StGB für die Schweigepflicht, BDSG, UWG § 7 für
+Werbung). Deshalb: **aktive Kundenakquise (Track A) zunächst nur in Österreich**, dort
+echte Rechts-/Praxistiefe aufbauen (passt zur „Referenzen schlagen
+Nischen-Rätselraten"-Logik, siehe Kap. 1) — Deutschland erst aktiv bewerben, sobald die
+gleiche Compliance-Hausaufgabe für deutsches Recht gemacht ist. Das Zwei-Track-Netzwerk
+(Track B, Kap. 3) bleibt davon unberührt und läuft weiterhin DACH-weit, da dort die
+Insider-Glaubwürdigkeit über das persönliche Netzwerk zählt, nicht aktive Werbung.
 
 ---
 
@@ -305,16 +360,17 @@ neutrale Begriffe sind barrierefrei (Screenreader), amtlich unkritisch und zeitl
 
 ### SEO-Regel: kein „Wien"
 In SEO-Metadaten und Marketing-Texten **kein „Wien"** (Leonie ist aus Niederösterreich,
-Nische ist DACH-weit). Stattdessen „Niederösterreich" bzw. „Österreich/DACH".
-Ausnahme: rechtliche Pflichtangaben (Impressum WKÖ-Bezirk Wiener Neustadt,
-Datenschutzbehörde-Adresse) bleiben korrekt.
+Nische ist Österreich-weit — Markt-Scope seit 2026-12, Kap. 3). Stattdessen
+„Niederösterreich" bzw. „Österreich". Ausnahme: rechtliche Pflichtangaben (Impressum
+WKÖ-Bezirk Wiener Neustadt, Datenschutzbehörde-Adresse) bleiben korrekt.
 
 **Zweiter Grund für die Regel:** Leonie arbeitet remote und ist nicht durchgehend in
 Österreich — eine Stadt zu nennen würde „vor Ort" suggerieren. Statt eines Orts explizit
-**„ortsunabhängig / remote, DACH-weit"** positionieren. Ausnahme: strukturierte,
+**„ortsunabhängig / remote, Österreich-weit"** positionieren. Ausnahme: strukturierte,
 nicht-prosaische Profilfelder wie das Google-Business-Profile-Servicegebiet, wo Google
 ein reales Gebiet verlangt (das ist ein Datenfeld, kein Marketing-Fließtext, und
-bedeutet dort nicht „vor Ort").
+bedeutet dort nicht „vor Ort"). Track B (Pharma-/Gesundheits-KMU, Kap. 3) bleibt
+DACH-weit — die Regel gilt für die **aktive** Praxis-Vermarktung (Track A).
 
 ### Ehrlichkeits-Regel: keine erfundenen Beweise
 Kein Fake-Social-Proof — weder als Text noch als strukturierte Daten (Schema.org).
@@ -329,7 +385,7 @@ Leitmotiv „Chaos reduzieren": klare Prozesse, weniger Zettelwirtschaft, Entlas
 Personal, sondern spürbar zufriedenere Kundschaft *und* freie Abende für die Person an
 der Spitze, die sonst die Admin-Überstunden auffängt.
 
-**Ein CTA pro Seite:** kostenlose 30-Min-KI-Potenzialanalyse via Calendly — flankiert
+**Ein CTA pro Seite:** kostenlose 30-Min-Potenzialanalyse via Calendly — flankiert
 mit konkretem, branchenspezifischem Ergebnis + Referenz, nie mit „kostenlos, kein
 Verkaufsgespräch".
 
@@ -340,26 +396,49 @@ siehe Website-Session.)*
 
 ## 5. Angebote & Preise
 
-Angebots-Architektur: **KI-Potenzialanalyse (Einstieg, kostenlos — der Nutzen selbst) →
-Praxis-Automatisierungs-Projekt (Strategie → Roadmap → Implementierung) → laufende
-Betreuung (Retainer).**
+Angebots-Architektur, einheitlicher Wortlaut überall (Änderungsauftrag 05.12.2026,
+Umbenennung Schritt 2 am 18.12.2026):
+**Potenzialanalyse (Einstieg, kostenlos — der Nutzen selbst) → Praxis-Kompass → Umsetzung
+(Praxis-Start / Praxis-Plus) → laufende Betreuung.**
 
-1. **KI-Potenzialanalyse** — **30-Min-Videocall** (im Kalender 60 Min blocken, falls es
-   länger wird), Ist-Zustand + Zeitfresser + Datenschutz, 1–3 konkrete Ansatzpunkte.
+*„Praxis-Kompass" ersetzt die frühere Bezeichnung „Fahrplan" (Entscheidung 18.12.2026).
+Der Name steht noch auf der Website-FAQ als „Fahrplan" — dort gesondert nachziehen,
+sobald der neue Name final ist.*
+
+1. **Potenzialanalyse** — **30-Min-Videocall** (im Kalender 60 Min blocken, falls es
+   länger wird), Ist-Zustand + Zeitfresser + Datenschutz, 1–3 konkrete Ansatzpunkte —
+   darunter immer die Frage nach bereits privat genutzten KI-Tools mit Patientendaten
+   (Quick-Win: Umstieg auf Geschäftstarif + AV-Vertrag, kein eigener Preis-Baustein,
+   Details: `brand_data.md` Methodik Schritt 1) sowie nach der genutzten Praxissoftware.
    Kostenfrei. **Framing: „erste Klarheit / erste Einschätzung", nicht „vollständige
    Analyse"** — nimmt den „in 30 Min versteht die meine Praxis nicht"-Einwand vorweg.
-   Verkaufslogik: die Analyse selbst ist der Wert (gebrandete PPTX) — kein Gratis-Aufbau
-   ohne Vertrag. Details/Ablauf: `service-katalog.md`, `angebotsvorschlaege.md`.
-2. **Digitalisierung & Umsetzung** — Strategie → Roadmap → Implementierung →
-   Team-Einweisung. Als Website-Pakete: **Praxis-Start** (ein Leistungsbereich, ~1.490 €)
-   und **Praxis-Plus** (zwei bis drei Bereiche kombiniert, ~2.900–5.900 €). Konkrete
-   Bausteine: `service-katalog.md`, `angebotsvorschlaege.md`.
-3. **Laufende Betreuung (Retainer)** — monatlicher Check-in, Optimierung, feste
-   Ansprechpartnerin. Ab ~190 €/Monat. Von Anfang an als Vertrauens-Anker.
+   **Direktübergang in den Praxis-Kompass, möglichst im selben Termin:** ein kurzes,
+   gebrandetes 1–2-seitiges Dokument (Ist-Zustand, 1–3 priorisierte Ansatzpunkte) wird
+   noch im Call gezeigt/besprochen und danach zugeschickt — Idee: Entscheidung fällt
+   leichter, wenn die Praxis das Ergebnis live sieht, statt es isoliert später per Mail zu
+   bekommen (Erfahrungswert, noch nicht mit echten Terminen getestet). Technisch dafür ein
+   **vorbereitetes Template** nutzen (feste Struktur, nur Inhalte live ergänzen) statt pro
+   Termin ein Dokument von Grund auf neu zu generieren — in 30–60 Minuten ist für
+   Letzteres meist zu wenig Zeit. Kein Gratis-Aufbau ohne Vertrag; der Praxis-Kompass
+   selbst bleibt kostenlos, keine eigene Preis-Stufe. Details/Ablauf: `service-katalog.md`,
+   `angebotsvorschlaege.md`.
+2. **Praxis-Kompass** — auf Basis der Potenzialanalyse, klare Reihenfolge der Umsetzung.
+   Datenklassen-Bestimmung je Prozess, Details: `datenklassen-und-anbieter.md`. Alles
+   Schriftliche dazu wandert in die **Projektakte** (`brand_data.md` Methodik,
+   Abschnitt C).
+3. **Umsetzung** — Implementierung inklusive der Schulung „KI sicher im Praxisalltag"
+   mit Teilnahmenachweis (ersetzt die frühere „Team-Einweisung"). Als Website-Pakete:
+   **Praxis-Start** (ein Leistungsbereich, ~1.490 €) und **Praxis-Plus** (zwei bis drei
+   Bereiche kombiniert, ~2.900–5.900 €), Schulung in beiden Paketen enthalten, einzeln
+   buchbar zum Preis auf Anfrage. Konkrete Bausteine: `service-katalog.md`,
+   `angebotsvorschlaege.md`.
+4. **Laufende Betreuung** — monatlicher Check-in, Optimierung, feste Ansprechpartnerin.
+   Ab ~190 €/Monat. Von Anfang an als Vertrauens-Anker.
 
 **Separat — Pilot-Angebot (die ersten 2–3 Praxen, gestaffelt):** ein **kostenfrei**
-umgesetztes Praxis-Start-Paket (ein Leistungsbereich, fertig eingerichtet und eingewiesen)
-im Austausch für Feedback und — bei Zufriedenheit — eine Referenz unter echtem Namen.
+umgesetztes Praxis-Start-Paket (ein Leistungsbereich, fertig eingerichtet, inklusive
+Schulung „KI sicher im Praxisalltag") im Austausch für Feedback und — bei Zufriedenheit —
+eine Referenz unter echtem Namen.
 Gestaffelt starten (nicht alle gleichzeitig), damit aus den ersten gelernt wird.
 
 **Preise: die Website-Pakete sind der verbindliche Stand:**
@@ -376,11 +455,13 @@ Physio ~1.528 € · privatärztliche Gesundheitszentren ~2.032 € · Longevity
 Ernährungsberatung ~804 €. Sie stützen die Paketpreise, ersetzen sie aber nicht — die
 Pakete oben gelten. Details/Vorbehalt: `silicon-sampling.md`.*
 
-**Service-Katalog & Retainer-Abdeckung:** ausführlich als eigenes Dokument
+**Service-Katalog & Betreuungs-Abdeckung:** ausführlich als eigenes Dokument
 `strategie/service-katalog.md` (an die Website-Texte angeglichen). Kurzüberblick — vier
-Bereiche: **Termine & Anfragen** (inkl. Chat-, E-Mail- und Telefonassistent), **Dokumentation &
-Wissen**, **Nachsorge & Kundenbindung**, **Sichtbarkeit** (Vorlagen + Auffindbarkeit in
-KI-Suchen/GEO) — plus **technische & rechtliche Basis** als Querschnitt in jedem Projekt.
+Bereiche: **Termine & Anfragen** (inkl. Chat- und E-Mail-Assistent; kein
+Telefonassistent/Voicebot — im Gesundheitsbereich zu heikel, Entscheidung 05.12.2026),
+**Dokumentation & Wissen**, **Nachsorge & Kundenbindung**, **Sichtbarkeit** (Vorlagen +
+Auffindbarkeit in KI-Suchen/GEO) — plus **technische & rechtliche Basis** und die Schulung
+**„KI sicher im Praxisalltag"** als Querschnitt in jedem Projekt.
 
 ---
 
@@ -446,9 +527,13 @@ anonymisiert) als Case zu zeigen.
 ### Phase 1 — Tag 1–14: Zielliste & Vorbereitung
 - Zielliste: **10–15 Praxen**, Schwerpunkt Tier 1 (Physio, privatärztliche Gesundheitszentren), Praxen mit
   **einer Inhaberin/einem Inhaber** bevorzugt (kurze Entscheidungswege) — primär aus dem
-  eigenen Netzwerk, sonst DACH-weit remote (kein Wien-/Vor-Ort-Fokus, siehe Kap. 4 SEO-Regel).
+  eigenen Netzwerk, sonst Österreich-weit remote (kein Wien-/Vor-Ort-Fokus, siehe Kap. 4
+  SEO-Regel; Markt-Scope Österreich zuerst, Kap. 3).
 - Pilot-Umfang grob festlegen (welcher Leistungsbereich mit 2–3 zusammenhängenden
-  Automatisierungen realistisch in 2–4 Wochen einzurichten ist).
+  Automatisierungen realistisch in 2–4 Wochen einzurichten ist — **„Notizen
+  strukturieren" nicht als ersten Pilot wählen**: höheres Risiko bei Behandlungsnotizen,
+  laut Angebots-Check erst ab Phase 2. Guter erster Pilot: Termine & Anfragen oder
+  Vorlagen-Bibliothek/Praxis-Handbuch, Datenklasse niedrig bis mittel).
 - **Datenschutz-Mappe vorbereiten** (AV-Verträge, EU-Hosting-Nachweis, EU-AI-Act-Einstufung)
   — das ist bei Compliance-first-Positionierung das zentrale Vertrauensmittel und muss vom
   ersten Gespräch an belegbar sein, nicht nur behauptet.
@@ -500,6 +585,8 @@ Volle Vorlage inkl. Musterformulierung: `strategie/pilot-akquise.md`.
 
 *Quellen: `AGENTS.md`, `strategie/brand_position.md`, `strategie/segmente.md`,
 `strategie/silicon-sampling.md`, `strategie/brand_data.md`, `strategie/angebotsvorschlaege.md`,
-`strategie/pilot-akquise.md`. Marktzahlen synthetisch (ESOMAR ICC Code 2025), vor
+`strategie/pilot-akquise.md`, `strategie/datenklassen-und-anbieter.md`,
+`strategie/service-katalog.md`. Marktzahlen synthetisch (ESOMAR ICC Code 2025), vor
 Festlegung mit echten Gesprächen validieren. Umsetzungs-Status der Website wird in der
-separaten Website-Session getrackt, nicht hier.*
+separaten Website-Session getrackt, nicht hier. Konkrete, datierte nächste Schritte:
+`strategie/aktionsplan-start-2027.md`.*

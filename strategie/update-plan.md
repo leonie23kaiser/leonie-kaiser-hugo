@@ -77,6 +77,25 @@ Potenzialanalyse/Erstgespräch" oben).
 
 ---
 
+## Aus dem Änderungsauftrag 05.12.2026 (einmalig, mit Termin)
+
+*Nach Leonies Entscheidungen zu Punkten 2.2/2.3/2.6/4 des Transfer-Dokuments. Teil A ist
+bereits umgesetzt (Feature-Branch, wartet auf Review/Merge). Diese Liste ist für die noch
+offenen, terminierten Folgeschritte.*
+
+| Aufgabe | Fällig | Notiz |
+|---|---|---|
+| Teil B (Impressum/Gewerbe) live schalten | **15.12.2026** | liegt vorbereitet auf dem Feature-Branch, separater Commit, noch nicht gemergt |
+| GISA-Zahl aus neuem Auszug eintragen | bis 15.12.2026 | Platzhalter in `layouts/impressum/single.html` ersetzen |
+| Klären: Handelsgewerbe zurücklegen oder zusätzlich behalten | bis 15.12.2026 | entscheidet, ob ein oder zwei Gewerbe im Impressum stehen (Kap. 6) |
+| Google-Unternehmensprofil umstellen (Kategorie, Beschreibung) | ab Bestätigung Gewerbe | Vorlage in `google-business-profile.md`, von Leonie selbst live einzutragen |
+| LinkedIn-Profil umstellen (Headline, Erfahrung, Services-Tags) | ab Bestätigung Gewerbe | Vorlage in `linkedin-profil.md`, von Leonie selbst live einzutragen |
+| Preis der Schulung „KI sicher im Praxisalltag" festlegen | offen | bis dahin „Preis auf Anfrage" auf der Website (Kap. 6) |
+| Teil C: Website auf Zertifizierungs-Abschluss umstellen | **nach Bestätigung ab 09.12.2026** | genauer Titel aus der Bestätigung nötig, siehe Kap. 6 — noch nicht begonnen |
+| Content-Export-Skript bauen + laufen lassen | nach Teil A/B/C | `tools/content-export.py`, siehe Änderungsauftrag Kap. 5 |
+
+---
+
 ## Asana-Task-Liste (copy-paste)
 
 | Task | Auslöser / fällig | Notiz |

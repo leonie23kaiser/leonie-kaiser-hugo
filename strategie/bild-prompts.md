@@ -105,7 +105,7 @@ dazu bereits generierte Bild kann als Backup ins Repo, falls es später zu einem
 passt (z. B. Post #8, sofern dort eine Desk-Szene noch nicht belegt ist).
 
 **Zwischenbild (Grafik, überarbeitet — Zwei-Spalten-Vergleich war nicht aussagekräftig
-genug):** Schlichte Vektor-Grafik in Marken-Farben (Teal `#086584`, Violett `#6B2C8C`, Ink
+genug):** Schlichte Vektor-Grafik in Marken-Farben (Teal `#086584`, Aubergine `#530049`, Ink
 `#1D2228`): in der Mitte ein Icon für die Praxis (stilisiertes Gebäude- oder
 Standort-Symbol) mit der Beschriftung „Ihre Praxis-Daten", davon ausgehend drei dünne
 Linien zu drei Icons am Rand: eine Lupe mit der Beschriftung „Google-Suche", ein

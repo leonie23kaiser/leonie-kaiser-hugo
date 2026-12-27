@@ -73,23 +73,47 @@ die Silicon-Sampling-Wahl von Physio als Tier-1-Segment mit echten Zahlen.
 Grundprinzip: **Erst der Prozess, dann das Tool.** KI ist der Verstärker, nicht die
 Lösung.
 
-1. **KI-Potenzialanalyse (30 Min, kostenlos).** Aufnahme von: Digitalisierungsgrad
+1. **Potenzialanalyse (30 Min, kostenlos).** Aufnahme von: Digitalisierungsgrad
    (Papier bis Cloud-Automatisierung), Zielen, den größten Zeitfressern und „hängt an
-   mir"-Stellen, sowie der Datenschutz-Lage (welche Gesundheitsdaten, wo). *Output:*
-   1–3 konkrete Quick-Wins + ehrliche Einschätzung, ob/wo KI lohnt (auch „brauchen Sie
-   nicht").
+   mir"-Stellen, sowie der Datenschutz-Lage (welche Gesundheitsdaten, wo). **Dazu gezielt
+   gefragt:** Nutzt das Team schon private KI-Tools (ChatGPT & Co.), ggf. auch mit
+   Patientendaten? Falls ja, wird das sofort als eigener Quick-Win benannt — Umstieg auf
+   den Geschäftstarif des Tools mit AV-Vertrag, unabhängig von einem größeren Projekt
+   (kein eigener Preis-Baustein, Teil der kostenlosen Analyse). *Output:* 1–3 konkrete
+   Quick-Wins + ehrliche Einschätzung, ob/wo KI lohnt (auch „brauchen Sie nicht").
 2. **Strategie & Roadmap.** Priorisierung jeder Idee nach **Hebel × Aufwand**;
    Datenschutz als Ausgangspunkt (kein US-Cloud-Kippen); realistischer Plan entlang der
-   vorhandenen Ressourcen.
+   vorhandenen Ressourcen. **Je Prozess die Datenklasse bestimmen** (öffentlich/intern bis
+   besonders schützenswert — Patientendaten landen fast immer in der höchsten Klasse);
+   danach Automatisierungs-Stufe und Modell/Anbieter passend dazu wählen, **so weit oben,
+   wie die Daten erlauben, so weit unten, wie nötig**; Anbieter-Check schriftlich
+   festhalten (nicht aus dem Gedächtnis — auch Anbietersitz prüfen, nicht nur
+   Server-Standort).
 3. **Implementierung & Automatisierung.** Umsetzung mit No-Code (n8n, Make) und
-   KI-Workflows; Integration in Bestandstools; **Team-Einweisung** (Leonie richtet ein,
-   nicht die Inhaberin).
+   KI-Workflows; Integration in Bestandstools. **Mit Testdaten bauen, nicht mit echten
+   Patientendaten** — erst die Praxis gibt vor dem Livegang frei. **Verträge vorher
+   klären:** Auftragsverarbeitungsverträge mit allen eingesetzten Tools, bei Daten der
+   höchsten Klasse zusätzlich eine eigene Verschwiegenheitsvereinbarung, dazu der eigene
+   AV-Vertrag zwischen Leonie und der Praxis. **Probelauf vor Umstellung:** die neue
+   Automatisierung läuft 2–4 Wochen testweise neben dem gewohnten Ablauf (z. B. Entwürfe/
+   Log-Modus statt live), bevor scharf geschaltet wird — niemand verliert den gewohnten
+   Ablauf, bevor der neue sich bewährt hat. **Freigabe-Grundsatz: die Praxis hat das letzte
+   Wort** — Nachrichten an Patient:innen/Klient:innen gehen nur nach Freigabe raus, nie
+   automatisch ungeprüft. **Betriebs-/Übergabehandbuch + Team-Einweisung** (Leonie richtet
+   ein, nicht die Inhaberin) — inklusive Prüfung nötiger KI-Kennzeichnung (z. B.
+   Chatbot-Hinweis nach Art. 50 AI Act).
 4. **Laufende Betreuung.** Monatlicher Check-in/Retainer; Systeme wachsen mit; niemand
    steht danach allein da.
 
 *Reproduzierbar heißt:* Eine außenstehende Person könnte mit diesen vier Schritten und
-den Kriterien (Hebel × Aufwand, Datenschutz-first, Team-Befähigung) dieselbe Beratung
-strukturieren.
+den Kriterien (Hebel × Aufwand, Datenschutz-first, Datenklassen-Bestimmung, Probelauf vor
+Umstellung, Freigabe-Grundsatz, Team-Befähigung) dieselbe Beratung strukturieren.
+
+*(Angelehnt an das Vorgehen von Ankerkern — einem KI-Umsetzer für Mittelstandsbetriebe ab
+~30 MA, kein direkter Konkurrent, aber mit übertragbarem Prinzip: erst verstehen, dann
+behutsam einführen. Details: Wettbewerbsanalyse, extern gepflegt, Stand 2026-12-01. Die
+Datenklassen-/Vertrags-Schritte stammen aus dem Angebots-Check „KI für Gesundheitspraxen",
+Stand 02.12.2026, und `strategie-konzept.md` Kap. 3, „Rechtlicher Rahmen Österreich".)*
 
 ### B) KI-Tool-Bewertung „Hebel vs. Hype" (Vorlage — ab jetzt füllen)
 
@@ -110,6 +134,32 @@ zitierfähiger „Hebel-vs-Hype"-Index.
 den nächsten 4 Wochen einmal durchbewerten. Danach hast du eine eigene Vergleichstabelle.
 → **Excel-Vorlage** dafür: `KI-Tool-Bewertung_Hebel-vs-Hype.xlsx` (Auto-Score + Urteil,
 Datenschutz als K.-o.-Kriterium; separater Download, wird lokal gepflegt wie der Testimonial-Tracker).
+
+### C) Die Projektakte (pro Projekt, ab Schritt 1)
+
+Jedes Projekt bekommt von Anfang an eine eigene Akte — Papier oder digitaler Ordner,
+Hauptsache an einem Ort. Dient als Nachweis bei Rückfragen (Praxis, einbezogene
+Datenschutzberatung, spätere Retainer-Übergabe) und als eigene Dokumentation der
+Verantwortlichkeiten.
+
+Enthält:
+- Potenzialanalyse-Output (Datenschutz-Lage, Quick-Wins, Ansatzpunkte) — Schritt 1.
+- Datenklassen-Einstufung je Prozess + Anbieter-Check schriftlich — Schritt 2, Details:
+  `datenklassen-und-anbieter.md`.
+- Auftragsverarbeitungsverträge, ggf. eigene Verschwiegenheitsvereinbarung — Schritt 3.
+- Nachweis, dass mit Testdaten gebaut wurde (kein Livegang mit echten Patientendaten vor
+  Freigabe) — Schritt 3.
+- Probelauf-Ergebnis + Freigabe-Vermerk der Praxis — Schritt 3.
+- Betriebs-/Übergabehandbuch + Schulungsnachweis „KI sicher im Praxisalltag" — Schritt 3.
+- Vermerk zur Datenschutz-Abstimmung, falls eine externe Fachperson einbezogen wurde
+  (Referral-Modell, Details: `service-katalog.md`).
+- Bei laufender Betreuung: Recheck-Protokolle. **Ohne Retainer:** schriftlicher Vermerk,
+  dass die laufende Überprüfung der Maßnahmen ab Übergabe bei der Praxis liegt (DSGVO
+  Art. 32 Abs. 1 lit. d trifft die verantwortliche Stelle, nicht Leonie — keine
+  Rechtsberatung, zur Einordnung).
+
+Keine eigene Preis-Position — die Akte entsteht als Teil der Umsetzung, nicht zusätzlich
+verrechnet.
 
 ---
 

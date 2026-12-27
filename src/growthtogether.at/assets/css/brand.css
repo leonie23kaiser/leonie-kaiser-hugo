@@ -12,10 +12,10 @@
 
 /* ─── TOKENS ─── */
 :root{
-  --teal-d:#086584;--teal:#5FA2A0;--gold:#CF982B;--goldl:#F1C50E;
+  --teal-d:#086584;--teal:#5FA2A0;--gold:#CF982B;--goldl:#F1C50E;--gold-text:#8A5F0A;
   --gray:#333333;--lblue:#E7F4F4;--beige:#FAF0E9;--lgreen:#EDF7F2;
   --bg:#edf7f2;--surface:#fff;--offset:var(--lgreen);
-  --text:#1c1c1c;--muted:#5a5a5a;--faint:#9a9a9a;
+  --text:#1c1c1c;--muted:#5a5a5a;--faint:#6f6f6f;
   --divider:#ddd8d0;--border:#ccc8bf;
   --r-sm:.375rem;--r-md:.5rem;--r-lg:.875rem;--r-xl:1.25rem;--r-2xl:2rem;--r-full:9999px;
   --sh-sm:0 2px 8px rgba(8,101,132,.09);
@@ -200,7 +200,8 @@ button{cursor:pointer;background:none;border:none;font:inherit;color:inherit}
 .sec-alt{background:var(--offset)}
 .sec-dark{background:var(--gray)}
 .slabel{font-size:var(--xs);font-weight:700;letter-spacing:.1em;
-  text-transform:uppercase;color:var(--gold);margin-bottom:var(--s3)}
+  text-transform:uppercase;color:var(--gold-text);margin-bottom:var(--s3)}
+.sec-dark .slabel{color:var(--gold)}
 .stitle{font-size:clamp(1.4rem,2.5vw,1.9rem);font-weight:800;letter-spacing:-.02em;
   color:var(--text);margin-bottom:var(--s5)}
 .stitle-inv{color:#fff}

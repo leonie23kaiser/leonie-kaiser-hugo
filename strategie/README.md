@@ -28,6 +28,7 @@ Anfrage generierbar, nicht dauerhaft im Repo.
 | Datei | Zweck |
 |---|---|
 | **[`strategie-konzept.md`](strategie-konzept.md)** | **Konsolidiertes Gesamt-Konzept.** Stand 2026-07-20. Hier zuerst nachschauen. |
+| **[`website-traffic-strategie.md`](website-traffic-strategie.md)** | **Operativer Traffic-/Lead-Fahrplan** (Blog, GEO, GBP, LinkedIn, Pilot-Akquise in Phasen). Stand 2026-10-13. |
 
 ### Detail-Quellen (speisen das Konzept)
 | Datei | Zweck |
@@ -46,8 +47,9 @@ Anfrage generierbar, nicht dauerhaft im Repo.
 | Datei | Zweck |
 |---|---|
 | [`linkedin-profil.md`](linkedin-profil.md) · [`linkedin-profil-en.md`](linkedin-profil-en.md) | LinkedIn-Headline, Info, Positionen (DE/EN). |
-| [`unternehmensbeschreibung.md`](unternehmensbeschreibung.md) | Verzeichnisse/Canva/Social + Farbpalette. |
+| [`unternehmensbeschreibung.md`](unternehmensbeschreibung.md) | Verzeichnisse/Social + Brand-Farbpalette. |
 | [`google-business-profile.md`](google-business-profile.md) | GBP: Kategorien, Beschreibung, Leistungen, Q&A. |
+| [`fotoshooting-leitfaden.md`](fotoshooting-leitfaden.md) | Praktischer Leitfaden für den Fotoshoot (GBP, LinkedIn, Website) — Shotlist, Bildsprache, Selbst vs. Fotograf:in. |
 
 *(Spiegelgeschichten-Copy ist in `story_bank.md` eingegliedert.)*
 

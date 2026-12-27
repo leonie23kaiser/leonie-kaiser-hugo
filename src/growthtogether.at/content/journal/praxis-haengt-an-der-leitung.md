@@ -1,7 +1,7 @@
 ---
 title: '„Ohne mich läuft hier nichts“ — wenn alles an der Leitung hängt'
 slug: "praxis-haengt-an-der-leitung"
-description: "Warum in kleinen Praxen so viel an der Leitung hängt, was wirklich hilft — und wer als KI- & Digitalisierungs-Expertin für kleine Praxen dahintersteht."
+description: "Wenn in Ihrer Praxis alles an einer Person hängt: Wie klare Abläufe, dokumentiertes Wissen und passende digitale Unterstützung Ihr Team entlasten können."
 date: 2026-08-04
 lastmod: 2026-08-04
 author: "Leonie Kaiser"
@@ -49,7 +49,7 @@ Das Kuriose daran: Meist fehlt es gar nicht an Informationen. Termine, Behandlun
 <figure class="float-right">
   <picture>
     <source srcset="/images/Bild-2.webp" type="image/webp">
-    <img src="/images/Bild-2.png" alt="Leonie Kaiser, Gründerin von Leonie Kaiser KI &amp; Digitalisierung, im Porträt" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:var(--r-xl);display:block">
+    <img src="/images/Bild-2.png" alt="Leonie Kaiser, Gründerin von Leonie Kaiser Digitalisierung &amp; KI, im Porträt" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:var(--r-xl);display:block">
   </picture>
 </figure>
 

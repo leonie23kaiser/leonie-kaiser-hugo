@@ -21,7 +21,7 @@ Brand Voice: Sie-Form, ruhig, kein Hype.*
 
 ## Das Pilot-Angebot (was Sie anbieten)
 
-Eine kompakte KI-Potenzialanalyse **plus 2–3 zusammenhängende, fertig eingerichtete
+Eine kompakte Potenzialanalyse **plus 2–3 zusammenhängende, fertig eingerichtete
 Automatisierungen in einem Themenfeld** (z. B. die gesamte Termin-Journey: Buchung,
 Erinnerung, Lückenfüllung, Recall — oder Erstanamnese + Dokumentations-Vorlage +
 Nachsorge) — kostenfrei oder stark vergünstigt. Im Gegenzug: ehrliches Feedback, ein
@@ -43,8 +43,9 @@ reguläres, bezahltes Projekt ohne Case-Study-Verpflichtung.
 
 **Wen ansprechen:** breit — jede kleine Gesundheitspraxis mit dem Kern-Schmerz, Schwerpunkt
 aber auf **Tier 1 (Physio/Therapiepraxen, privatärztliche Gesundheitszentren)**, weil dort am ehesten
-gewinnbar (siehe `segmente.md`). Idealerweise aus dem eigenen Netzwerk, sonst DACH-weit
-remote. Persönliche Einführung schlägt Kaltakquise. *(Kein Wien-Fokus — Leonie arbeitet
+gewinnbar (siehe `segmente.md`). Idealerweise aus dem eigenen Netzwerk, sonst Österreich-weit
+remote (Markt-Scope Österreich zuerst, `strategie-konzept.md` Kap. 3). Persönliche
+Einführung schlägt Kaltakquise. *(Kein Wien-Fokus — Leonie arbeitet
 remote und ist nicht durchgehend in Österreich; „lokal" heißt hier „übers Netzwerk
 gefunden", nicht „vor Ort".)*
 
@@ -59,8 +60,8 @@ gefunden", nicht „vor Ort".)*
 > **Pilotprojekt**.
 >
 > Konkret: Ich schaue mir mit Ihnen an, wo im Praxisalltag Zeit verloren geht, und
-> richte **die ersten zusammenhängenden Automatisierungs-Schritte** fertig ein —
-> datenschutzkonform. Für Sie kostenfrei; im Gegenzug würde ich mir
+> richte **die ersten zusammenhängenden Automatisierungs-Schritte** fertig ein, mit
+> Blick auf Datenschutz von Anfang an. Für Sie kostenfrei; im Gegenzug würde ich mir
 > Ihr ehrliches Feedback und — wenn es Ihnen etwas gebracht hat — ein kurzes Testimonial
 > wünschen.
 >

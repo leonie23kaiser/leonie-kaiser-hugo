@@ -10,7 +10,7 @@ als Rohmaterial für die Outlines), `strategie/linkedin-profil.md` (E-E-A-T), `A
 > (Autocomplete, „Ähnliche Fragen", Search Console) zu prüfen — die Keywords hier sind
 > begründete Vorschläge, keine gemessenen Zahlen.
 
-> **CTA-Grundsatz (alle Posts):** genau **ein** CTA — die kostenlose KI-Potenzialanalyse
+> **CTA-Grundsatz (alle Posts):** genau **ein** CTA — die kostenlose Potenzialanalyse
 > (kanonisch in AGENTS.md §12; kein Newsletter vorhanden). Das *Framing* pro Post
 > variieren (segmentspezifisches Ergebnis + ggf. Referenz), damit der CTA passend statt
 > generisch wirkt — nie „kostenlos, kein Verkaufsgespräch".

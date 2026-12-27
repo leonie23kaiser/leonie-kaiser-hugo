@@ -2,8 +2,8 @@
 title: 'Digitalisierung ist Chefsache: warum sie in der Praxis scheitert'
 slug: "digitalisierung-ist-chefsache"
 description: "Digitalisierung gelingt nicht allein durch den Einsatz eines neuen Tools. Warum Entlastung in Ihrer Praxis bei der Leitung anfängt und welche vier Rollen dabei zählen."
-date: 2026-09-15
-lastmod: 2026-09-15
+date: 2026-10-13
+lastmod: 2026-10-13
 author: "Leonie Kaiser"
 category: "KI in der Praxis"
 readingTime: 8
@@ -13,7 +13,7 @@ coverAlt: "Praxisleitung zeigt drei Kolleginnen und Kollegen etwas auf einem Tab
 coverCredit: "KI-generiert mit OpenAI, 2026"
 ctaHeadline: "Nächster Schritt: Klarheit für Ihre Praxis"
 ctaText: "In 30 Minuten schauen wir uns gemeinsam an, wo Ihre Praxis bei der Digitalisierung steht, welche Ziele Sie haben und wo aktuell die größten Engpässe liegen. Die Zusammenfassung bekommen Sie danach schriftlich."
-draft: true
+draft: false
 ---
 
 Eine Praxis führt eine Online-Terminbuchung ein. Anfangs klappt das ganz gut, aber schon nach ein paar Wochen greifen die ersten wieder zum Telefon, weil es schneller geht als sich einzuloggen, und irgendwann bucht kaum noch jemand online. Die Seite bleibt einfach stehen. Auf den ersten Blick sieht das nach einem schlechten Tool aus. Im Fachmagazin f&w (Bibliomed Verlag, Ausgabe 5/2026, S. 394) heißt es zur Digitalisierung im Krankenhaus, sie scheitere „nicht an fehlenden Tools, sondern an unklaren Prozessen". Eine leistungsfähige Prozessorganisation mit klar geregelten Aufgaben, Rollen und Schnittstellen sei demnach ein wesentlicher Teil des Fundaments jeder digitalen Transformation. Das deckt sich mit einem Muster aus meinem Beitrag <a href="/blog/praxis-haengt-an-der-leitung/">„Ohne mich läuft hier nichts"</a>: Hängt schon der Praxisalltag an einer Person, hängt jede Veränderung genauso an dieser Person. Ob die Online-Buchung, ein neues Dokumentationstool oder ein Chat-Assistent im Alltag ankommt, entscheidet sich bei der Praxisleitung. Sie übernimmt dabei vier Rollen, die im Folgenden konkret werden.
@@ -50,7 +50,7 @@ Eine Kundin schreibt abends über den Chat auf der Website und fragt nach den Ö
 
 ## Datenschutz von Anfang an einbeziehen
 
-Datenschutz muss von Beginn an in die Auswahl und Einführung digitaler Lösungen einbezogen werden, nicht erst, wenn eine Lösung schon läuft. Wer als Leitung ein neues Tool auswählt, klärt vorab den Zweck der Datenverarbeitung, die Rechtsgrundlage dafür und den Speicherort beim Anbieter. Dazu gehört ein Auftragsverarbeitungsvertrag, dazu gehört auch die Frage, wer im Team überhaupt Zugriff bekommt. Bei Gesundheitsdaten braucht es zusätzlich eine Prüfung, ob die technischen und organisatorischen Schutzmaßnahmen für den konkreten Anwendungsfall ausreichend sind. Im Zweifel lohnt sich ein kurzer Anruf bei einer Datenschutzberatung, bevor irgendjemand im Team damit arbeitet. Diese Fragen früh zu klären erspart es später, ein bereits eingeführtes Tool wieder zurückzunehmen, weil sich im Nachhinein ein Datenschutz-Problem zeigt. Mehr zur Einstufung von KI-Tools lesen Sie auf meiner Seite zum <a href="/eu-ai-act/">EU AI Act</a>.
+Datenschutz muss von Beginn an in die Auswahl und Einführung digitaler Lösungen einbezogen werden, nicht erst, wenn eine Lösung schon läuft. Wer als Leitung ein neues Tool auswählt, klärt vorab den Zweck der Datenverarbeitung, die Rechtsgrundlage dafür und den Speicherort beim Anbieter. Verarbeitet der Anbieter dabei personenbezogene Daten in Ihrem Auftrag, gehört dazu auch ein Auftragsverarbeitungsvertrag oder eine andere passende vertragliche Regelung, ebenso die Frage, wer im Team überhaupt Zugriff bekommt. Bei Gesundheitsdaten braucht es zusätzlich eine Prüfung, ob die technischen und organisatorischen Schutzmaßnahmen für den konkreten Anwendungsfall ausreichend sind. Im Zweifel lohnt sich ein kurzer Anruf bei einer Datenschutzberatung, bevor irgendjemand im Team damit arbeitet. Diese Fragen früh zu klären erspart es später, ein bereits eingeführtes Tool wieder zurückzunehmen, weil sich im Nachhinein ein Datenschutz-Problem zeigt. Mehr zur Einstufung von KI-Tools lesen Sie auf meiner Seite zum <a href="/eu-ai-act/">EU AI Act</a>.
 
 ## Wie Sie als Leitung anfangen, die Digitalisierung selbst zu tragen
 
@@ -76,7 +76,7 @@ Digitalisierung muss nicht als großes Projekt starten, mit Projektplan und Kick
 
 Ein Beispiel, bewusst vereinfacht: Eine Praxis möchte die Terminerinnerung künftig mithilfe eines digitalen Systems automatisieren, um den manuellen Aufwand für telefonische Erinnerungen zu reduzieren. Die Inhaberin testet das neue System selbst eine Woche lang, bevor es im Team vorgestellt wird. Eine Kollegin verwendet als Erste das Tool für die automatische Terminerinnerung und dokumentiert dabei auftretende Fragen oder Probleme.
 
-Vor der Einführung wird außerdem geprüft, wo der Anbieter die Daten speichert, und ein Auftragsverarbeitungsvertrag abgeschlossen, bevor überhaupt der erste Termin darüber läuft. Ebenso wird geklärt, welche organisatorischen oder individuellen Besonderheiten dabei berücksichtigt werden müssen. Erst danach läuft die Umstellung fürs ganze Team, mit einem festen Punkt im wöchentlichen Meeting für Fragen.
+Vor der Einführung wird außerdem geprüft, wo der Anbieter die Daten speichert, und, falls erforderlich, ein Auftragsverarbeitungsvertrag abgeschlossen, bevor überhaupt der erste Termin darüber läuft. Ebenso wird geklärt, welche organisatorischen oder individuellen Besonderheiten dabei berücksichtigt werden müssen. Erst danach läuft die Umstellung fürs ganze Team, mit einem festen Punkt im wöchentlichen Meeting für Fragen.
 
 Nach vier Wochen bucht die Kollegin am Empfang die Terminerinnerung nebenbei mit, so wie sie vorher das Erinnerungstelefonat nebenbei geführt hat, nur ohne die wiederholten Rückrufe wegen desselben Termins.
 
@@ -105,4 +105,4 @@ Die Verantwortung liegt bei der Praxisleitung, unabhängig davon, wer die techni
 
 Wenn Sie das Gefühl kennen, dass Digitalisierung in Ihrer Praxis immer wieder liegen bleibt, dann schauen wir uns das gern in einer kostenfreien Potenzialanalyse an: wo Ihre Praxis bei der Digitalisierung steht, welche Ziele Sie haben und wo aktuell die größten Engpässe liegen.
 
-Im nächsten Beitrag geht es darum, wie Ihre Praxis online und in KI-Suchen gefunden wird.
+Im nächsten Beitrag geht es darum, wie Ihre Praxis <a href="/blog/praxis-bei-google-sichtbar-machen/">online und in KI-Suchen gefunden wird</a>.

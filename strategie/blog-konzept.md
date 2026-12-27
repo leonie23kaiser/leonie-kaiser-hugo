@@ -28,7 +28,7 @@ Der Blog hat **drei Aufgaben**, in dieser Reihenfolge:
    jemandem, dem er nicht vertraut. Der Blog zeigt Haltung und Fachwissen, bevor das
    erste Gespräch stattfindet — der stärkste Vertrauensanker laut Marktforschung.
 3. **Zur Potenzialanalyse führen (Conversion).** Genau **ein** CTA pro Beitrag: die
-   kostenlose 30-Min-KI-Potenzialanalyse. Kein Newsletter, kein Download.
+   kostenlose 30-Min-Potenzialanalyse. Kein Newsletter, kein Download.
 
 **Was der Blog NICHT ist:** kein Tech-Tagebuch, kein Tool-Test-Blog, kein Hype-Kanal.
 KI bleibt Mittel zum Zweck. Das Thema ist immer der *Praxisalltag*, nicht die Technik.

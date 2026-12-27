@@ -18,7 +18,7 @@ mit Label `journal-live`), Testimonials von Pilot-Kundinnen.
 
 - Hugo Extended **0.123.7**
 - Self-hosted Fonts: **Cabinet Grotesk** (Display) + **Satoshi** (UI), kein Google Fonts
-- Brand-Tokens: Teal `#086584` / Gold `#CF982B` / Violett `#6B2C8C` / Beige `#FAF0E9`
+- Brand-Tokens: Teal `#086584` / Gold `#CF982B` / Aubergine `#530049` / Beige `#FAF0E9`
 - Eine zentrale CSS-Datei: `assets/css/brand.css`
 - Bilder: Source in `assets/images/`, `partials/picture.html` generiert WebP + responsive srcset
 - Schema.org JSON-LD `@graph`: Person + Organization + Service + FAQPage + AggregateRating + Reviews + BreadcrumbList

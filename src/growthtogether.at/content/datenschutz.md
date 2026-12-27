@@ -1,5 +1,5 @@
 ---
-title: "Datenschutzerklärung – Leonie Kaiser KI & Digitalisierung"
+title: "Datenschutzerklärung – Leonie Kaiser Digitalisierung & KI"
 description: "Datenschutzerklärung gemäß DSGVO und österreichischem Datenschutzgesetz."
 type: "datenschutz"
 url: "/datenschutz/"

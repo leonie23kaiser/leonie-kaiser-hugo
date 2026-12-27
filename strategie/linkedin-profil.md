@@ -2,9 +2,21 @@
 
 *Sie-Form, Brand Voice (`AGENTS.md`). Zielgruppe: der **Schirm** aus `segmente.md` — kleine,
 inhabergeführte Gesundheits- und Behandlungsbetriebe (Wahlarzt/privat/Selbstzahler). Stand:
-2026-07-09. Erfahrungsangabe ehrlich: **über 20 Jahre Berufserfahrung gesamt** = Pharma/
-Gesundheit (mehr als ein Jahrzehnt, ~13 J., 2005–2018) **+** strategische Unternehmensberatung
-(2021–2026) **+** heute KI-Beratung. Nie „20 Jahre Pharma".*
+2026-12-05 (Änderungsauftrag nach dem Live-Event: Bezeichnung „Digitalisierung & KI" statt
+„KI & Digitalisierung", „Unternehmensberatung" als Eigenbezeichnung entfällt komplett —
+Gewerbe bleibt freies IT-Gewerbe, kein Wechsel zur reglementierten Unternehmensberatung).
+Erfahrungsangabe ehrlich: **über 20 Jahre Berufserfahrung gesamt** = Pharma/Gesundheit (mehr
+als ein Jahrzehnt, ~13 J., 2005–2018) **+** selbstständige Business-Beratung (2021–2026)
+**+** heute KI-Beratung. Nie „20 Jahre Pharma".*
+
+### Sprachstandard Compliance-Aussagen — aktualisiert 2026-10-16
+
+Pauschale Konformitäts-Behauptungen („datenschutzkonform", „EU AI Act & DSGVO konform
+umgesetzt") sind sitegweit durch präzisere, rechtlich vorsichtigere Formulierungen ersetzt
+(siehe `website-traffic-strategie.md` Abschnitt 1, Vorbild `faq.md`: „datenschutzbewusst
+arbeiten" statt eine Konformität zu behaupten, die niemand zertifiziert). Alle Textbausteine
+unten sind entsprechend korrigiert — wer diese Datei vor dem 16.10. kopiert hat, hat noch die
+alte Formulierung im Profil stehen.
 
 ### Externe Kurz-Copy-Regel (Headline, Banner, GBP) — festgelegt 2026-07-09
 
@@ -21,16 +33,33 @@ in Headline/Banner auf.
 
 ## Slogan / Headline
 
-> KI & Digitalisierung für kleine Privatpraxen in Gesundheit & Wohlbefinden | Mehr Zeit
-> fürs Kerngeschäft – EU AI Act & DSGVO konform umgesetzt
+> Digitalisierung & KI für kleine Privatpraxen in Gesundheit & Wohlbefinden | Mehr Zeit
+> fürs Kerngeschäft – EU AI Act & DSGVO von Anfang an mitgedacht
 
 **Job Title** (im Erfahrungs-Eintrag): **bleibt „KI Consulting | Strategie & Business"** —
 unverändert lassen. Zielgruppe trägt die Headline, nicht der Titel.
 
 **Fixpunkt für alle Touchpoints (Headline, Banner, Website-Untertitel):**
-„KI & Digitalisierung" bleibt die Konstante — der Zielgruppen-Zusatz dahinter ist
-**„für kleine Privatpraxen in Gesundheit & Wohlbefinden"**. *(Bis Nov. 2026 — danach
-„KI & Business Consultant", siehe `strategie-konzept.md` Kap. 1 Marken-/Gewerbe-Fahrplan.)*
+„Digitalisierung & KI" bleibt die Konstante — der Zielgruppen-Zusatz dahinter ist
+**„für kleine Privatpraxen in Gesundheit & Wohlbefinden"**. *(Geändert 05.12.2026: die
+zuvor hier geplante spätere Bezeichnung „KI & Business Consultant" entfällt ersatzlos —
+Gewerbe bleibt ab 15.12.2026 freies IT-Gewerbe, siehe `strategie-konzept.md` Kap. 1
+Marken-/Gewerbe-Fahrplan.)*
+
+## Banner-Text (neu, 2026-10-16)
+
+Aktuell live läuft auf dem Banner noch die alte Formulierung „… einfach und
+**datenschutzkonform** umgesetzt" (siehe Audit `netzwerk-strategie.md` Kap. 1). Ein Banner
+ist Grafik, kein Fließtext — für die Konformitäts-Aussage fehlt dort der Platz für die nötige
+Einschränkung. Empfehlung: die Compliance-Aussage auf dem Banner ganz weglassen statt
+umzuformulieren, nicht nur sprachlich nachschärfen:
+
+> Digitalisierung & KI für kleine Privatpraxen · Gesundheit & Wohlbefinden
+
+Die Datenschutz-/EU-AI-Act-Botschaft steht bereits in der Headline (s. o., jetzt „von Anfang
+an mitgedacht") und im Über-mich-Text — dort ist Platz für die sorgfältige Formulierung, im
+Banner nicht. **Blockiert auf das neue Bannerfoto** (siehe Hinweis zu
+`fotoshooting-leitfaden.md` oben).
 
 ## Info / Zusammenfassung
 
@@ -38,23 +67,23 @@ unverändert lassen. Zielgruppe trägt die Headline, nicht der Titel.
 > – damit wieder Zeit bleibt fürs Wesentliche: die Arbeit am Menschen.
 >
 > Termine, Aufnahme, Nachsorge, wiederkehrende Verwaltung: Vieles davon lässt sich
-> datenschutzkonform automatisieren. Das Ergebnis ist mehr Zeit fürs Kerngeschäft – und ein
+> automatisieren – Datenschutz wird dabei von Anfang an mitgedacht. Das Ergebnis ist mehr Zeit fürs Kerngeschäft – und ein
 > reibungsloses, professionelles Erlebnis für Ihre Kund:innen. Das Persönliche bleibt: KI nimmt
 > Ihnen die Routine ab, nicht die Beziehung zu den Menschen.
 >
 > Wie ich arbeite:
 > 🧭 Erst die Prozesse, dann das Tool. KI ist der Verstärker, nicht das Ziel.
-> 🔒 Datenschutz ist der Ausgangspunkt, nicht das Kleingedruckte – EU AI Act und DSGVO von Anfang an.
+> 🔒 Datenschutz ist der Ausgangspunkt, nicht das Kleingedruckte: EU AI Act und DSGVO von Anfang an mitgedacht.
 > 💬 Ehrliches Nein: Reicht ein einfacher Ablauf, sage ich Ihnen das.
 > 🤝 Ich richte für Sie ein, Ihr Team wird eingewiesen – Sie werden nicht zur IT-Abteilung.
 >
 > Über 20 Jahre Berufserfahrung: mehr als ein Jahrzehnt in international regulierten Gesundheits-
 > und Pharmaunternehmen (u. a. Merck Healthcare, AbbVie, Baxter) – Digitalisierung, Marketing und
-> Projekte –, dazu mehrere Jahre strategische Unternehmensberatung und heute KI- und Prozessberatung
-> für Praxen. Ich kenne die Realität sensibler Daten und komplexer Abläufe – und übersetze sie in
-> einfache, alltagstaugliche Lösungen.
+> Projekte –, dazu mehrere Jahre Business-Beratung für Selbstständige und heute KI- und
+> Prozessberatung für Praxen. Ich kenne die Realität sensibler Daten und komplexer Abläufe –
+> und übersetze sie in einfache, alltagstaugliche Lösungen.
 >
-> Der erste Schritt ist eine kostenfreie KI-Potenzialanalyse: 30 Minuten, in denen wir schauen,
+> Der erste Schritt ist eine kostenfreie Potenzialanalyse: 30 Minuten, in denen wir schauen,
 > wo im Praxisalltag Zeit verloren geht und wo KI wirklich hilft – ehrlich, auch wenn sich etwas
 > nicht lohnt.
 >
@@ -63,9 +92,9 @@ unverändert lassen. Zielgruppe trägt die Headline, nicht der Titel.
 ## Aktuelle Rolle — Leonie Kaiser Consulting (KI Consulting | Strategie & Business)
 
 > Ich begleite kleine Privatpraxen in Gesundheit und Wohlbefinden dabei, ihren Praxisalltag zu
-> entlasten – datenschutzkonform, für mehr Zeit fürs Kerngeschäft und ein reibungsloses Kundenerlebnis.
+> entlasten – mit Datenschutz von Anfang an mitgedacht, für mehr Zeit fürs Kerngeschäft und ein reibungsloses Kundenerlebnis.
 >
-> • Kostenfreie KI-Potenzialanalyse: wo im Praxisalltag Zeit verloren geht und wo KI wirklich hilft
+> • Kostenfreie Potenzialanalyse: wo im Praxisalltag Zeit verloren geht und wo KI wirklich hilft
 > • Praxis-Automatisierung von der Analyse bis zur fertigen Umsetzung (Termine, Aufnahme, Nachsorge)
 > • Laufende Betreuung als feste Ansprechpartnerin – die Systeme wachsen mit
 > • Datenschutz (EU AI Act, DSGVO) als Ausgangspunkt jedes Systems
@@ -164,17 +193,22 @@ Digitalisierung, Prozesse) ausgerichtet — keine erfundenen Erfolge.*
 **Überblick (fertig zum Einfügen):**
 
 > Ich unterstütze kleine Privatpraxen in Gesundheit und Wohlbefinden dabei, ihren Praxisalltag zu
-> entlasten – datenschutzkonform und ohne technisches Vorwissen. Termine, Aufnahme, Nachsorge und
+> entlasten – mit Datenschutz von Anfang an mitgedacht und ohne technisches Vorwissen. Termine, Aufnahme, Nachsorge und
 > wiederkehrende Verwaltung lassen sich automatisieren, sodass wieder Zeit bleibt für das, worum es
 > wirklich geht: die Menschen. Ich fange bei Ihren Prozessen an, nicht beim Tool, und sage ehrlich,
 > wenn Sie für etwas gar keine KI brauchen. Datenschutz (EU AI Act, DSGVO) ist der Ausgangspunkt.
-> Erster Schritt: eine kostenfreie KI-Potenzialanalyse.
+> Erster Schritt: eine kostenfreie Potenzialanalyse.
 
 **Angebotene Serviceleistungen (aus LinkedIns Liste wählen):**
-- **Behalten:** Unternehmensberatung · Strategische Planung
-- **Entfernen:** Marketingberatung · E-Mail-Marketing · Marketingstrategie · Markenberatung ·
-  Brand Marketing · Content-Strategie
-- **Ergänzen (nächstliegend, was verfügbar ist):** IT-Beratung · Digitale Transformation · Projektmanagement
+- **Behalten:** Strategische Planung
+- **Entfernen (geändert 05.12.2026):** Marketingberatung · E-Mail-Marketing · Marketingstrategie ·
+  Markenberatung · Brand Marketing · Content-Strategie · **Unternehmensberatung** — Gewerbe bleibt
+  ab 15.12.2026 freies IT-Gewerbe, kein Wechsel zur reglementierten Unternehmensberatung; dieser
+  Service-Tag sollte deshalb nicht mehr geführt werden. *(Bei Gelegenheit mit der WKÖ-Beratung
+  absprechen, falls Unsicherheit zur Abgrenzung bleibt.)*
+- **Ergänzen (nächstliegend, was verfügbar ist):** IT-Beratung · Digitale Transformation ·
+  Projektmanagement · ggf. eine neutrale Entsprechung zu „Business-Beratung für Selbstständige",
+  falls LinkedIn eine passende Kategorie dafür anbietet
 
 **Preise:** „Sprechen Sie uns an, um mehr über die Preise zu erfahren." beibehalten (keine Preise öffentlich).
 

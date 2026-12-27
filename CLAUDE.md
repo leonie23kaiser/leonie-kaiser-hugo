@@ -35,23 +35,26 @@ FAQ accordion + category filter (`Alle / KI-Strategie / Kosten / EU AI Act & DSG
 
 Schema.org JSON-LD `@graph` in `partials/schema.html`: Person + Organization + Service + FAQPage + AggregateRating + Reviews + BreadcrumbList + AboutPage + ContactPage + WebSite + Speakable. AI/GEO file at `static/llms.txt`; AI bots explicitly allowed in `layouts/robots.txt` (generiert, nicht statisch).
 
-## Brand tokens (mirror `params.toml`)
+## Brand tokens (Quelle der Wahrheit: `assets/css/brand.css`, `:root`)
 
 | Token | Value | Use |
 |---|---|---|
-| `--lk-teal-900` | `#086584` | Primary, buttons, links |
-| `--lk-teal-600` | `#5FA2A0` | Secondary, gradients, hover |
-| `--lk-teal-50` | `#EDF7F2` | Soft section background |
-| `--lk-teal-100` | `#E7F4F4` | Highlights |
-| `--lk-gold` | `#CF982B` | Labels |
-| `--lk-gold-soft` | `#F1C50E` | Sparse highlights |
-| `--lk-violet` | `#6B2C8C` | Eyebrows, secondary CTA |
-| `--lk-violet-soft` | `#EFE6F6` | Pill background |
-| `--lk-violet-line` | `#D9C5E8` | Pill border |
-| `--lk-beige` | `#FAF0E9` | Page background |
-| `--lk-ink` | `#1d2228` | Body text |
-| `--lk-mute` | `#5b6572` | Secondary text |
-| `--lk-line` | `#ece3d8` | Borders, separators |
+| `--teal-d` | `#086584` | Primär: Links, Überschriften-Akzente (Hover `#064e65`) |
+| `--teal` | `#5FA2A0` | Sekundär: Grafiken, Verläufe, Hover-Rahmen (nicht für Text) |
+| `--gold` | `#CF982B` | Akzent: Linien, Icons, Sterne (nicht für Text auf Hell) |
+| `--gold-text` | `#8A5F0A` | Gold als Textfarbe auf hellem Grund (Labels `.slabel`) |
+| `--goldl` | `#F1C50E` | Sparsame Highlights |
+| `--lgreen` / `--bg` | `#EDF7F2` | Weiche Sektionen, Hero-Hintergrund |
+| `--lblue` | `#E7F4F4` | Highlights, Karten |
+| `--beige` | `#FAF0E9` | Seitenhintergrund |
+| `--gray` | `#333333` | Dunkle Sektion (`.sec-dark`) |
+| `--text` | `#1c1c1c` | Fließtext |
+| `--muted` | `#5a5a5a` | Sekundärtext |
+| `--faint` | `#6f6f6f` | Hinweise (WCAG AA, vorher `#9a9a9a`) |
+| `--divider` / `--border` | `#ddd8d0` / `#ccc8bf` | Trennlinien, Rahmen |
+| Plum (Override, hartcodiert) | `#530049` | **Alle Buttons/CTAs**, Promo-Karte (Hover `#3a0033`, hell `#6a2070`) |
+
+Rollen: Petrol = Orientierung, Aubergine = nur Aktionen, Gold = sparsamer Akzent. Brand-Überblick als PDF: `strategie/brand-overview/`.
 
 Fonts: **Cabinet Grotesk** (display, self-hosted) + **Satoshi** (UI, self-hosted) — DSGVO-konform, no Google Fonts.
 
@@ -158,3 +161,35 @@ Deploy-Workflow (`.github/workflows/deploy-pages.yml`) erzeugt nach jedem Cron-B
 Journal-Post (Label `journal-live`, Assignee `leonie23kaiser`). Pipelines, die
 Kunden-sichtbare Posts publishen, müssen diese Notify-Schiene benutzen — niemals
 stilles Auto-Publish.
+
+## Chatbot-Wissensbasis synchron halten
+
+`strategie/chatbot-wissensbasis.txt` ist die Frage-Antwort-Datei für den Chatbot (Upload in Chatbase). Sie spiegelt Aussagen der Website. **Ändert eine Session einen der folgenden Datenpunkte auf der Website, Leonie ausdrücklich darauf hinweisen, dass die Datei (und ggf. Chatbase) angepasst werden muss, und die Änderung anbieten:**
+
+- Preise und Pakete (`content/faq.md`, `llms.txt`, Leistungsseiten); Preise sind brutto
+- Leistungsbereiche und Inhalte (`data/branchen.yaml`)
+- Potenzialanalyse (Dauer, Ablauf) und Calendly-Link
+- Kontakt (E-Mail, Telefon)
+- EU-AI-Act- und DSGVO-Aussagen, vor allem Stichtage (`content/eu-ai-act/`, `content/dsgvo/`)
+- Über-mich-Daten (Erfahrung, selbstständig seit, Sprachen, Zertifizierung)
+- Zielgruppe und Ausschlüsse (`AGENTS.md`)
+
+Der System-Prompt im Chatbase-Feld (max. 2000 Zeichen) liegt nicht im Repo; Änderungen an Brand Voice oder Guardrails (`AGENTS.md`) ebenfalls melden.
+
+---
+
+## Offene Punkte → Asana (ab 25.12.2026, ergänzt 27.12.2026)
+
+- Leonies einzige To-do-Liste ist **Asana**. Offene Punkte, die sie nicht sofort erledigt, werden Asana-Aufgaben.
+- Ablauf: zuerst die Liste mit Datumsvorschlägen und Zeitschätzung zeigen, nach Leonies Freigabe anlegen.
+- Pro Hauptaufgabe: Leonie zugewiesen (`me`); Beschreibung = was genau zu tun ist + `Quelle: <Repo/Session>` + Link zum aktuellen Chat, den Claude selbst einfügt. Lässt er sich nicht ermitteln: Leonie danach fragen, nie erfinden.
+- **Zeitschätzung im Namen** (ihr Asana-Tarif hat kein Zeitfeld): `<Aufgabe> · ~20 Min`, Stufen 10/20/30/45/60/90 Min, darüber in Stunden (`· ~2 h`); nicht schätzbar: `· ? Min`. Hauptaufgabe = Summe der Unteraufgaben, jede Unteraufgabe mit eigener Schätzung.
+- **Zusammengehöriges bündeln:** ein Thema = eine Hauptaufgabe, die Schritte als Unteraufgaben. Unteraufgaben **ohne Zuständige und ohne Datum** (sonst erscheinen sie einzeln in „Meine Aufgaben“ und im Tagesplan). Nur trennen, wenn Schritte in verschiedene Wochen fallen („Teil 1“, „Teil 2“). Ausnahme: ⏰-Aufgaben bleiben eigene Hauptaufgaben.
+- **Tagesplanung:** Nennt Leonie ihre verfügbare Zeit, pro Stunde 50 Min Arbeit + 10 Min Pause rechnen und davon höchstens ~80 % verplanen (Rest Puffer). Lieber weniger Themen pro Tag, kein Hin- und Herspringen.
+- Fälligkeit realistisch verteilen (nicht alles in diese Woche).
+- Zeitkritisch (Behördenfrist, muss genau an diesem Tag passieren): Asana-Tag `deadline`. Der Connector kann keine Tags setzen: den Namen mit „⏰ “ beginnen und Leonie sagen, bei welchen Aufgaben sie den Tag setzen soll.
+- Jede ⏰-Aufgabe zusätzlich in Leonies Google Calendar eintragen, im Kalender **„Fristen“** (ID `5d605ab96ff8f0cbe690376df8662d8ae072f86961d21088fa68203955866799@group.calendar.google.com`; die Farbe kommt vom Kalender, keine eigene colorId setzen): Ganztagstermin, Titel „📌 Frist: <Aufgabe>“, Datum = Fälligkeit, Verfügbarkeit „frei“, Link zur Asana-Aufgabe in der Beschreibung. Ändert sich die Fälligkeit, den Termin mitziehen; wird die Aufgabe in Asana erledigt, den Termin löschen. Abgehakt wird nur in Asana. Ausnahme: „⏰ Tokenmaxxing“ (wöchentlich) kommt nicht in den Kalender. Klappt der Eintrag nicht, Leonie das einmal sagen.
+- Abschluss immer mit dem Satz: „✅ Alle offenen Punkte aus diesem Thread sind in Asana angelegt.“ und der Liste (Name mit Zeit, Datum, ⏰).
+- Ist danach nichts mehr offen, als letzte Zeile das Suchwort `#thread-erledigt`.
+- `offene-punkte.md` im Repo `lk-business` ist eine Altliste, die aufgelöst wird: keine neuen Einträge mehr.
+
