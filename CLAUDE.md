@@ -178,13 +178,18 @@ Der System-Prompt im Chatbase-Feld (max. 2000 Zeichen) liegt nicht im Repo; Änd
 
 ---
 
-## Offene Punkte → Asana (ab 25.12.2026)
+## Offene Punkte → Asana (ab 25.12.2026, ergänzt 27.12.2026)
 
 - Leonies einzige To-do-Liste ist **Asana**. Offene Punkte, die sie nicht sofort erledigt, werden Asana-Aufgaben.
-- Ablauf: zuerst die Liste mit Datumsvorschlägen zeigen, nach Leonies Freigabe anlegen.
-- Pro Aufgabe: Leonie zugewiesen (`me`); Beschreibung = was genau zu tun ist + `Quelle: <Repo/Session>` + Link zum aktuellen Chat, den Claude selbst einfügt. Lässt er sich nicht ermitteln: Leonie danach fragen, nie erfinden.
+- Ablauf: zuerst die Liste mit Datumsvorschlägen und Zeitschätzung zeigen, nach Leonies Freigabe anlegen.
+- Pro Hauptaufgabe: Leonie zugewiesen (`me`); Beschreibung = was genau zu tun ist + `Quelle: <Repo/Session>` + Link zum aktuellen Chat, den Claude selbst einfügt. Lässt er sich nicht ermitteln: Leonie danach fragen, nie erfinden.
+- **Zeitschätzung im Namen** (ihr Asana-Tarif hat kein Zeitfeld): `<Aufgabe> · ~20 Min`, Stufen 10/20/30/45/60/90 Min, darüber in Stunden (`· ~2 h`); nicht schätzbar: `· ? Min`. Hauptaufgabe = Summe der Unteraufgaben, jede Unteraufgabe mit eigener Schätzung.
+- **Zusammengehöriges bündeln:** ein Thema = eine Hauptaufgabe, die Schritte als Unteraufgaben. Unteraufgaben **ohne Zuständige und ohne Datum** (sonst erscheinen sie einzeln in „Meine Aufgaben“ und im Tagesplan). Nur trennen, wenn Schritte in verschiedene Wochen fallen („Teil 1“, „Teil 2“). Ausnahme: ⏰-Aufgaben bleiben eigene Hauptaufgaben.
+- **Tagesplanung:** Nennt Leonie ihre verfügbare Zeit, pro Stunde 50 Min Arbeit + 10 Min Pause rechnen und davon höchstens ~80 % verplanen (Rest Puffer). Lieber weniger Themen pro Tag, kein Hin- und Herspringen.
 - Fälligkeit realistisch verteilen (nicht alles in diese Woche).
 - Zeitkritisch (Behördenfrist, muss genau an diesem Tag passieren): Asana-Tag `deadline`. Der Connector kann keine Tags setzen: den Namen mit „⏰ “ beginnen und Leonie sagen, bei welchen Aufgaben sie den Tag setzen soll.
-- Abschluss immer mit dem Satz: „✅ Alle offenen Punkte aus diesem Thread sind in Asana angelegt.“ und der Liste (Name, Datum, ⏰).
+- Jede ⏰-Aufgabe zusätzlich in Leonies Google Calendar eintragen, im Kalender **„Fristen“** (ID `5d605ab96ff8f0cbe690376df8662d8ae072f86961d21088fa68203955866799@group.calendar.google.com`; die Farbe kommt vom Kalender, keine eigene colorId setzen): Ganztagstermin, Titel „📌 Frist: <Aufgabe>“, Datum = Fälligkeit, Verfügbarkeit „frei“, Link zur Asana-Aufgabe in der Beschreibung. Ändert sich die Fälligkeit, den Termin mitziehen; wird die Aufgabe in Asana erledigt, den Termin löschen. Abgehakt wird nur in Asana. Ausnahme: „⏰ Tokenmaxxing“ (wöchentlich) kommt nicht in den Kalender. Klappt der Eintrag nicht, Leonie das einmal sagen.
+- Abschluss immer mit dem Satz: „✅ Alle offenen Punkte aus diesem Thread sind in Asana angelegt.“ und der Liste (Name mit Zeit, Datum, ⏰).
+- Ist danach nichts mehr offen, als letzte Zeile das Suchwort `#thread-erledigt`.
 - `offene-punkte.md` im Repo `lk-business` ist eine Altliste, die aufgelöst wird: keine neuen Einträge mehr.
 
