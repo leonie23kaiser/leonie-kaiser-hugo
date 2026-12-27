@@ -126,11 +126,12 @@ Kurzfassung zum Nachschlagen beim Schreiben:
 5. **FAQ** (3–5 Fragen) — beim persönlichen Post optional.
 6. **Schluss:** CTA-Framing (die CTA-Box kommt automatisch aus dem Layout), branchen-
    spezifisches Ergebnis.
-7. **Zwei Bild-Ideen** im Report (Motiv + Stimmung + Suchbegriffe).
+7. **Zwei fertige Bildaufträge** im Report (Hero + Zwischenbild, nach dem Skill `bildstil`).
 
-**Bild-Ablauf:** Claude liefert Ideen → Leonie sucht Bilder in der Datenbank → Claude macht
-ALT-Text, Bildunterschrift, sprechenden Dateinamen, Hashtags/Social. Motiv: echt, ruhig,
-warm; keine Stock-Klischees (kein „Roboterhand tippt Hologramm").
+**Bild-Ablauf:** Claude liefert die fertigen Bildaufträge (Skill `bildstil`) → Leonie lässt die
+Bilder erzeugen und lädt sie hoch → Claude macht ALT-Text, Bildunterschrift, sprechenden
+Dateinamen, Hashtags/Social. Motiv: echt, ruhig, warm; keine Stock-Klischees (kein „Roboterhand
+tippt Hologramm").
 
 ## 5. Front Matter & Technik
 ```yaml

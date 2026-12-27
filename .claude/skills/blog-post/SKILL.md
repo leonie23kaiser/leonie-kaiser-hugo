@@ -227,19 +227,32 @@ senken".)
   der Ordner muss auf `main` also immer aktuell benannt sein, unabhängig vom Draft-Status
   des zugehörigen Blogposts (Bild-Umbenennung ist reine Ordnung, kein „live schalten").
   (Leonie, 2026-08 — Korrektur: Umbenennung blieb einmal fälschlich nur auf dem Branch.)
-- **Hero + optional 1 Zwischenbild** vorschlagen (Motiv, Stimmung, Suchbegriffe — siehe
-  Vorlage in `blog-einzelkonzepte.md`, Abschnitt „Bild-Ideen"). Leonie sucht/liefert das
-  passende Foto; danach `cover`/`coverAlt`/`coverCredit` im Front-Matter ergänzen.
-- **Immer zusätzlich englische Suchbegriffe für die Canva-Bildsuche mitliefern** — für Hero
-  und (falls als Foto gedacht) Zwischenbild, je 3–5 kurze Stock-Foto-Phrasen auf Englisch
-  (z. B. „healthcare practice owner reviewing tablet"). Ist das Zwischenbild eher eine Grafik
-  (z. B. eine Zeitleiste, ein Diagramm), **statt Suchbegriffen einen fertigen Bild-Prompt auf
-  Englisch** liefern, den Leonie direkt in ihr KI-Bildtool einfügen kann — mit Motiv, Stil
-  (flach/minimalistisch, kein Foto-Realismus), den Brand-Farben aus `CLAUDE.md` (`--lk-teal-900`
-  `#086584`, `--lk-teal-600` `#5FA2A0`, `--lk-beige` `#FAF0E9`, `--lk-gold` `#CF982B`) und dem
-  expliziten Hinweis „kein Rot/keine Alarmfarben, keine Roboterhand/Hologramm-Klischees".
-  Enthält der Post konkrete Zahlen/Daten (z. B. eine Zeitleiste), diese exakt so im Prompt
-  nennen, damit Grafik und Fließtext konsistent bleiben. (Leonie, 2026-09.)
+- **Hero + 1 Zwischenbild als fertige, kopierfähige Bildaufträge liefern — nach dem Skill
+  `bildstil`** (`.claude/skills/bildstil/SKILL.md`, dort Stilblock, Vorlagen und Beispielauftrag
+  lesen). Jeder Auftrag besteht aus: einem konkreten Motiv in zwei bis drei Sätzen, dem
+  Stilblock (Block A) unverändert und der Ausschlussliste. Keine reinen Suchbegriffe, keine
+  Canva-Suche mehr, keine englischen Stock-Foto-Phrasen. Leonie lässt das Bild im Bildwerkzeug
+  erzeugen und lädt es ins Repo; danach `cover`/`coverAlt`/`coverCredit` im Front-Matter
+  ergänzen. (Leonie, 2026-12.)
+  - **Hero:** Vorlage 1 „Titelbild" aus `bildstil` (Foto, Querformat 16 zu 9, linkes Drittel
+    frei für die Überschrift). Das Motiv kommt aus den Motivfeldern des Stilblocks
+    (Praxisalltag am Empfang oder Schreibtisch, Behandlungsraum) und passt zum tatsächlichen
+    Winkel des Posts.
+  - **Zwischenbild im Fließtext:** je nach Inhalt Vorlage 2 „Schaubild" (flache Vektorgrafik,
+    drei bis vier Symbole, ohne Text, Querformat 16 zu 9) oder Vorlage 3 „Detail- oder
+    Personenbild" (Foto im Nahbereich, Hochformat 4 zu 5). Enthält der Post konkrete Zahlen
+    oder Daten (z. B. eine Zeitleiste), diese im Auftrag nennen, damit Grafik und Fließtext
+    stimmen. Die Beschriftung setzt Leonie selbst später, weil im Bild keine Schrift
+    vorkommen darf.
+  - **Gegen bisherige Heros abgrenzen:** vorher `assets/images/blog/CREDITS.md` und
+    `strategie/bild-prompts.md` ansehen. Setting, Körperhaltung und Perspektive anders wählen
+    als bei den bisherigen Hero-Bildern (Person am Tresen oder Schreibtisch mit Tablet oder
+    Laptop ist schon mehrfach belegt; Alternativen: stehend, anderes Setting, andere
+    Perspektive). Den neuen Auftrag zusätzlich in `strategie/bild-prompts.md` unter dem Post
+    festhalten, wie dort vorgesehen.
+  - **Referenzbilder:** Gibt Leonie eigene Bilder mit, die Referenzzeilen und die Regeln aus
+    Block C von `bildstil` verwenden. Im Bild erscheinen nur erfundene Personen, nicht
+    Leonies Gesicht.
 - **Für jedes Bild (Cover wie Zwischenbild) immer einen ALT-Text mitliefern** — der Text, der
   angezeigt wird, falls das Bild nicht lädt, und der von Screenreadern vorgelesen wird. Kommt
   ins `coverAlt`-Feld bzw. `alt`-Attribut, nicht optional. (Leonie, 2026-08.)
