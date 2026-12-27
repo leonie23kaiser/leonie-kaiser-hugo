@@ -231,13 +231,19 @@ senken".)
   `bildstil`** (`.claude/skills/bildstil/SKILL.md`, dort Stilblock, Vorlagen und Beispielauftrag
   lesen). Jeder Auftrag besteht aus: einem konkreten Motiv in zwei bis drei Sätzen, dem
   Stilblock (Block A) unverändert und der Ausschlussliste. Keine reinen Suchbegriffe, keine
-  Canva-Suche mehr, keine englischen Stock-Foto-Phrasen. Leonie lässt das Bild im Bildwerkzeug
-  erzeugen und lädt es ins Repo; danach `cover`/`coverAlt`/`coverCredit` im Front-Matter
-  ergänzen. (Leonie, 2026-12.)
-  - **Hero:** Vorlage 1 „Titelbild" aus `bildstil` (Foto, Querformat 16 zu 9, linkes Drittel
-    frei für die Überschrift). Das Motiv kommt aus den Motivfeldern des Stilblocks
-    (Praxisalltag am Empfang oder Schreibtisch, Behandlungsraum) und passt zum tatsächlichen
-    Winkel des Posts.
+  englischen Stock-Foto-Phrasen. Leonie lässt das Bild im Bildwerkzeug erzeugen und lädt es
+  ins Repo; danach `cover`/`coverAlt`/`coverCredit` im Front-Matter ergänzen. (Leonie, 2026-12.)
+  - **Hero:** Vorlage 1 „Titelbild" aus `bildstil` (Querformat 16 zu 9, linkes Drittel frei für
+    die Überschrift). Das Motiv passt zum tatsächlichen Winkel des Posts.
+  - **Hero-Typ wechseln (Leonie, 2026-12):** Auf der Blog-Übersicht stehen alle Heros
+    nebeneinander, sie dürfen nicht gleich wirken. Bildtyp **nach Thema des Posts** wählen,
+    aber **nie denselben Typ wie bei den letzten zwei Posts**. Typen: (1) Person in der
+    Praxis (Foto), (2) abstraktes Bild in den Markenfarben, (3) Detail ohne Gesicht (z. B.
+    Hände, Terminbuch, Pflanze). Vorher in `CREDITS.md` und `strategie/bild-prompts.md`
+    nachsehen, welcher Typ zuletzt kam. Bei Typ 1 und 3 die **Praxisart nach dem Segment des
+    Posts** wählen (Physiotherapie, Ergo, Osteopathie, Podologie, Ernährungsberatung,
+    Heilpraktik/TCM, Hebammen, Massage, Logopädie, privatärztliches Gesundheitszentrum,
+    private Zahnmedizin; siehe `strategie/segmente.md`), nicht immer Physiotherapie.
   - **Zwischenbild im Fließtext:** je nach Inhalt Vorlage 2 „Schaubild" (flache Vektorgrafik,
     drei bis vier Symbole, ohne Text, Querformat 16 zu 9) oder Vorlage 3 „Detail- oder
     Personenbild" (Foto im Nahbereich, Hochformat 4 zu 5). Enthält der Post konkrete Zahlen
