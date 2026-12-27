@@ -27,8 +27,14 @@ Stilblock verankert): Licht von links, helles Holz, eine Grünpflanze (auch nur 
 Petrol als einziger kräftiger Farbton, Senfgold nur als kleiner Akzent. Die Brand-Farbpalette
 liegt in `assets/css/brand.css` und `CLAUDE.md`.
 
-Ärztinnen und Ärzte dürfen nur bei Posts über privatärztliche Gesundheitszentren vorkommen,
-dann ohne Stethoskop und Spritze.
+Ärztinnen, Ärzte und Stethoskop (Leonie, 2026-12): Kein Verbot, aber sehr sparsam. Bei Posts
+über Physiotherapie und andere Therapieberufe hat beides nichts im Bild zu suchen, denn
+Therapeut:innen sind keine Ärzt:innen. Nur wenn der Post wirklich von einer ärztlich geführten
+Gesundheitspraxis handelt, darf eine Ärztin oder ein Arzt vorkommen, und nur dann darf das
+Motiv ein Stethoskop nennen (es wird dann aus der Liste „Nicht im Bild“ dieses einen Auftrags
+gestrichen). Selten einsetzen, nie als Dauermotiv und nie als Klischee „Stethoskop locker um
+den Hals gelegt“, das Leonie bei Stockfotos stört; besser in der Hand oder auf dem Tisch.
+Spritzen und andere medizinische Geräte bleiben ausgeschlossen.
 
 ## Block A, Stilblock
 
