@@ -233,13 +233,16 @@ senken".)
   Stilblock (Block A) unverändert und der Ausschlussliste. Keine reinen Suchbegriffe, keine
   englischen Stock-Foto-Phrasen. Leonie lässt das Bild im Bildwerkzeug erzeugen und lädt es
   ins Repo; danach `cover`/`coverAlt`/`coverCredit` im Front-Matter ergänzen. (Leonie, 2026-12.)
-  - **Hero:** Vorlage 1 „Titelbild" aus `bildstil` (Querformat 16 zu 9, linkes Drittel frei für
-    die Überschrift). Das Motiv passt zum tatsächlichen Winkel des Posts.
+  - **Hero:** Vorlage 1 „Titelbild", 3 oder 4 aus `bildstil`, je nach Hero-Typ (Querformat
+    16 zu 9, rund ein Drittel ruhige Fläche). Das Motiv passt zum tatsächlichen Winkel des Posts.
   - **Hero-Typ wechseln (Leonie, 2026-12):** Auf der Blog-Übersicht stehen alle Heros
     nebeneinander, sie dürfen nicht gleich wirken. Bildtyp **nach Thema des Posts** wählen,
     aber **nie denselben Typ wie bei den letzten zwei Posts**. Typen: (1) Person in der
-    Praxis (Foto), (2) abstraktes Bild in den Markenfarben, (3) Detail ohne Gesicht (z. B.
-    Hände, Terminbuch, Pflanze). Vorher in `CREDITS.md` und `strategie/bild-prompts.md`
+    Praxis (Foto, Vorlage 1), (2) Stillleben als Sinnbild (Vorlage 4, im Stil der
+    Ankerkern-Blogbilder: wenige einfache Gegenstände auf Holztisch, ein Petrol-Akzent, kein
+    Mensch; passende Sinnbilder z. B. Sanduhr, Waage, Schublade, Schlüssel, Terminblock,
+    Pflanze, nicht Schloss oder Schutzschild), (3) Detail ohne Gesicht (z. B. Hände,
+    Terminbuch, Pflanze; Vorlage 3). Vorher in `CREDITS.md` und `strategie/bild-prompts.md`
     nachsehen, welcher Typ zuletzt kam. Bei Typ 1 und 3 die **Praxisart nach dem Segment des
     Posts** wählen (Physiotherapie, Ergo, Osteopathie, Podologie, Ernährungsberatung,
     Heilpraktik/TCM, Hebammen, Massage, Logopädie, privatärztliches Gesundheitszentrum,
