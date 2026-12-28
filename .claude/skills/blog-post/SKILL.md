@@ -174,10 +174,20 @@ senken".)
 - 4–6 **Seed-Begriffe** zum Thema vorschlagen (aus dem Redaktionsplan-Keyword abgeleitet).
 - Das Report-Template aus `strategie/keyword-check.md` ausgeben (Kurzform ab dem zweiten Mal,
   volle Anleitung nur, wenn Leonie explizit danach fragt oder es ihr erstes Mal ist).
-- **Stopp. Auf Leonies Testergebnisse warten** — nicht selbst weiterschreiben.
+- **Ergebnisse aus dem Repo statt Copy-Paste:** Die Keyword-Entscheidung entsteht im
+  separaten Keyword-Thread (Skill `post-keyword-recherche`) und wird dort nach
+  `strategie/keyword-research-*.md` committet und auf `main` gepusht. Deshalb vor dem
+  Warten und jedes Mal, wenn Leonie „Keyword-Check ist fertig" sagt: `git fetch origin main`
+  (bei Rückstand `git merge --ff-only origin/main`) und in den `strategie/keyword-research-*.md`
+  nach einem Abschnitt `## Post #N` mit „Finale Keyword-Entscheidung" suchen. Gibt es ihn,
+  kurz zusammenfassen (Primär-Keyword, Long-Tail, Begründung), Leonie fragen, ob das
+  übernommen werden soll, und dann weiter mit Schritt 3. Sie muss nichts kopieren.
+- Gibt es noch keinen Abschnitt: **Stopp. Auf Leonies Testergebnisse warten** — nicht
+  selbst weiterschreiben.
 
 ### Schritt 3 — 3 Headline-Vorschläge
-- Erst nachdem die Keyword-Ergebnisse da sind: Primär-Keyword + Long-Tail auswählen und
+- Erst nachdem die Keyword-Ergebnisse da sind (im Chat oder im Repo, siehe Schritt 2):
+  Primär-Keyword + Long-Tail auswählen und
   **3 Headline-Varianten** vorschlagen (Keyword natürlich integriert, ≤ 60 Zeichen wo möglich).
 - Auf Leonies Auswahl/Feedback warten.
 
