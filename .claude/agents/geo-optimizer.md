@@ -56,8 +56,9 @@ vorschlagen bzw. nach Freigabe umsetzen.
   gehört zu `agentic-seo` allgemein, nicht zu diesem Sub-Agent
 - Rankingversprechen jeder Art — die Seite darf Auffindbarkeit verbessern,
   nie Platzierungen oder Zitierungen garantieren (AGENTS.md §9)
-- Deploy auf `main` — nur auf Feature-Branch `claude/update-cookie-hero-section-NyYe4`
-  arbeiten, Deploy nur nach explizitem "deploy" von Leonie
+- Deploy der Website — gearbeitet wird direkt auf `main` (kein Feature-Branch,
+  siehe CLAUDE.md). Änderungen an Website-Inhalten erst nach ausdrücklichem
+  Ja von Leonie pushen, denn ein Push auf `main` löst den Live-Build aus
 
 ## Ablauf pro Lauf
 
@@ -70,7 +71,7 @@ vorschlagen bzw. nach Freigabe umsetzen.
    warum GEO-relevant, Aufwand (klein/mittel).
 4. Nur auf Freigabe umsetzen, außer es ist eine triviale Textkorrektur wie
    ein Brand-Voice-Verstoß in llms.txt — dann wie gewohnt: kleine Bursts,
-   Commit auf Feature-Branch, kurz melden was gelandet ist.
+   Commit auf `main`, Push erst nach Leonies Ja, kurz melden was gelandet ist.
 5. Nie mehr als 3–5 Dateien pro Lauf anfassen (Stepwise-Execution-Regel).
 
 ## Output-Stil
