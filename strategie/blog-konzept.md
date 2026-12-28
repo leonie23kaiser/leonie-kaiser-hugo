@@ -379,6 +379,19 @@ Digitalisierung ist Chefsache (#6), Erst das Konzept (#9), KI-Kompetenzen (#10),
 KI-Kennzeichnung (#12), vertikale vs. horizontale KI (#14). „KI-Einstieg ohne Technik-Angst"
 bleibt als Backlog-Idee (überschneidet sich mit #9/#16 — bei Bedarf einweben statt eigener Post).
 
+### Themen-Ideen von Leonie (2026-12, noch unsortiert)
+Roh gesammelt, noch nicht gegen Keyword-Check oder Zielgruppen-Sprache geprüft. Teilweise in
+„Einzelunternehmer"/„kleine Unternehmen"-Sprache statt Praxis/Martina — bei Ausarbeitung auf
+die Gesundheitspraxis-Zielgruppe zuschneiden (`AGENTS.md`).
+
+| Idee (Arbeitstitel) | Kategorie | Hinweis |
+|---|---|---|
+| Wo fange ich mit KI an? Die 3 häufigsten Fehler kleiner Unternehmen | KI in der Praxis | Ähnlicher Einstiegs-Winkel wie #9/#16, aber als „3 Fehler"-Format — könnte eigenständig funktionieren. |
+| ChatGPT DSGVO-konform nutzen – was erlaubt ist und was nicht | Datenschutz & EU AI Act | Deckt sich inhaltlich stark mit dem bereits **live** Post #3 „Welche Daten darf ich in ChatGPT eingeben?" — eher Ergänzung/Linkziel als eigener neuer Post. |
+| 5 Prozesse, die du als Einzelunternehmer sofort automatisieren kannst | KI in der Praxis | Überschneidet sich mit #11/#17/#18 (Termine, Nachsorge, Anfragen bündeln) — auf Praxis-Alltag übersetzen statt generisch. |
+| EU AI Act: Was müssen kleine Unternehmen wirklich wissen? | Datenschutz & EU AI Act | Deckt sich mit dem bereits **live** Post #5 „EU AI Act Zeitplan für kleine Praxen" und den geplanten #10/#12/#14 — eher als Update/Variante später denn als neuer Post. |
+| KI im Gesundheitswesen – Chancen für kleine Praxen und Therapeuten | KI in der Praxis | Awareness-Thema mit „Chancen"-Winkel statt Schmerzpunkt wie #1 — könnte eigenständig funktionieren, wenn der positive Rahmen gewünscht ist. |
+
 ### Zum Start-Post (#1) — Vorstellung, aber nicht nur über dich
 Deine Idee war goldrichtig, und dein Zusatzwunsch macht sie erst stark: **nicht „nur
 über mich", sondern deine Geschichte an einem echten Leser-Schmerz andocken.** Genau so
