@@ -9,8 +9,8 @@ description: >
   Planner/Trends/Google-Suche zu Praxis-/Gesundheits-Keywords teilt, oder fragt, was sie
   als Nächstes für die Keyword-Recherche eines Posts tun soll — auch ohne den Skill-Namen
   zu nennen. Führt den in `strategie/keyword-check.md` beschriebenen Zielgruppen-Intent-
-  Check aus, hält die Entscheidung in `strategie/keyword-research-*.md` fest und liefert
-  eine copy-paste-fertige Zusammenfassung zum Zurückgeben in den Blog-Thread.
+  Check aus und hält die Entscheidung in `strategie/keyword-research-*.md` fest. Der
+  Blog-Thread liest sie von dort, Copy-Paste nur auf ausdrücklichen Wunsch.
 ---
 
 # Post-Keyword-Recherche
@@ -62,10 +62,13 @@ Fällen aus der Datei.
    `git fetch origin main` und bei Abweichungen sauber mergen — der `blog-post`-Skill
    arbeitet parallel im selben Repo und pusht ebenfalls auf `main` (siehe dessen eigene
    Regel dazu in Schritt 10). Kurz melden, was committet/gepusht wurde.
-6. **Zusammenfassung für den Blog-Thread liefern** — copy-paste-fertig, im selben Format
-   wie Leonies Template, plus empfohlenes finales Keyword-Set und eine Ein-Satz-Begründung
-   mit Bezug auf `AGENTS.md`/`segmente.md`. Das gibt sie im anderen Thread ein, damit
-   dessen Schritt 3 (Headline-Vorschläge) starten kann.
+6. **Übergabe an den Blog-Thread über das Repo.** Der `blog-post`-Skill liest die
+   Entscheidung selbst aus dem Repo (Schritt 2 dort). Stelle sicher, dass der neue Abschnitt
+   `## Post #N` ein empfohlenes finales Keyword-Set (Primär + Long-Tail) und eine
+   Ein-Satz-Begründung mit Bezug auf `AGENTS.md`/`segmente.md` unter „Finale
+   Keyword-Entscheidung" enthält und auf `main` gepusht ist. Sage Leonie dann nur: „Im
+   Blog-Thread reicht: ‚Keyword-Check Post #N ist fertig'." Eine copy-paste-fertige
+   Zusammenfassung gibt es nur, wenn sie ausdrücklich danach fragt.
 
 ## Ton
 
