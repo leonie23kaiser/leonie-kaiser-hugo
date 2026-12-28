@@ -243,12 +243,22 @@ verstecken.
 ### Länge nach Beitragsart
 | Art | Wörter | Lesezeit | Wofür |
 |---|---|---|---|
-| **Standard-Fachbeitrag** | 900–1.400 | 4–6 min | die meisten Posts (Termine, Nachsorge, Sichtbarkeit …) |
+| **Standard-Fachbeitrag** | 1.300–1.800 | 6–9 min | die meisten Posts (Termine, Nachsorge, Sichtbarkeit …) |
 | **Tiefer Leitfaden** | 1.500–2.200 | 7–10 min | Kern-Themen, die ranken sollen (v. a. Datenschutz & EU AI Act) |
 | **Persönlicher Beitrag** | 600–1.000 | 3–4 min | der Vorstellungs-Post, LinkedIn-tauglich |
 
 Kürzer als 600 Wörter rankt selten; länger als 2.200 verliert die Handy-Leserin. Im
 Zweifel: so lang wie nötig, um die Frage vollständig zu beantworten — nicht länger.
+
+**Korrektur (Leonie, 2026-09):** Die untere Grenze beim Standard-Fachbeitrag war zu
+niedrig angesetzt — mehrfach als „zu kurz/zu oberflächlich" zurückgemeldet, auch noch bei
+1.100–1.260 Wörtern (Post #6). Ab sofort gilt die neue, höhere Spanne oben. **Wichtiger
+als die reine Wortzahl:** echte inhaltliche Tiefe (siehe `blog-konventionen.md` §4,
+„Echten Mehrwert liefern") — ein konkretes Beispiel pro Kernaussage, nicht nur die
+abstrakte Behauptung; ein Gegenszenario oder Einwand aktiv mitdenken („was, wenn der
+erste Versuch schon gescheitert ist"), statt nur den Idealfall zu beschreiben. Lieber
+diese Tiefe zuerst suchen und danach prüfen, ob die Wortzahl stimmt, als auf eine
+Zielzahl hin zu strecken.
 
 ### Front-Matter-Konvention (Journal-Layout)
 Das `layouts/journal/single.html` nutzt diese Felder:
@@ -368,6 +378,19 @@ Beispiele auf die Praxis übersetzen. Details/Quellen: `strategie/branchen-hinte
 Digitalisierung ist Chefsache (#6), Erst das Konzept (#9), KI-Kompetenzen (#10),
 KI-Kennzeichnung (#12), vertikale vs. horizontale KI (#14). „KI-Einstieg ohne Technik-Angst"
 bleibt als Backlog-Idee (überschneidet sich mit #9/#16 — bei Bedarf einweben statt eigener Post).
+
+### Themen-Ideen von Leonie (2026-12, noch unsortiert)
+Roh gesammelt, noch nicht gegen Keyword-Check oder Zielgruppen-Sprache geprüft. Teilweise in
+„Einzelunternehmer"/„kleine Unternehmen"-Sprache statt Praxis/Martina — bei Ausarbeitung auf
+die Gesundheitspraxis-Zielgruppe zuschneiden (`AGENTS.md`).
+
+| Idee (Arbeitstitel) | Kategorie | Hinweis |
+|---|---|---|
+| Wo fange ich mit KI an? Die 3 häufigsten Fehler kleiner Unternehmen | KI in der Praxis | Ähnlicher Einstiegs-Winkel wie #9/#16, aber als „3 Fehler"-Format — könnte eigenständig funktionieren. |
+| ChatGPT DSGVO-konform nutzen – was erlaubt ist und was nicht | Datenschutz & EU AI Act | Deckt sich inhaltlich stark mit dem bereits **live** Post #3 „Welche Daten darf ich in ChatGPT eingeben?" — eher Ergänzung/Linkziel als eigener neuer Post. |
+| 5 Prozesse, die du als Einzelunternehmer sofort automatisieren kannst | KI in der Praxis | Überschneidet sich mit #11/#17/#18 (Termine, Nachsorge, Anfragen bündeln) — auf Praxis-Alltag übersetzen statt generisch. |
+| EU AI Act: Was müssen kleine Unternehmen wirklich wissen? | Datenschutz & EU AI Act | Deckt sich mit dem bereits **live** Post #5 „EU AI Act Zeitplan für kleine Praxen" und den geplanten #10/#12/#14 — eher als Update/Variante später denn als neuer Post. |
+| KI im Gesundheitswesen – Chancen für kleine Praxen und Therapeuten | KI in der Praxis | Awareness-Thema mit „Chancen"-Winkel statt Schmerzpunkt wie #1 — könnte eigenständig funktionieren, wenn der positive Rahmen gewünscht ist. |
 
 ### Zum Start-Post (#1) — Vorstellung, aber nicht nur über dich
 Deine Idee war goldrichtig, und dein Zusatzwunsch macht sie erst stark: **nicht „nur
