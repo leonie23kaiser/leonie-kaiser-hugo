@@ -45,7 +45,8 @@ Persönliche bleibt geschützt: KI nimmt die Routine, nicht die Beziehung.
 
 **Zwei-Track-Strategie** (Entscheidung 2026-07-20): Neben dem Praxis-Kern läuft parallel
 ein zweiter, hochpreisiger Track auf **Pharma-/Gesundheits-KMU (10–50 MA)** — erschlossen
-warm über das eigene Branchennetzwerk aus einer ~20-jährigen Pharma-/Medtech-Laufbahn.
+warm über das eigene Branchennetzwerk aus ~13 Jahren im regulierten Pharma-/Medtech-Umfeld
+(Teil einer insgesamt ~20-jährigen Berufslaufbahn inkl. Beratung, Details Kap. 3).
 Dort wirkt die frühere Berufslaufbahn als echter Wettbewerbsvorsprung (Insider-
 Glaubwürdigkeit im regulierten Umfeld), den eine reine KI-Weiterbildung nicht liefert.
 Details: Kapitel 3, `zielgruppen-zwei-track.md`.
@@ -105,7 +106,9 @@ Arbeitszeit. Dazu zwei Dinge, die eine VA nicht leistet:
 1. **Strategie** — was in welcher Reihenfolge automatisiert wird, mit dem größten Hebel
    zuerst (aus 20 Jahren Projektmanagement/Strategie).
 2. **Compliance-Verantwortung** — EU AI Act und DSGVO Art. 9 bei Gesundheitsdaten; eine
-   VA berät dazu nicht und übernimmt keine Verantwortung.
+   VA berät dazu nicht und übernimmt keine Verantwortung. Das übernimmt hier Leonie
+   selbst — als Auftragsverarbeiterin für ihren eigenen Beitrag (Details: Kap. 3, „Wie
+   viel Verantwortung trägt Leonie?").
 
 Kernsatz (intern): *„Eine VA erledigt Aufgaben — ich sorge dafür, dass sie gar nicht erst
 anfallen, strategisch geplant und rechtlich abgesichert."* Auf der Website nur als
@@ -128,9 +131,11 @@ nie offen gegen VAs positionieren.
 > privat / Selbstzahler), die mit sensiblen Gesundheitsdaten arbeiten, ihren Alltag zu
 > entlasten — damit wieder Zeit bleibt fürs Wesentliche: die Arbeit am Menschen.
 
-**4 Anker-Kriterien** (alle müssen passen): inhabergeführt · klein (2–10, max. ~12
-Mitarbeitende) · sensible **Gesundheitsdaten** (DSGVO Art. 9) · lebt (auch) von
-Wahlarzt-/Privat-/Selbstzahler-Kundschaft und konkurriert übers Erlebnis.
+**4 Anker-Kriterien** (alle müssen passen):
+- inhabergeführt
+- klein (2–10, max. ~12 Mitarbeitende)
+- sensible **Gesundheitsdaten** (DSGVO Art. 9)
+- lebt (auch) von Wahlarzt-/Privat-/Selbstzahler-Kundschaft und konkurriert übers Erlebnis
 
 *Praxis-Größen zur Orientierung:* die meisten kleinen Gesundheitspraxen (Physio, Ernährung,
 Wahlarzt) sind **solo bis ~8 Mitarbeitende**; ab ~10–12 wird es eher eine größere
@@ -172,15 +177,19 @@ charakterisiert, was ihre Scores mit anhebt).*
 
 | Segment | Score | Projekt-OPP | Retainer/Mo |
 |---|:--:|:--:|:--:|
-| Physiotherapie / Therapiepraxen (Aushängeschild) | 11 | 1.528 € | 203 € |
+| Physiotherapie / Therapiepraxen | 11 | 1.528 € | 203 € |
 | privatärztliche Gesundheitszentren (IV/Hormone/Membership) | 12 | 2.032 € | 304 € |
 
-**Tier 2 — großes Ticket, aber erst mit Referenzen + belegbarer Compliance:**
+*Beide Tier-1-Segmente gleichwertig behandeln — keines davon als „Aushängeschild“ vorne
+anstellen, beide zuerst ansprechen.*
+
+**Tier 2 — höhere Einstiegshürde (Compliance-/Integrations-Nachweis Pflicht), erst mit
+Referenzen ansprechen:**
 
 | Segment | Score | Projekt-OPP | Hürde |
 |---|:--:|:--:|---|
-| Longevity / Präventionsmedizin | 13 | **5.012 €** | Integrations-/Compliance-Nachweis Pflicht, kein Wohlfühl-Framing |
-| Check-up / Vorsorgemedizin · Sportmedizin | 11 | ~2.000 €+ | Enterprise-Compliance, KIS-Integration, Haftungstiefe |
+| Longevity / Präventionsmedizin | 13 | **5.012 €** | mit Abstand größtes Ticket; Integrations-/Compliance-Nachweis Pflicht, kein Wohlfühl-Framing |
+| Check-up / Vorsorgemedizin · Sportmedizin | 11 | ~2.000 €+ | Ticket ähnlich Tier 1, aber höhere Hürde: Enterprise-Compliance, KIS-Integration (Anbindung an das Praxis-/Klinik-Informationssystem), tiefere Haftungsfragen |
 
 **Tier 3 — nur bei konkreter Anfrage (schwächer, solo-lastig):** Podologie (10),
 Ernährungsberatung (9), Osteopathie/Ergo/Logo/Hebammen/Massage/Heilpraktiker (8–9),
@@ -279,7 +288,10 @@ Nachweis-Material im Verkaufsprozess, nicht Website-Inhalt.
 absichern.)** Die **Praxis bleibt die Verantwortliche** (Controller) für ihre Daten — das
 ist nicht abtretbar. Leonie ist beim Verarbeiten personenbezogener Daten im Auftrag
 **Auftragsverarbeiterin** und haftet für **ihren Teil**: sauberes Setup, AV-Vertrag,
-geeignete technische/organisatorische Maßnahmen, keine Lösung auf Datenschutz-Lücken. Sie
+geeignete technische/organisatorische Maßnahmen. Sie haftet **nicht pauschal für
+Datenschutz-Lücken außerhalb ihres eigenen Zuständigkeitsbereichs** — z. B. die generelle
+DSGVO-Organisation der Praxis (eigenes Verzeichnis von Verarbeitungstätigkeiten,
+Mitarbeiterschulung außerhalb des eigenen Projekts) bleibt Sache der Praxis. Sie
 übernimmt **nicht** die Gesamt-Haftung der Praxis. Konsequenzen bei Fehlern: Haftung/
 Schadenersatz für den eigenen Beitrag, im schlimmsten Fall DSGVO-Bußgelder und
 Reputationsschaden. Deshalb: **Berufshaftpflicht** abschließen (ob diese Gesundheitsdaten
@@ -303,11 +315,15 @@ als in anderen Branchen:
   Grundlage** — z. B. alte Patientenmails zum Anlernen eines Assistenten (deshalb nicht
   Teil des E-Mail-Assistenten, siehe `service-katalog.md`).
 - **Berufsgeheimnis:** Gesundheitsberufe (z. B. Physiotherapeutinnen nach § 36
-  MTD-Gesetz) sind zur Verschwiegenheit verpflichtet; Gesundheitsgeheimnisse sind
+  MTD-Gesetz — Bundesgesetz über die Regelung der gehobenen medizinisch-technischen
+  Dienste) sind zur Verschwiegenheit verpflichtet; Gesundheitsgeheimnisse sind
   zusätzlich nach § 121 StGB geschützt. **Das betrifft auch Leonie als Dienstleisterin**,
   sobald sie beim Einrichten/Warten Zugriff auf Patientendaten hat — zusätzlich zum
   AV-Vertrag braucht es eine eigene **Verschwiegenheitsvereinbarung**, plus eigene
-  Absicherung (Rechner, Zugänge, 2FA).
+  technische Absicherung auf der eigenen Seite: Festplattenverschlüsselung auf allen
+  Geräten mit Datenzugriff, Zwei-Faktor-Authentifizierung auf allen Kunden-/Tool-Zugängen,
+  Passwort-Manager statt wiederverwendeter Passwörter, automatische Bildschirmsperre bei
+  Abwesenheit.
 - **Konzernsitz zählt, nicht nur der Server-Standort:** Ein US-Anbieter mit
   Rechenzentrum in Frankfurt unterliegt trotzdem dem US Cloud Act. „EU-Hosting" allein
   reicht bei Klasse-4-Daten nicht — der Sitz des Anbieters ist entscheidend (bereits in
@@ -446,8 +462,8 @@ Gestaffelt starten (nicht alle gleichzeitig), damit aus den ersten gelernt wird.
 | Paket | Umfang | Preis |
 |---|---|:--:|
 | Potenzialanalyse | 30 Min, Einstieg | kostenfrei |
-| Praxis-Start | ein Leistungsbereich | ~1.490 € |
-| Praxis-Plus | 2–3 Bereiche kombiniert | ~2.900–5.900 € |
+| Praxis-Start | ein Leistungsbereich plus Schulung | ~1.490 € |
+| Praxis-Plus | 2–3 Bereiche kombiniert plus Schulung | ~2.900–5.900 € |
 | Laufende Betreuung | monatlich, optional | ab ~190 €/Mo |
 
 *Synthetische Segment-Preiskorridore aus dem Silicon Sampling (Basis, nicht kundenseitig):
@@ -469,7 +485,7 @@ Auffindbarkeit in KI-Suchen/GEO) — plus **technische & rechtliche Basis** und 
 
 | Zweifel | Antwort |
 |---|---|
-| „Der Aufwand bleibt an mir hängen." | **Ich richte für Sie ein** — Ihr Team wird eingewiesen, Sie werden nicht zur IT-Abteilung. („Ich" = Leonie, „Sie" = die Praxisleitung.) |
+| „Der Aufwand bleibt an mir hängen." | **Ich richte für Sie ein** — Ihr Team wird eingewiesen, Sie werden nicht zur IT-Abteilung. |
 | „Datenschutz bei sensiblen Daten?" | EU AI Act & DSGVO als Ausgangspunkt, sichtbar belegt. |
 | „Versteckte Folgekosten?" | Transparente Fixpreise, vorab genannt. |
 | „Wer betreut das danach?" | Der Retainer — als Anker von Anfang an. |
