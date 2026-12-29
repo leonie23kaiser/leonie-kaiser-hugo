@@ -159,7 +159,8 @@ const doc = new Document({
       default: new Footer({ children: [new Paragraph({
         alignment: AlignmentType.CENTER,
         children: [
-          new TextRun({ text: "Synthetische Daten (ESOMAR ICC 2025) · Hypothesen, keine Fakten · Seite ", size: 16, color: MUTE }),
+          // Optional: DOCX_FOOTER_TEXT überschreibt den Standard-Text (z. B. für Blog-Lektorat).
+          new TextRun({ text: process.env.DOCX_FOOTER_TEXT || "Synthetische Daten (ESOMAR ICC 2025) · Hypothesen, keine Fakten · Seite ", size: 16, color: MUTE }),
           new TextRun({ children: [PageNumber.CURRENT], size: 16, color: MUTE }),
         ],
       })] }),

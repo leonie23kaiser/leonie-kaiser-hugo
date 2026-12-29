@@ -3,7 +3,7 @@ name: blog-post
 description: >-
   Geführter, mehrstufiger Ablauf für einen neuen Blogpost auf leoniekaiser.com — vom
   Redaktionsplan über Keyword-Check, Headline-Auswahl und Outline-Freigabe bis zum fertigen
-  Text (inkl. Word-Doc zum Korrekturlesen), Bildvorgaben und Hugo-Build-Check. Jeder Schritt
+  Text (inkl. Google Doc im Drive zum Korrekturlesen), Bildvorgaben und Hugo-Build-Check. Jeder Schritt
   wartet auf Leonies Freigabe, bevor der nächste beginnt. Use when: "nächsten Blogpost
   schreiben", "Post #<N> starten", "blog post erstellen", "weiter im Redaktionsplan", oder
   wenn ein Blogpost-Text fehlt/überarbeitet werden soll.
@@ -174,10 +174,20 @@ senken".)
 - 4–6 **Seed-Begriffe** zum Thema vorschlagen (aus dem Redaktionsplan-Keyword abgeleitet).
 - Das Report-Template aus `strategie/keyword-check.md` ausgeben (Kurzform ab dem zweiten Mal,
   volle Anleitung nur, wenn Leonie explizit danach fragt oder es ihr erstes Mal ist).
-- **Stopp. Auf Leonies Testergebnisse warten** — nicht selbst weiterschreiben.
+- **Ergebnisse aus dem Repo statt Copy-Paste:** Die Keyword-Entscheidung entsteht im
+  separaten Keyword-Thread (Skill `post-keyword-recherche`) und wird dort nach
+  `strategie/keyword-research-*.md` committet und auf `main` gepusht. Deshalb vor dem
+  Warten und jedes Mal, wenn Leonie „Keyword-Check ist fertig" sagt: `git fetch origin main`
+  (bei Rückstand `git merge --ff-only origin/main`) und in den `strategie/keyword-research-*.md`
+  nach einem Abschnitt `## Post #N` mit „Finale Keyword-Entscheidung" suchen. Gibt es ihn,
+  kurz zusammenfassen (Primär-Keyword, Long-Tail, Begründung), Leonie fragen, ob das
+  übernommen werden soll, und dann weiter mit Schritt 3. Sie muss nichts kopieren.
+- Gibt es noch keinen Abschnitt: **Stopp. Auf Leonies Testergebnisse warten** — nicht
+  selbst weiterschreiben.
 
 ### Schritt 3 — 3 Headline-Vorschläge
-- Erst nachdem die Keyword-Ergebnisse da sind: Primär-Keyword + Long-Tail auswählen und
+- Erst nachdem die Keyword-Ergebnisse da sind (im Chat oder im Repo, siehe Schritt 2):
+  Primär-Keyword + Long-Tail auswählen und
   **3 Headline-Varianten** vorschlagen (Keyword natürlich integriert, ≤ 60 Zeichen wo möglich).
 - Auf Leonies Auswahl/Feedback warten.
 
@@ -195,19 +205,31 @@ senken".)
   `draft: true`).
 - FAQ-Block nur wenn er echten SEO/GEO-Wert hat (bei stark persönlichen Posts optional).
 
-### Schritt 6 — Text + Kurzzusammenfassung + Word-Doc gemeinsam liefern
+### Schritt 6 — Text + Kurzzusammenfassung + Google Doc gemeinsam liefern
 - **Immer alle drei zusammen ausgeben:** den vollständigen Beitragstext, die `description`
   (die Kurzzusammenfassung, die auf der Seite oberhalb des Titelbilds erscheint — sichtbar im
-  Chat, nicht nur im Front-Matter versteckt) **und** das Word-Doc zum Korrekturlesen.
-  (Leonie, 2026-08.)
-- **Word-Doc-Export gehört hierher, nicht ans Ende:** Zweck ist Korrekturlesen des Texts, das
-  passiert direkt bei der Textabgabe, nicht erst nach Bildern/Build-Check. Über den
-  bestehenden `md2docx.js`-Konverter (Pfad im Scratchpad der Session) in ein .docx wandeln —
-  Front-Matter/HTML-Kommentare vorher entfernen, H1 + Kurzzusammenfassung oben einfügen. Vor
-  dem Versand per `zipfile`/Textsuche prüfen, dass kein Absatz beim Konvertieren verloren
-  ging. Bei späteren Text-Überarbeitungsrunden (nach Feedback) das Doc erneut mitliefern, wenn
-  sich der Text spürbar geändert hat. (Leonie, 2026-08 — Korrektur: ursprünglich war das
-  Schritt 8, ergibt aber nur beim Textentstehen Sinn.)
+  Chat, nicht nur im Front-Matter versteckt) **und** das Google Doc zum Korrekturlesen.
+  (Leonie, 2026-08; Format seit 2026-12: Google Doc statt Word.)
+- **Google-Doc-Export gehört hierher, nicht ans Ende:** Zweck ist Korrekturlesen des Texts, das
+  passiert direkt bei der Textabgabe, nicht erst nach Bildern/Build-Check. Das Doc wird
+  **direkt in Leonies Google Drive angelegt** (Drive `create_file`, aus HTML umgewandelt, privat,
+  nichts geteilt). Genaue Schritte, Titelschema und Schutzregeln stehen im Skill
+  `blog-lektorat`, Abschnitt A, Schritt 5: dort nachlesen, nicht hier neu erfinden. Kurz:
+  1. Text als Markdown zusammenstellen (H1 = Titel, darunter die Kurzzusammenfassung, dann der
+     Beitragstext; Front-Matter und HTML-Kommentare entfernen), mit `pandoc ... -t html5`
+     nach HTML wandeln.
+  2. Vorher per Drive-Suche prüfen, ob es zu diesem Post schon ein Doc „Lektorat · …“ gibt.
+     Bestehende Docs nie überschreiben, nie ändern, nie in den Papierkorb. Bei neuer
+     Überarbeitungsrunde Leonie fragen, ob ein neues Doc mit neuem Datum angelegt wird.
+  3. Titel: „Lektorat · Post #<N> · <Post-Titel> · <JJJJ-MM-TT>“, damit der Skill `blog-lektorat`
+     es später wiederfindet.
+  4. Danach das Doc mit Drive `read_file_content` lesen und prüfen, dass kein Absatz beim
+     Umwandeln verloren ging. Den Titel als Link im Satz nennen.
+  5. Vor dem ersten Drive-Aufruf den Skill `google-workspace` laden.
+- Word nur, wenn Leonie es ausdrücklich will (Weg dafür: `blog-lektorat`, „Alternativ Word").
+- Bei späteren Text-Überarbeitungsrunden (nach Feedback) das Doc erneut anlegen, wenn sich der
+  Text spürbar geändert hat. (Leonie, 2026-08 — Korrektur: ursprünglich war das Schritt 8,
+  ergibt aber nur beim Textentstehen Sinn.)
 
 ### Schritt 7 — Bildvorgaben (erst jetzt, nach dem Text)
 - Bewusst **nach** dem fertigen Text, nicht davor — Bildideen müssen zum tatsächlichen Winkel
