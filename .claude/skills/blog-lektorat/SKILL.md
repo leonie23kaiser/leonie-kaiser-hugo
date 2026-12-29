@@ -5,10 +5,12 @@ description: >-
   Post als Google Doc in Leonies Drive (oder auf Wunsch als Word-Dokument im
   Marken-Layout), inkl. Linkliste, zum Prüfen und liest ihre Änderungen
   (Kommentare oder Liste im Chat) wieder ein: Treffer prüfen, als
-  Alt/Neu-Tabelle zeigen, nach ihrem Ja einarbeiten. Use when: "gib mir den
-  aktuellen Text von Post …", "Post als Google Doc", "Post als Word",
+  Alt/Neu-Tabelle zeigen, nach ihrem Ja einarbeiten. Enthält außerdem den
+  quartalsweisen Aktualitätscheck aller veröffentlichten Posts. Use when: "gib
+  mir den aktuellen Text von Post …", "Post als Google Doc", "Post als Word",
   "Lektorat", "Änderungen einarbeiten", "diese Änderungen noch machen",
-  "Feinschliff Post #N".
+  "Feinschliff Post #N", "Aktualitätscheck", "Posts auf Aktualität prüfen",
+  "Quartalsprüfung der Posts".
 ---
 
 # blog-lektorat — Export und Re-Import für Journal-Posts
@@ -98,6 +100,42 @@ Kommentare wie eine Änderungsliste behandeln. Das Doc selbst nie verändern.
 8. **Push nur nach Leonies ausdrücklichem Ja** und über den Skill
    `deploy-pages`. Ein Push auf `main` mit Änderungen unter
    `src/growthtogether.at/**` löst den Live-Build aus.
+
+## C) Aktualitätscheck (alle veröffentlichten Posts, einmal pro Quartal)
+
+Auslöser ist die Asana-Aufgabe „Aktualität der Journal-Posts prüfen", oder
+ein wichtiger Anlass außer der Reihe (z. B. Änderung beim EU AI Act oder der
+DSGVO). Ziel: zeitabhängige Aussagen in bestehenden Posts finden, die nicht
+mehr stimmen. Ein Durchlauf dauert bei 7 Posts etwa 60 Minuten. Bei vielen
+Posts in Blöcken zu 3–4 Posts arbeiten und nach jedem Block berichten.
+
+1. **Stand holen** wie in A) Schritt 2. Posts auflisten
+   (`python3 tools/blog-lektorat/export_post.py --list`) und nur die nehmen, die
+   live sind (`draft: false`, `date` nicht in der Zukunft). Leonie kurz sagen,
+   welche Posts und wie viele.
+2. **Zeitabhängige Aussagen finden:** pro Post per Lesen und `grep` Stichtage,
+   Jahres- und Monatsangaben, „seit/ab/bis", Gesetzes- und Artikelverweise
+   (EU AI Act, DSGVO), Zahlen mit Quelle und Quellendatum, Aussagen zu Tools
+   und Einstellungen (z. B. ChatGPT, OpenAI-Hilfeseiten), Preise, und alle
+   Links (`export_post.py <slug> <out>.md --check-links`).
+3. **Prüfen:** mit WebSearch, bevorzugt bei offiziellen Quellen
+   (EUR-Lex, EU-Kommission, Datenschutzbehörden, Hilfeseiten der Anbieter).
+   Zu jedem Befund Quelle (Link) und Datum nennen. Nie raten: was sich nicht
+   klären lässt, als „unklar" markieren. Links, die von der Cloud aus nicht
+   erreichbar sind, heißen „nicht prüfbar" und nicht „kaputt".
+   **Keine Rechtsberatung:** rechtliche Aussagen nur melden und einen
+   Formulierungsvorschlag machen, entscheiden tut Leonie (bei Bedarf mit
+   Fachperson).
+4. **Tabelle „Post × Befund" zeigen:** Post, Stelle (kurzes Zitat), Befund,
+   Quelle, Vorschlag (alt → neu), Priorität (hoch / mittel / niedrig). Leonie
+   wählt aus. Posts ohne Befund in einer Zeile nennen.
+5. **Umsetzen:** jede gewählte Zeile wie eine Änderungsliste aus B), ab
+   Schritt 2 (Treffer prüfen, Ja abwarten, einarbeiten, Build-Check,
+   Commit, Push nur über `deploy-pages` nach ausdrücklichem Ja).
+6. **Abschluss:** Fazit in drei Zeilen (geprüft, geändert, offen), Leonie
+   an das Abhaken der Asana-Aufgabe erinnern. Betrifft eine Änderung
+   EU-AI-Act- oder DSGVO-Stichtage, auf `strategie/chatbot-wissensbasis.txt`
+   hinweisen.
 
 ## Besondere Hinweise
 
