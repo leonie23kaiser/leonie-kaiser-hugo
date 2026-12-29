@@ -391,6 +391,7 @@ die Gesundheitspraxis-Zielgruppe zuschneiden (`AGENTS.md`).
 | 5 Prozesse, die du als Einzelunternehmer sofort automatisieren kannst | KI in der Praxis | Überschneidet sich mit #11/#17/#18 (Termine, Nachsorge, Anfragen bündeln) — auf Praxis-Alltag übersetzen statt generisch. |
 | EU AI Act: Was müssen kleine Unternehmen wirklich wissen? | Datenschutz & EU AI Act | Deckt sich mit dem bereits **live** Post #5 „EU AI Act Zeitplan für kleine Praxen" und den geplanten #10/#12/#14 — eher als Update/Variante später denn als neuer Post. |
 | KI im Gesundheitswesen – Chancen für kleine Praxen und Therapeuten | KI in der Praxis | Awareness-Thema mit „Chancen"-Winkel statt Schmerzpunkt wie #1 — könnte eigenständig funktionieren, wenn der positive Rahmen gewünscht ist. |
+| Bringt KI Ihrer Praxis wirklich etwas? So rechnen Sie es in vier Schritten aus | KI in der Praxis | **Neu (29.12.2026).** Eigener Winkel: Nutzen messen statt ausprobieren. Zeit heute, realistische Ersparnis, Werkzeugkosten, einmaliger Aufwand. Ergänzt #9 (Konzept zuerst) und #15 (Kosten), Verlinkung in beide Richtungen. Zahlen nur mit Quelle: McKinsey „State of AI in Austria" 2025 (84 % ohne Erfolgskennzahlen) und Update 2026; befragt wurden überwiegend größere Unternehmen, das im Text dazusagen. Impuls: Artikel „KI, aber bitte mit Strategie!", Zukunft Unternehmen, Dezember 2026 (nichts übernehmen, eigenes Praxisbeispiel). |
 
 ### Zum Start-Post (#1) — Vorstellung, aber nicht nur über dich
 Deine Idee war goldrichtig, und dein Zusatzwunsch macht sie erst stark: **nicht „nur
