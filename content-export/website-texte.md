@@ -9,7 +9,7 @@ KI-Detektoren, Keyword-Checks, Redundanz-Checks). Der eigentliche Site-Text
 liegt weiterhin ausschließlich in den Templates/`branchen.yaml` — diese Datei
 ist eine Momentaufnahme und muss nach Textänderungen per Skript neu generiert werden.
 
-**Stand: 2026-12-05**
+**Stand: 2026-12-30**
 
 ---
 
@@ -94,9 +94,9 @@ Umsetzung
 
 Praxis-Start & Praxis-Plus
 
-Auf Basis der Potenzialanalyse entsteht ein Fahrplan mit klarer Reihenfolge: was zuerst umgesetzt wird und was später folgt. Die Einrichtung läuft in Ihren bestehenden Systemen, und Ihr Team lernt die neuen Abläufe direkt an einem echten Fall kennen.
+Auf Basis der Potenzialanalyse entsteht ein Praxis-Kompass mit klarer Reihenfolge: was zuerst umgesetzt wird und was später folgt. Die Einrichtung läuft in Ihren bestehenden Systemen, und Ihr Team lernt die neuen Abläufe direkt an einem echten Fall kennen.
 
-Fahrplan mit klarer Reihenfolge, abgestimmt auf Ihre Praxis
+Praxis-Kompass mit klarer Reihenfolge, abgestimmt auf Ihre Praxis
 
 Einrichtung direkt in Ihren bestehenden Systemen
 
@@ -218,9 +218,9 @@ Potenzialanalyse
 
 02
 
-Fahrplan
+Praxis-Kompass
 
-Auf Basis der Analyse erstelle ich einen Fahrplan: was zuerst kommt, was warten kann und was sich bis wann realistisch umsetzen lässt, abgestimmt darauf, wie viel Ihre Praxis nebenbei stemmen kann.
+Auf Basis der Analyse erstelle ich einen Praxis-Kompass: was zuerst kommt, was warten kann und was sich bis wann realistisch umsetzen lässt, abgestimmt darauf, wie viel Ihre Praxis nebenbei stemmen kann.
 
 03
 
@@ -417,9 +417,9 @@ Potenzialanalyse
 
 02
 
-Fahrplan
+Praxis-Kompass
 
-Sie erhalten einen Fahrplan mit klarer Reihenfolge: welche Automatisierung zuerst kommt und welche später folgt, abgestimmt darauf, wie viel Ihre Praxis nebenbei stemmen kann.
+Sie erhalten einen Praxis-Kompass mit klarer Reihenfolge: welche Automatisierung zuerst kommt und welche später folgt, abgestimmt darauf, wie viel Ihre Praxis nebenbei stemmen kann.
 
 03
 
@@ -632,7 +632,7 @@ So sieht unsere Zusammenarbeit aus
 
 Potenzialanalyse (30 Minuten, kostenfrei): Wir gehen gemeinsam Ihre Abläufe durch und finden den ersten sinnvollen Schritt für Ihre Praxis.
 
-Fahrplan: Welche Werkzeuge passen zu Ihrem Setup? Passend zum Praxisalltag ausgewählt, mit Datenschutzanforderungen und relevanten Vorgaben aus dem EU AI Act von Anfang an berücksichtigt.
+Praxis-Kompass: Welche Werkzeuge passen zu Ihrem Setup? Passend zum Praxisalltag ausgewählt, mit Datenschutzanforderungen und relevanten Vorgaben aus dem EU AI Act von Anfang an berücksichtigt.
 
 Umsetzung: Ich setze die Lösung um und schule Sie und Ihr Team, Schritt für Schritt und in Ihrem Tempo.
 
@@ -683,7 +683,7 @@ So sieht unsere Zusammenarbeit aus
 
 Potenzialanalyse (30 Minuten, kostenfrei): Wir gehen gemeinsam Ihre Abläufe durch und finden den ersten sinnvollen Schritt für Ihre Praxis.
 
-Fahrplan: Welche Werkzeuge passen zu Ihrem Setup? Passend zum Praxisalltag ausgewählt, mit Datenschutzanforderungen und relevanten Vorgaben aus dem EU AI Act von Anfang an berücksichtigt.
+Praxis-Kompass: Welche Werkzeuge passen zu Ihrem Setup? Passend zum Praxisalltag ausgewählt, mit Datenschutzanforderungen und relevanten Vorgaben aus dem EU AI Act von Anfang an berücksichtigt.
 
 Umsetzung: Ich setze die Lösung um und schule Sie und Ihr Team, Schritt für Schritt und in Ihrem Tempo.
 
@@ -734,7 +734,7 @@ So sieht unsere Zusammenarbeit aus
 
 Potenzialanalyse (30 Minuten, kostenfrei): Wir gehen gemeinsam Ihre Abläufe durch und finden den ersten sinnvollen Schritt für Ihre Praxis.
 
-Fahrplan: Welche Werkzeuge passen zu Ihrem Setup? Passend zum Praxisalltag ausgewählt, mit Datenschutzanforderungen und relevanten Vorgaben aus dem EU AI Act von Anfang an berücksichtigt.
+Praxis-Kompass: Welche Werkzeuge passen zu Ihrem Setup? Passend zum Praxisalltag ausgewählt, mit Datenschutzanforderungen und relevanten Vorgaben aus dem EU AI Act von Anfang an berücksichtigt.
 
 Umsetzung: Ich setze die Lösung um und schule Sie und Ihr Team, Schritt für Schritt und in Ihrem Tempo.
 
@@ -786,7 +786,7 @@ So sieht unsere Zusammenarbeit aus
 
 Potenzialanalyse (30 Minuten, kostenfrei): Wir gehen gemeinsam Ihre Abläufe durch und finden den ersten sinnvollen Schritt für Ihre Praxis.
 
-Fahrplan: Welche Werkzeuge passen zu Ihrem Setup? Passend zum Praxisalltag ausgewählt, mit Datenschutzanforderungen und relevanten Vorgaben aus dem EU AI Act von Anfang an berücksichtigt.
+Praxis-Kompass: Welche Werkzeuge passen zu Ihrem Setup? Passend zum Praxisalltag ausgewählt, mit Datenschutzanforderungen und relevanten Vorgaben aus dem EU AI Act von Anfang an berücksichtigt.
 
 Umsetzung: Ich setze die Lösung um und schule Sie und Ihr Team, Schritt für Schritt und in Ihrem Tempo.
 
@@ -1008,7 +1008,7 @@ Nein. Ich unterstütze bei der technischen und organisatorischen Umsetzung: Werk
 ## FAQ (/faq/)
 
 Wie läuft die Zusammenarbeit ab?
-Am Anfang steht die kostenfreie, 30-minütige Potenzialanalyse online. Dort klären wir Ihre Ausgangslage, Ziele und mögliche nächste Schritte. Wenn eine Zusammenarbeit sinnvoll ist, entsteht daraus ein Fahrplan mit klarer Reihenfolge und einem realistischen Zeitrahmen. Anschließend begleite ich die Einführung der vereinbarten Abläufe und die erste Anwendung im Team. Auf Wunsch bleibe ich auch danach als Ansprechpartnerin an Ihrer Seite. Datenschutzanforderungen und relevante Vorgaben aus dem EU AI Act berücksichtigen wir von Beginn an; bei rechtlichen Spezialfragen wird geeignete Fachberatung einbezogen.
+Am Anfang steht die kostenfreie, 30-minütige Potenzialanalyse online. Dort klären wir Ihre Ausgangslage, Ziele und mögliche nächste Schritte. Wenn eine Zusammenarbeit sinnvoll ist, entsteht daraus ein Praxis-Kompass mit klarer Reihenfolge und einem realistischen Zeitrahmen. Anschließend begleite ich die Einführung der vereinbarten Abläufe und die erste Anwendung im Team. Auf Wunsch bleibe ich auch danach als Ansprechpartnerin an Ihrer Seite. Datenschutzanforderungen und relevante Vorgaben aus dem EU AI Act berücksichtigen wir von Beginn an; bei rechtlichen Spezialfragen wird geeignete Fachberatung einbezogen.
 
 Was kostet eine Umsetzung?
 Für die Umsetzung gibt es klare Pakete. Praxis-Start umfasst bis zu drei Automatisierungen und kostet 1.490 Euro. Praxis-Plus kombiniert mehrere Automatisierungen über Bereiche hinweg und liegt je nach Umfang zwischen 2.900 und 5.900 Euro. Auf Wunsch kommt eine laufende Betreuung ab 190 Euro im Monat dazu. Den genauen Umfang legen wir nach der kostenfreien Potenzialanalyse gemeinsam fest.
@@ -1078,7 +1078,7 @@ ATU81457647
 
 GISA-Zahl
 
-[GISA-Zahl folgt]
+40420301
 
 Gewerbewortlaut
 
@@ -1145,7 +1145,7 @@ Verantwortlich für die Verarbeitung personenbezogener Daten auf dieser Website 
 Leonie Kaiser – Digitalisierung & KI
 Bahnstraße 13/22, 2603 Felixdorf, Österreich
 UID-Nr.: ATU81457647
-Mitglied der WKÖ, Sparte Handel, Landesgremium Direktvertrieb, Bezirk Wiener Neustadt
+Mitglied der Wirtschaftskammer Niederösterreich, Sparte Information und Consulting, Fachgruppe UBIT
 E-Mail: hello@leoniekaiser.com
 Tel.: +43 670 7756060
 Website: www.leoniekaiser.com
