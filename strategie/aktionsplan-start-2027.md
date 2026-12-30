@@ -26,6 +26,18 @@ Gratis-Pilotkontakt stehen):
 **Werkzeuge der Zusammenarbeit:**
 - **Praxis-Kompass-Template** steht (1–2-seitige, gebrandete Vorlage, live im Call
   befüllbar) — Inhalts-Entwurf: `praxis-kompass-vorlage.md`.
+- **Erstgespräch-Leitfaden in 5 Schritten** (Eröffnung mit Anlass/Rahmen → Bedarf
+  erzählen lassen, noch keine Lösung zeigen → Zahl erfragen (wie oft, wie viel Zeit je
+  Vorgang, Stundensatz der Assistenz) → kleinen ersten Schritt vorschlagen → nächster
+  Schritt mit festem Termin statt „ich schau mir das an") als Gesprächsgerüst für die
+  Potenzialanalyse ausformulieren.
+- **Rechenhilfe „Der Kunde kauft eine Zahl"**: einfache Vorlage/Folie, die aus Häufigkeit
+  × gesparten Minuten × Stundensatz die jährliche Ersparnis errechnet (Beispielrechnung
+  Physiopraxis: 25 Terminanrufe/Tag × 3 Min × 220 Tage ÷ 60 ≈ 275 Std/Jahr) — im
+  Erstgespräch die echten Werte der Praxis erfragen statt zu schätzen.
+- **Schulungsmaterial-Regel:** Übungen für „KI sicher im Praxisalltag" ausschließlich mit
+  erfundenen Patientenfällen/Musterdokumenten, nie mit echten Patientendaten — ein
+  wiederverwendbarer Ordner mit fiktiven Anfragen, Terminwünschen und Befundbriefen.
 - **Projektakte-Ordnerstruktur** einmal angelegt (digital, EU-gehostet), leer, zum
   Kopieren pro Projekt — Struktur: `projektakte-vorlage/`.
 - **Datenschutz-Mappe** vorbereitet (AV-Verträge, EU-Hosting-Nachweis,
@@ -55,6 +67,12 @@ Praxen ohne eigene Datenschutzberatung gewinnen.
 **Track B parallel:** warmes Netzwerk aus dem regulierten Pharma-/Medtech-Umfeld
 kartieren, erstes Reconnect ohne Pitch (Details: `zielgruppen-zwei-track.md`).
 
+**Zusätzliche Sichtbarkeits-Kanäle neben Google Business Profile:** Bing Places und Apple
+Business Connect anlegen (kostenlos, gleicher Aufwand wie Google). Kostenlose
+Impulsvorträge bei Berufsverbänden (Physio Austria, Ärztekammer), WKO-Bezirksstellen NÖ
+oder in Qualitätszirkeln bringen laut Erfahrung anderer Berater mehr als allgemeine
+KI-Abende — als mittelfristiges Ziel vormerken, nicht für den Start.
+
 ---
 
 ## Phase 2 — Ansprache & Erstgespräche
@@ -83,8 +101,14 @@ Ziel der ersten beiden Phasen zusammen ist nicht Umsatz, sondern **Beweise**: mi
 namentlichen Testimonials.
 
 - Automatisierungen liefern, Team einweisen.
+- **Abnahmeprotokoll + Übergabehandbuch + Update-Pflichten** (z. B. Sicherheitsupdates)
+  schriftlich festhalten — fester Bestandteil jedes Pakets, nicht nur bei Bedarf (Hintergrund:
+  PHG 2027, siehe `strategie-konzept.md` Kap. 3). An der Praxissoftware selbst nichts
+  verändern.
 - Wirkung messen (Messfragen 2–3, siehe unten), O-Ton-Zitat einholen.
-- Schriftliche Einwilligung einholen (Praxisname, Zahlen, Zitat).
+- Schriftliche Einwilligung einholen (Praxisname, Zahlen, Zitat) **und** separat die
+  Einwilligung für spätere Kontaktaufnahme (z. B. zu neuen Themen) — beides bei
+  Projektende, schriftlich.
 - Fall als **Situation → Konflikt → Lösung → Beweis** dokumentieren, unter echtem
   Praxisnamen in `brand_data.md`/`story_bank.md` eintragen.
 - Retainer anbieten, sobald der erste Nutzen sichtbar ist.

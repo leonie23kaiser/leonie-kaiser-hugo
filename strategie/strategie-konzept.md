@@ -198,6 +198,13 @@ Mitarbeitenden. Hat viel über KI gehört, aber selbst noch nichts ausprobiert;
 entscheidet schnell bei klarem Nutzen + überschaubarem Aufwand, Datenschutz sehr
 wichtig, lebt von privat zahlender Kundschaft. Details: `segmente.md`, `silicon-sampling.md`.
 
+**Buying Center einer Praxis (neben Martina als Entscheiderin):** die
+**Ordinationsassistenz** ist Gatekeeperin und Anwenderin zugleich — sie nimmt Anfragen
+entgegen, hat am meisten vom Termin-/Anfragen-Chaos und entscheidet mit, ob ein neuer
+Ablauf im Alltag ankommt; die **Steuer-/IT-Betreuung der Praxis** ist oft Beeinflusserin
+im Hintergrund. Im Erstgespräch beide mitdenken, auch wenn nur mit Martina gesprochen
+wird.
+
 ### Zwei-Track-Strategie: Praxen (Track A) + Pharma-/Gesundheits-KMU (Track B)
 
 *Solo-/Einzelunternehmer werden bewusst nicht mehr verfolgt
@@ -331,6 +338,22 @@ als in anderen Branchen:
 - **Rollen:** Die Praxis ist Verantwortliche/Betreiberin nach AI Act; Leonie ist
   Dienstleisterin bzw. Auftragsverarbeiterin, sobald sie Daten sieht — eigener AV-Vertrag
   zwischen ihr und jeder Praxis.
+- **An der Praxissoftware selbst nichts verändern:** Eingriffe in die bestehende
+  Praxisverwaltungssoftware können deren Zulassung als Medizinprodukt gefährden. Eigene
+  Automatisierungen bauen, die daneben laufen, nicht die Praxissoftware selbst anfassen.
+
+**Zwei neue österreichische Regelwerke ab 2027** (beide noch nicht beschlossen, Stand der
+Kursunterlagen):
+- **PHG 2027** (Produkthaftungsgesetz, Regierungsvorlage, Inkrafttreten voraussichtlich
+  01.04.2027): Software inkl. KI-Systemen gilt als Produkt. Wer eine bestehende Lösung
+  wesentlich verändert und in Betrieb nimmt, haftet wie ein Hersteller. Für jedes Projekt:
+  Abnahmeprotokoll, Übergabehandbuch und laufende Pflichten (z. B. Sicherheitsupdates)
+  schriftlich festhalten — als fester Bestandteil jedes Pakets, nicht nur bei Bedarf.
+- **KI-Durchführungsgesetz (KIDG)** (Entwurf, Begutachtung bis 27.01.2027): bringt die
+  Aufsicht über den EU AI Act zur RTR (für Medizinprodukte zum BASG). Ab voraussichtlich
+  01.07.2027 drohen Strafen bis 25.000 € bei fehlender KI-Kompetenz nach Art. 4 AI Act.
+  Relevanter Auslöser fürs Erstgespräch: viele Praxen haben dafür noch keine Maßnahme
+  gesetzt.
 
 **Zwei zusätzliche Regeln für Nachsorge/Sichtbarkeit:** Werbe-Mails und -SMS brauchen nach
 **§ 174 TKG 2021** die vorherige Einwilligung (Ausnahmen nur eng für Bestandskunden) —
