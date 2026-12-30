@@ -1,92 +1,162 @@
-# Aktionsplan — Start 2027 (von null auf die ersten Kundengespräche)
+# Aktionsplan — von null auf die ersten Referenzen
 
-*Konkrete, datierte Checkliste. Übersetzt das Phasen-Modell aus `strategie-konzept.md`
-Kap. 7 in den heutigen Stand. Keine Strategie-Entscheidungen hier — die stehen in
-`strategie-konzept.md`. Stand: 2026-12-18. Ausgangslage: noch keine Kunden.*
-
----
-
-## Bereits erledigt (zur Kenntnis)
-
-- [x] Gewerbe seit 15.12.2026 aktiv: freies Gewerbe „Dienstleistungen in der automatischen
-  Datenverarbeitung und Informationstechnik" — Bezeichnung „Digitalisierung & KI".
-- [x] Markt-Scope Österreich-zuerst entschieden (Track A), Track B bleibt DACH-weit.
-- [x] Projektakte als benannter Abschnitt in der Methodik verankert (`brand_data.md`).
-- [x] Datenklassen/Betriebsstufen/Architektur-Muster dokumentiert
-  (`datenklassen-und-anbieter.md`).
-- [x] Referral-Modell für Datenschutzberatung festgelegt (`service-katalog.md`).
-- [x] Praxis-Kompass als neuer Name für den früheren „Fahrplan"-Schritt entschieden.
+*Phasenbasierter operativer Fahrplan zu `strategie-konzept.md` (dort Kap. 7 verweist
+hierher). Keine Strategie-Entscheidungen hier — die stehen in `strategie-konzept.md`.
+Keine festen Kalenderdaten — die konkreten, aktuell gültigen Termine stehen in Asana
+(Projekte „KI Consulting", „Business", „Marketing"); dieses Dokument beschreibt die
+Reihenfolge und die Logik dahinter, nicht das Datum.*
 
 ---
 
-## A · Vorbereitung (bevor das erste echte Erstgespräch stattfindet)
+## Phase 1 — Vorbereitung
 
-- [ ] **Praxis-Kompass-Template bauen:** 1–2-seitige, gebrandete Vorlage (Ist-Zustand,
-  1–3 priorisierte Ansatzpunkte, nächste Schritte) mit fester Struktur, die sich in den
-  letzten Minuten eines Potenzialanalyse-Calls schnell befüllen lässt — kein Dokument,
-  das pro Termin von Grund auf neu entsteht. Format (PPTX/Google Slides/Canva) nach
-  eigener Vorliebe wählen.
-- [ ] **Projektakte-Vorlage einmal als Ordnerstruktur anlegen** (digital, EU-gehostet):
-  Unterordner für Potenzialanalyse-Output, Datenklassen-Einstufung, Verträge,
-  Probelauf/Freigabe, Betriebshandbuch, Datenschutz-Abstimmung — leer, zum
-  Kopieren pro Projekt.
-- [ ] **„Praxis-Kompass"-Umbenennung nachziehen:** Website-FAQ nennt den Schritt noch
-  „Fahrplan" — Prompt dafür liegt unten separat zum Weitergeben an den Website-Thread.
-- [ ] **Blog-Feedback zur Physio-Lastigkeit weitergeben** — Prompt liegt unten separat
-  zum Einfügen in den Blog-/Website-Thread.
-- [ ] **AV-Vertrags-Vorlage + eigene Verschwiegenheitsvereinbarung** fertigstellen
-  (Vorlagen aus Lehrgang-Termin 11/13) — Teil jeder künftigen Projektakte.
-- [ ] **Berufshaftpflicht prüfen** — deckt sie Gesundheitsdaten + KI-Einsatz ab? Offener
-  Punkt seit Kap. 3 von `strategie-konzept.md`.
+Ziel: startklar sein, bevor das erste echte Erstgespräch stattfindet. Nichts davon ist
+Umsatz-Arbeit — es ist die Grundlage, auf der die Compliance-first-Positionierung
+glaubwürdig ist.
 
-## B · Praxissoftware kennenlernen (ohne eigenen Praxis-Einblick)
+**Rechtliche & versicherungstechnische Basis** (muss vor dem ersten Kunden- oder
+Gratis-Pilotkontakt stehen):
+- Berufshaftpflicht abgeschlossen, Deckung für Gesundheitsdaten + KI-Einsatz geprüft.
+- AV-Vertrags-Vorlage und eigene Verschwiegenheitsvereinbarung für Österreich
+  finalisiert (Basis: Lehrgang-Vorlagen, für Österreich angepasst).
+- Eigene technische Absicherung steht (Festplattenverschlüsselung, 2FA auf allen
+  Zugängen, Passwort-Manager, Bildschirmsperre) — Details: `strategie-konzept.md` Kap. 3.
+- Gewerbe-/Sparten-Anmeldung bestätigt.
 
-*Gespiegelt in Asana, Projekt „KI Consulting".*
+**Werkzeuge der Zusammenarbeit:**
+- **Praxis-Kompass-Template** steht (1–2-seitige, gebrandete Vorlage, live im Call
+  befüllbar) — Inhalts-Entwurf: `praxis-kompass-vorlage.md`.
+- **Projektakte-Ordnerstruktur** einmal angelegt (digital, EU-gehostet), leer, zum
+  Kopieren pro Projekt — Struktur: `projektakte-vorlage/`.
+- **Datenschutz-Mappe** vorbereitet (AV-Verträge, EU-Hosting-Nachweis,
+  EU-AI-Act-Einstufung) — das zentrale Vertrauensmittel, muss vom ersten Gespräch an
+  belegbar sein, nicht nur behauptet.
 
-- [ ] Demo-Videos/Testzugänge ansehen: appointmed, Praxly, Ludwig, Synaptos/SMARTVO.APP
-  (für Österreich gängige Anbieter, Stand der Recherche 12.12.2026).
-- [ ] In künftigen Potenzialanalyse-Calls aktiv nach der genutzten Praxissoftware fragen
-  und um einen kurzen Bildschirm-Einblick bitten.
-- [ ] Über Lehrgang/Community einen informellen 15-Minuten-Screen-Share-Kontakt suchen.
+**Praxissoftware kennenlernen** (ohne eigenen Praxis-Einblick): Demo-Videos/Testzugänge
+gängiger Anbieter ansehen; sobald möglich, einen informellen Screen-Share-Kontakt über
+Lehrgang/Community suchen. Ziel: in Erstgesprächen kompetent nach der genutzten
+Praxissoftware fragen können.
 
-## C · Datenschutz-Referral aufbauen
+**Datenschutz-Referral aufbauen:** 1–2 Kontakte mit österreichischem
+Datenschutzrecht-Hintergrund (DSGVO Art. 9, idealerweise EU AI Act) als Referral für
+Praxen ohne eigene Datenschutzberatung gewinnen.
 
-*Gespiegelt in Asana, Projekt „KI Consulting".*
-
-- [ ] Community-Post absetzen (Text liegt in der Antworten-PDF vom 12.12.2026 bereit):
-  1–2 Kontakte mit österreichischem Datenschutzrecht-Hintergrund suchen, die Praxen ohne
-  eigene Datenschutzberatung als Referral empfohlen werden können.
-
-## D · Akquise starten (sobald A + B startklar sind)
-
-*Modell: `strategie-konzept.md` Kap. 7, Phase 1–3. Hier nur der aktuelle, datierte Stand.*
-
-- [ ] Zielliste 10–15 Praxen zusammenstellen — Schwerpunkt Tier 1 (Physio,
+**Pilot-Vorbereitung:**
+- Zielliste 10–15 Praxen zusammenstellen — Schwerpunkt Tier 1 (Physiotherapie,
   privatärztliche Gesundheitszentren), Einzel-Inhaberinnen/-Inhaber bevorzugt, primär aus
   dem eigenen Netzwerk, sonst Österreich-weit remote.
-- [ ] Pilot-Umfang festlegen: niedriges bis mittleres Datenklassen-Risiko zuerst
-  (Termine & Anfragen oder Vorlagen-Bibliothek/Praxis-Handbuch) — **nicht** „Notizen
-  strukturieren" als ersten Piloten.
-- [ ] Schmerz-geführtes Anschreiben personalisieren (Vorlage: `pilot-akquise.md`).
-- [ ] Einwilligungstext für das Pilot-/Case-Prinzip vorbereiten (Vorlage:
-  `pilot-akquise.md`).
-- [ ] Track B parallel: warmes Netzwerk kartieren, erstes Reconnect ohne Pitch
-  (Details: `zielgruppen-zwei-track.md`).
+- Pilot-Umfang festlegen: niedriges bis mittleres Datenklassen-Risiko zuerst (Termine &
+  Anfragen oder Vorlagen-Bibliothek/Praxis-Handbuch) — **nicht** „Notizen strukturieren"
+  als ersten Piloten (höheres Risiko bei Behandlungsnotizen).
+- Schmerz-geführtes Anschreiben personalisieren (Vorlage: `pilot-akquise.md`).
+- Einwilligungstext für das Pilot-/Case-Prinzip vorbereiten (Name statt Anonymisierung,
+  schriftlich per E-Mail) — Musterformulierung: `pilot-akquise.md`.
 
-## E · Später / nur bei Bedarf
+**Track B parallel:** warmes Netzwerk aus dem regulierten Pharma-/Medtech-Umfeld
+kartieren, erstes Reconnect ohne Pitch (Details: `zielgruppen-zwei-track.md`).
 
-- [ ] **Neues Silicon Sampling zur Praxisgröße (Solo + >12 Personen)?** Aktuell **nicht
-  empfohlen** als nächster Schritt — erst wenn echte Erstgespräche zeigen, dass die
+---
+
+## Phase 2 — Ansprache & Erstgespräche
+
+Ziel: aus der Zielliste echte Erstgespräche machen und die ersten Piloten starten.
+
+- **Track A:** personalisierte Anschreiben an die Zielliste, Schwerpunkt Tier 1. Im
+  Erstgespräch: Ausgangswerte messen (Messfrage 1, siehe unten), Situation in eigenen
+  Worten erfassen, Einwilligung fürs Case-Prinzip grundsätzlich klären, zusätzliche
+  Marktforschungs-Fragen stellen (`pilot-akquise.md`).
+- **Track B:** ehrliches Reconnect über das kartierte Netzwerk + Frage nach Empfehlungen
+  zum Thema Audit-/Dokumentations-Entlastung — kein Kaltakquise-Pitch. Mindestens **eine**
+  frühe Referenz muss aus Track B selbst stammen (Praxis-Referenzen zählen dort nicht,
+  siehe `strategie-konzept.md` Kap. 3).
+- **Erste Piloten verbindlich starten** (Umfang begrenzt, 2–3 zusammenhängende
+  Automatisierungen), gestaffelt — nicht alle gleichzeitig, damit aus den ersten gelernt
+  wird. Ziel über diese Phase: **3–5 Piloten**, unabhängig vom Segment, wer echten
+  Case-Wert liefert.
+
+---
+
+## Phase 3 — Umsetzung, Beweis, Case Study
+
+Ziel der ersten beiden Phasen zusammen ist nicht Umsatz, sondern **Beweise**: mindestens
+**2–3 echte Fälle** (mindestens einer je Track) mit Vorher-/Nachher-Zahlen und
+namentlichen Testimonials.
+
+- Automatisierungen liefern, Team einweisen.
+- Wirkung messen (Messfragen 2–3, siehe unten), O-Ton-Zitat einholen.
+- Schriftliche Einwilligung einholen (Praxisname, Zahlen, Zitat).
+- Fall als **Situation → Konflikt → Lösung → Beweis** dokumentieren, unter echtem
+  Praxisnamen in `brand_data.md`/`story_bank.md` eintragen.
+- Retainer anbieten, sobald der erste Nutzen sichtbar ist.
+
+**Keine separate Marktumfrage:** Die synthetischen Silicon-Sampling-Zahlen werden
+**nicht** durch eine gesonderte, kostenpflichtige Interview-Runde validiert. Die
+Pilot-Erstgespräche und die per Potenzialanalyse-Tool nebenbei erhobenen Fragen sind die
+laufende Realitäts-Prüfung.
+
+### Die 3 Messfragen (für den echten Case)
+1. *(vorher)* „Wie viele Stunden pro Woche kostet Sie das Organisatorische aktuell —
+   Termine, Abrechnung, Nachfassen, Doku?"
+2. *(nachher)* „Wie viele Stunden sind es jetzt — und welche Aufgaben laufen automatisch?"
+3. *(nachher)* „Nach wie vielen Tagen war die erste spürbare Entlastung da?"
+
+### Welche Daten erhoben werden
+**Vorher:** Stunden/Woche fürs Organisatorische (Frage 1), Ausgangssituation in eigenen
+Worten, Praxis-Eckdaten (Name, Segment, Größe). **Nachher:** Stunden/Woche jetzt + was
+läuft automatisch (Frage 2), Tage bis zur ersten spürbaren Entlastung (Frage 3),
+O-Ton-Zitat, optional ein Vorher/Nachher-Screenshot des Ablaufs (ohne
+Patienten-/Kundendaten im Bild).
+
+### Welche Einwilligung nötig ist
+Schriftlich (E-Mail reicht): Freigabe von Praxisname + Logo, den genannten Zahlen und dem
+Zitat für Website/LinkedIn/GBP, mit Widerrufsrecht. **Keine** Patienten-/Kundendaten der
+Praxis selbst — die Case Study zeigt nur die Zusammenarbeit mit der Praxisleitung. Volle
+Vorlage inkl. Musterformulierung: `pilot-akquise.md`.
+
+### Pilot-Angebot (separat von den regulären Angeboten)
+Ein **kostenfrei** umgesetztes Praxis-Start-Paket (ein Leistungsbereich, 2–3
+zusammenhängende Automatisierungen, inklusive Schulung „KI sicher im Praxisalltag") gegen
+Feedback, Testimonial und die Einwilligung, die Praxis **unter echtem Namen** als Case zu
+zeigen.
+
+> **Zur Zertifizierung:** Der KI-Lehrgangs-Abschluss ist *keine rechtliche Voraussetzung*
+> für Kunden — er ist Kompetenz-/Vertrauens-Nachweis, kein Gewerbe-Tor. Rechtlich zählt
+> die Gewerbeberechtigung; Umsetzung/Automatisierung fällt unter das *freie* Gewerbe
+> „IT-Dienstleistung/ADV". Solange die Arbeit als Umsetzung (nicht reglementierte
+> „Unternehmensberatung") gerahmt ist, kann losgelegt werden. Die kostenfreien Piloten
+> sind der ideale Brückenschritt bis zum Abschluss.
+
+---
+
+## Phase 4 — Skalierung
+
+Ziel: aus den ersten echten Fällen ein wiederholbares System machen.
+
+- Auswerten, welcher Track besser konvertiert, wo die Marge liegt und welche Arbeit
+  stimmiger ist — dann bewusst Fokus setzen (nicht vorher raten).
+- Piloten zu festen, produktisierten Fixpreis-Paketen weiterentwickeln, synthetische
+  Preiskorridore durch echte Abschlüsse ersetzen.
+- Skalierung über Empfehlungsstrukturen + Content, Ausbau der Retainer-Basis.
+
+*(Dieser Rhythmus beschreibt primär den operativen Ablauf für Track A; für Track B gilt
+derselbe Rhythmus, nur mit warmer Netzwerk-Ansprache statt Kaltakquise — Details:
+`zielgruppen-zwei-track.md`.)*
+
+---
+
+## Später / nur bei Bedarf
+
+- **Neues Silicon Sampling zur Praxisgröße (Solo + >12 Personen):** aktuell **nicht**
+  empfohlen als nächster Schritt — erst wenn echte Erstgespräche zeigen, dass die
   2–10-Grenze tatsächlich Fälle ausschließt, die sich lohnen würden. Falls doch: läuft
   nur über die Anthropic-API mit separatem Guthaben (Claude Console,
-  console.anthropic.com) — **nicht** über das Claude-Code- oder Claude.ai-Abo abgedeckt;
-  der bestehende 220-Personas-Lauf hat laut `run_meta.json` bereits einmal das Guthaben
-  aufgebraucht und musste nachgeladen werden.
-- [ ] Zweites, kleines Silicon Sampling speziell zu Praxissoftware-Zufriedenheit — nur
-  falls die informellen Gespräche (Abschnitt B) zu dünn bleiben; echte Gespräche zuerst.
+  console.anthropic.com) — **nicht** über das Claude-Code- oder Claude.ai-Abo abgedeckt.
+- **Zweites, kleines Silicon Sampling speziell zu Praxissoftware-Zufriedenheit:** nur
+  falls die informellen Gespräche zur Praxissoftware zu dünn bleiben; echte Gespräche
+  zuerst.
 
 ---
 
 *Quellen: `strategie-konzept.md`, `pilot-akquise.md`, `zielgruppen-zwei-track.md`,
-`datenklassen-und-anbieter.md`, `service-katalog.md`, Antworten-PDF vom 12.12.2026,
-Asana-Projekt „KI Consulting".*
+`datenklassen-und-anbieter.md`, `service-katalog.md`, `praxis-kompass-vorlage.md`,
+`projektakte-vorlage/`. Aktuell gültige Termine und laufender Fortschritt: Asana.*
