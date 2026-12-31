@@ -196,5 +196,5 @@ Der System-Prompt im Chatbase-Feld (max. 2000 Zeichen) liegt nicht im Repo; Änd
 - Jede ⏰-Aufgabe zusätzlich in Leonies Google Calendar eintragen, im Kalender **„Fristen“** (ID `5d605ab96ff8f0cbe690376df8662d8ae072f86961d21088fa68203955866799@group.calendar.google.com`; die Farbe kommt vom Kalender, keine eigene colorId setzen): Ganztagstermin, Titel „📌 Frist: <Aufgabe>“, Datum = Fälligkeit, Verfügbarkeit „frei“, Link zur Asana-Aufgabe in der Beschreibung. Ändert sich die Fälligkeit, den Termin mitziehen; wird die Aufgabe in Asana erledigt, den Termin löschen. Abgehakt wird nur in Asana. Ausnahme: „⏰ Tokenmaxxing“ (wöchentlich) kommt nicht in den Kalender. Klappt der Eintrag nicht, Leonie das einmal sagen.
 - Abschluss immer mit dem Satz: „✅ Alle offenen Punkte aus diesem Thread sind in Asana angelegt.“ und der Liste (Name mit Zeit, Datum, ⏰).
 - Ist danach nichts mehr offen, als letzte Zeile das Suchwort `#thread-erledigt`.
-- `offene-punkte.md` im Repo `lk-business` ist eine Altliste, die aufgelöst wird: keine neuen Einträge mehr.
+- `offene-punkte.md` im Repo `lk-business` ist seit 31.12.2026 gelöscht (Altliste aufgelöst, alles steht in Asana). Nicht neu anlegen.
 
