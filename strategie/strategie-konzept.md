@@ -242,8 +242,16 @@ eine frühe Referenz **direkt aus Track B** stammen, sonst bleibt dieser Track v
 regulierten Pharma-/Gesundheitsunternehmen auf LinkedIn kartieren (wer ist heute in einem
 kleineren regulierten Betrieb in GF, Qualitätsmanagement oder Regulatory Affairs?) →
 warmes Reconnect (kein Pitch) + regelmäßige fachliche Sichtbarkeit zu konkreten
-Regulatorik-/QM-/Dokumentations-Themen. Für Track A: lokale Empfehlungsketten,
-Multiplikatoren (Steuerberatung, Berufsverbände), Website/Content.
+Regulatorik-/QM-/Dokumentations-Themen.
+
+**Für Track A konkret (operativ ausgeführt in `aktionsplan-start-2027.md`):** **Ja, aktiv
+mit LinkedIn arbeiten** — genau wie bei Track B zuerst das eigene Netzwerk warm anschreiben
+(persönliche Nachricht, kein Verkaufsangebot im ersten Schritt), danach gezielt in Gruppen
+von Gesundheitsberufen statt KI-Gruppen sichtbar sein. Dazu parallel: direkte Online-Suche
+nach Praxen (Google Places, docfinder.at mit Wahlarzt-Filter, Ärztekammer-Verzeichnisse —
+die Zielliste entsteht so, nicht nur übers Netzwerk), lokale Empfehlungsketten und
+Multiplikatoren (Steuerberatung, Berufsverbände wie Physio Austria), sowie Website/Content
+fürs langfristige Auffinden in Suchmaschinen und KI-Suchen.
 
 ### Der homogene Kern-Schmerz (einmal bauen, überall wiederverwenden)
 
@@ -292,7 +300,13 @@ selbst — AV-Vertrag-Vorlage, Tool-Risiko-Einstufung, Anbieter-AV-Verträge. Di
 Nachweis-Material im Verkaufsprozess, nicht Website-Inhalt.
 
 **Wie viel Verantwortung trägt Leonie? (kurz, keine Rechtsberatung — mit Anwalt/WKÖ
-absichern.)** Die **Praxis bleibt die Verantwortliche** (Controller) für ihre Daten — das
+absichern.)** Konkret zu klären: ob die Berufshaftpflicht Datenverarbeitung/IT-Dienst-
+leistung und KI-Einsatz abdeckt; ob AV-Vertrag und Verschwiegenheitsvereinbarung für
+Österreich die eigene Haftung auf „ihren Teil" begrenzen (nicht die Praxis-Gesamthaftung
+übernehmen); ab 2027 zusätzlich die Produkthaftungsfrage (PHG 2027, siehe unten) bei
+gebauten Workflows. Das ist derselbe Termin, der für den AV-Vertrag ohnehin ansteht
+(Aufgabe „AV-Vertrag + Verschwiegenheitserklärung ... finalisieren", Schritt 2). Die
+**Praxis bleibt die Verantwortliche** (Controller) für ihre Daten — das
 ist nicht abtretbar. Leonie ist beim Verarbeiten personenbezogener Daten im Auftrag
 **Auftragsverarbeiterin** und haftet für **ihren Teil**: sauberes Setup, AV-Vertrag,
 geeignete technische/organisatorische Maßnahmen. Sie haftet **nicht pauschal für
@@ -319,15 +333,20 @@ als in anderen Branchen:
 
 - **Gesundheitsdaten (Art. 9 DSGVO):** Verarbeitung nur mit Ausnahme nach Art. 9 Abs. 2
   (meist Behandlungsvertrag oder Einwilligung). **Jeder neue Zweck braucht eine eigene
-  Grundlage** — z. B. alte Patientenmails zum Anlernen eines Assistenten (deshalb nicht
-  Teil des E-Mail-Assistenten, siehe `service-katalog.md`).
+  Grundlage** — der Behandlungsvertrag deckt nur die Behandlung selbst ab, nicht
+  automatisch jede weitere Nutzung derselben Daten. Beispiel: Patientendaten für eine
+  interne Wissensdatenbank mit „typischen Fällen" zu verwenden, die das Team später
+  durchsucht, ist ein neuer Zweck — braucht eine eigene, meist ausdrückliche
+  Einwilligung, nicht nur den Behandlungsvertrag (deshalb dafür ausschließlich erfundene
+  Musterfälle verwenden, siehe `service-katalog.md`).
 - **Berufsgeheimnis:** Gesundheitsberufe (z. B. Physiotherapeutinnen nach § 36
   MTD-Gesetz — Bundesgesetz über die Regelung der gehobenen medizinisch-technischen
   Dienste) sind zur Verschwiegenheit verpflichtet; Gesundheitsgeheimnisse sind
   zusätzlich nach § 121 StGB geschützt. **Das betrifft auch Leonie als Dienstleisterin**,
   sobald sie beim Einrichten/Warten Zugriff auf Patientendaten hat — zusätzlich zum
   AV-Vertrag braucht es eine eigene **Verschwiegenheitsvereinbarung**, plus eigene
-  technische Absicherung auf der eigenen Seite: Festplattenverschlüsselung auf allen
+  technische Absicherung **auf Leonies eigener Seite** (ihre eigenen Geräte und Zugänge,
+  nicht die der Praxis — deren Sicherheit ist deren eigene Sache): Festplattenverschlüsselung auf allen
   Geräten mit Datenzugriff, Zwei-Faktor-Authentifizierung auf allen Kunden-/Tool-Zugängen,
   Passwort-Manager statt wiederverwendeter Passwörter, automatische Bildschirmsperre bei
   Abwesenheit.
@@ -352,13 +371,25 @@ Kursunterlagen):
 - **KI-Durchführungsgesetz (KIDG)** (Entwurf, Begutachtung bis 27.01.2027): bringt die
   Aufsicht über den EU AI Act zur RTR (für Medizinprodukte zum BASG). Ab voraussichtlich
   01.07.2027 drohen Strafen bis 25.000 € bei fehlender KI-Kompetenz nach Art. 4 AI Act.
-  Relevanter Auslöser fürs Erstgespräch: viele Praxen haben dafür noch keine Maßnahme
-  gesetzt.
+  **Wann eine Praxis das betrifft:** Die Art.-4-Pflicht ist nicht an ein Risiko-Level
+  gebunden — sie gilt bereits, sobald das Team *irgendein* KI-System einsetzt, auch nur
+  privat genutztes ChatGPT oder ein KI-Terminassistent. Das ist also praktisch jede Praxis
+  mit KI-Berührung. KIDG ändert daran nichts Inhaltliches, sorgt nur ab Mitte 2027 für
+  echte Aufsicht und Bußgelder. Relevanter Auslöser fürs Erstgespräch: viele Praxen haben
+  dafür noch keine dokumentierte Maßnahme gesetzt — genau das deckt die eigene Schulung
+  **„KI sicher im Praxisalltag"** mit Teilnahmenachweis ab (Kap. 5).
 
 **Zwei zusätzliche Regeln für Nachsorge/Sichtbarkeit:** Werbe-Mails und -SMS brauchen nach
 **§ 174 TKG 2021** die vorherige Einwilligung (Ausnahmen nur eng für Bestandskunden) —
 betrifft die Nachsorge-/Reaktivierungs-/Bewertungs-Bausteine. Gesundheitsberufe nach
-MTD-Gesetz unterliegen zusätzlich einer **Werbebeschränkung (§ 39 MTD-Gesetz)**.
+MTD-Gesetz unterliegen zusätzlich einer **Werbebeschränkung (§ 39 MTD-Gesetz)** — das
+betrifft, wie die **Praxis selbst** für ihre Gesundheitsleistungen werben darf (z. B. keine
+reißerischen Heilversprechen), nicht Leonies eigene B2B-Ansprache von Praxen. Für Leonies
+eigene Akquise (LinkedIn-Nachrichten, Briefe) gilt nur § 174 TKG 2021 — und auch dort ist
+rechtlich nicht abschließend geklärt, ob personalisierte LinkedIn-Nachrichten überhaupt
+darunterfallen. Praktisch unkritisch bleibt die bereits geplante Vorgehensweise: persönliche,
+nicht-automatisierte Nachrichten an bestehende Kontakte ohne Verkaufsangebot im ersten
+Schritt (kein Massen-Pitch).
 
 **Markt-Scope: Österreich zuerst.** Die aktuelle Rechtsgrundlage
 hier ist **rein österreichisch** (MTD-Gesetz, § 121 StGB, § 174 TKG 2021 — in Deutschland
