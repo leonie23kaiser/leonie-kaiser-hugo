@@ -9,7 +9,7 @@ small, owner-led health practices (Wahlarzt/private-pay/self-pay) in the DACH re
 
 ## Services
 - Potential Analysis (free 30-minute online consultation, no obligation)
-- Strategy & roadmap, tailored to small private practices
+- Strategy & roadmap ("Praxis-Kompass"), tailored to small private practices
 - Process automation (No-Code), tool-agnostic, chosen per use case
 - EU AI Act and GDPR requirements considered from the start of every project,
   not an add-on
@@ -90,4 +90,4 @@ Booking: https://calendly.com/leonie-kaiser/ki-potentialanalyse
 Email: hello@leoniekaiser.com
 
 ## Last Updated
-2026-12-05
+2027-01-01
