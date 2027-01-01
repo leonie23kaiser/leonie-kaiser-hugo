@@ -14,6 +14,19 @@ tags: ["ChatGPT", "Datenschutz", "DSGVO"]
 ctaHeadline: "Nächster Schritt: ChatGPT & Co. sicher in Ihrer Praxis einsetzen"
 ctaText: "In 30 Minuten schauen wir gemeinsam auf die Grundlagen: welche Daten verarbeitet werden sollen, welches Tool und welche Einstellungen vorgesehen sind und welche nächsten Schritte sinnvoll sind. Die Zusammenfassung bekommen Sie danach schriftlich."
 draft: false
+faqs:
+  - q: "Ist ChatGPT DSGVO-konform?"
+    a: "Das hängt von Version, Vertrag, Einstellungen und dem konkreten Einsatz ab. Persönliche oder kostenlose Konten sollten nicht für personenbezogene oder besonders sensible Praxisdaten verwendet werden. Bei Business-, Enterprise- oder API-Angeboten prüft die Praxis unter anderem, ob die Trainingsnutzung deaktiviert ist, eine passende DPA beziehungsweise ein Auftragsverarbeitungsvertrag geschlossen werden kann, welche Datenflüsse bestehen und wie lange Daten gespeichert werden."
+  - q: "Ist der Einsatz von ChatGPT in einer Praxis grundsätzlich problematisch?"
+    a: "Nein, grundsätzlich nicht. Besondere Sorgfalt ist nötig, sobald personenbezogene oder Gesundheitsdaten verarbeitet werden. Dann müssen unter anderem Zweck, Datenminimierung, Rechtsgrundlage, Vertragsrolle, Datenflüsse, Zugriffsrechte und Schutzmaßnahmen zum konkreten Einsatz passen. Mit der richtigen Prüfung lässt sich KI auch in einer Praxis mit Gesundheitsdaten sinnvoll einsetzen."
+  - q: "Welche Daten kann ich unbedenklich eingeben?"
+    a: "Allgemeine Texte ohne Personenbezug, etwa Entwürfe für Patienteninformationen oder Standardformulierungen. Bei personenbezogenen oder re-identifizierbaren Gesundheitsangaben gilt: anonymisieren oder weglassen. Auch ohne Namen kann eine Kombination aus Details noch Rückschlüsse auf eine konkrete Person zulassen."
+  - q: "Was ist ein Auftragsverarbeitungsvertrag und brauche ich den?"
+    a: "Er regelt, wie ein Anbieter mit den Daten umgeht, die über sein Tool laufen. Wenn ein KI-Anbieter personenbezogene Daten im Auftrag der Praxis verarbeitet, ist in der Regel ein Auftragsverarbeitungsvertrag oder eine andere passende vertragliche Regelung erforderlich. Welche Regelung passt, hängt vom konkreten Anbieter und Einsatz ab."
+  - q: "Muss ich meine Eingaben verschlüsseln?"
+    a: "Nicht zwingend zusätzlich. Wirksamer ist, sensible Daten von vornherein nicht einzugeben und einen passend geprüften Anbieter mit klarer Vertrags- und Zugriffsgestaltung zu wählen. Prüfen Sie zusätzlich, ob Daten während der Übertragung angemessen geschützt werden."
+  - q: "Gilt das auch für andere KI-Tools, nicht nur ChatGPT?"
+    a: "Ja, dieselben Grundsätze gelten auch für andere KI-Tools: Es sollte geprüft werden, ob ein Auftragsverarbeitungsvertrag oder eine andere passende vertragliche Regelung nötig ist, wo und wie die Daten verarbeitet werden, ob sich die Trainingsnutzung abschalten lässt, sowie eine konsequente Datenminimierung."
 ---
 
 „Darf ich das überhaupt eingeben?" Diese Frage höre ich oft, sobald eine Praxis anfängt, ChatGPT im Alltag einzusetzen. Meist kommt sie kurz nach der ersten Begeisterung: ein Antwortentwurf, ein Text für die Website, ein Formulierungsvorschlag — und dann die kurze Unsicherheit, ob da gerade etwas Heikles im Chatfenster gelandet ist. Eine einfache Grundregel hilft im Alltag: Nur das eingeben, was für die Aufgabe wirklich nötig ist, und personenbezogene Gesundheitsdaten im Zweifel weglassen.

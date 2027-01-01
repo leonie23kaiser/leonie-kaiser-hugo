@@ -14,6 +14,19 @@ tags: ["Google-Unternehmensprofil", "Website", "Sichtbarkeit", "KI-Suche"]
 ctaHeadline: "Nächster Schritt: Sichtbar werden, wo Ihre Kundschaft sucht"
 ctaText: "In 30 Minuten schauen wir uns gemeinsam Ihr Google-Unternehmensprofil und Ihre Website an, welcher Bereich zuerst verbessert werden sollte und welcher nächste Schritt sinnvoll ist. Die Zusammenfassung bekommen Sie danach schriftlich."
 draft: false
+faqs:
+  - q: "Reicht ein gepflegtes Google-Unternehmensprofil allein?"
+    a: "Nein. Gute Auffindbarkeit entsteht aus dem Zusammenspiel von Google-Unternehmensprofil, Website, Leistungsbeschreibungen, Standortbezug, Bewertungen und konsistenten, aktuellen Kontaktdaten. Ein gepflegtes Profil ist ein wichtiger Baustein, ersetzt die Website mit ihren Inhalten aber nicht."
+  - q: "Garantieren Sie eine bessere Google-Platzierung?"
+    a: "Nein, das verspricht seriös niemand. Woran wir arbeiten, sind vollständige, aktuelle und maschinenlesbare Angaben, sowohl im Google-Unternehmensprofil als auch auf der Website selbst, etwa in den Leistungsseiten und lokalen Inhalten. Das schafft eine bessere Grundlage dafür, dass Google und andere Suchsysteme Ihre Praxis mit passenden, aktuellen Informationen erfassen und bei relevanten Anfragen einordnen können. Eine Garantie für bessere Platzierungen oder Empfehlungen bleibt es nicht."
+  - q: "Wie lange dauert es, bis sich eine Verbesserung zeigt?"
+    a: "Aktualisierte Angaben können nach einiger Zeit in der Suche sichtbar werden. Bei einzelnen Änderungen kann das schneller gehen, bei einer umfassenderen Überarbeitung deutlich länger, abhängig unter anderem von Ausgangslage, Wettbewerb, Website-Qualität, Standort und Nachfrage. Ein erster Check nach sechs bis acht Wochen kann sinnvoll sein, die Wirkung insgesamt lässt sich am besten über mehrere Monate beurteilen."
+  - q: "Übernehmen Sie das Schreiben laufend für mich?"
+    a: "Nein, ich biete keinen laufenden Service zur regelmäßigen Content-Erstellung an. Unterstützen kann ich bei der Strategie, der Themenplanung, den Vorlagen, redaktionellen Leitlinien, der Optimierung der Website selbst und dabei, das Team für das laufende Schreiben zu befähigen. Das laufende Schreiben liegt danach im Team, weil dort das Praxiswissen liegt."
+  - q: "Merkt man Texten an, dass sie mit KI erstellt wurden?"
+    a: "Nicht, wenn am Ende ein Mensch gegenliest und in die eigene Sprache überträgt. KI kann beim ersten Entwurf helfen, gelesen und freigegeben wird der Text aber immer von jemandem aus der Praxis. Dabei unterstütze ich auch bei einer gemeinsam festgelegten sprachlichen Leitlinie für Ton, Wortwahl, Satzlänge und Ansprache, damit auch KI-unterstützte Texte zur Praxis passen."
+  - q: "Wer pflegt die Inhalte ein, wenn sie fertig sind?"
+    a: "Das Team selbst, sobald die erste Vorlage und ein fester Ablauf stehen. Bei der Einrichtung dieses Ablaufs unterstütze ich Sie gerne, mehr dazu auf meiner Seite Sichtbarkeit & Inhalte."
 ---
 
 Eine Physiotherapie-Praxis hat freie Kapazität für neue Kundschaft, trotzdem bleiben im Kalender an manchen Tagen Terminlücken. Sucht jemand in der Umgebung nach einem freien Termin, taucht die Praxis in den Google-Suchergebnissen kaum auf. Wichtige Angaben sind möglicherweise nicht überall vollständig, aktuell oder einheitlich dargestellt. Fragt dieselbe Person stattdessen ein KI-gestütztes System wie ChatGPT nach einer Empfehlung, wird die Praxis möglicherweise ebenfalls nicht vorgeschlagen, aus einem ähnlichen Grund.

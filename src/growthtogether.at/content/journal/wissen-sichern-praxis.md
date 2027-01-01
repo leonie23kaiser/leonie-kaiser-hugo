@@ -14,6 +14,17 @@ tags: ["Praxiswissen", "Dokumentation", "Team"]
 ctaHeadline: "Nächster Schritt: Praxiswissen sichern, bevor es fehlt"
 ctaText: "In 30 Minuten schauen wir gemeinsam auf Ihren Praxisalltag: welche Rückfragen immer wieder auftauchen und welcher erste Schritt für Vertretung und Einarbeitung realistisch wäre. Kostenfrei, unverbindlich, online."
 draft: false
+faqs:
+  - q: "Ich weiß nicht, wo ich anfangen soll. Muss ich alles auf einmal dokumentieren?"
+    a: "Nein. Fangen Sie mit den Abläufen an, die am häufigsten Rückfragen auslösen. Dort entsteht meist als Erstes spürbare Entlastung. Der Rest kommt nach und nach dazu, ein Handbuch ist nie wirklich fertig, sondern wächst mit der Praxis mit."
+  - q: "Behalte ich die Kontrolle über die Dokumentation?"
+    a: "Sie behalten die fachliche Kontrolle über die Dokumentation. KI bereitet Notizen und Vorlagen vor, eine fachkundige Person prüft, ergänzt und gibt frei. Nichts landet ungeprüft im Handbuch. Die fachliche Beurteilung und jede Entscheidung bleiben bei qualifizierten Menschen in Ihrer Praxis."
+  - q: "Was, wenn sich ein Ablauf später ändert?"
+    a: "Ein digitales Handbuch lässt sich jederzeit anpassen, anders als eine gedruckte Mappe, die dann doch wieder in der Schublade veraltet. Ändert sich ein Ablauf, wird der entsprechende Eintrag einmal aktualisiert, und die jeweils berechtigten Personen im Team können auf die aktuelle Version zugreifen, statt sich auf eine überholte Notiz zu verlassen."
+  - q: "Was, wenn eine Mitarbeiterin plötzlich geht, bevor das Handbuch fertig ist?"
+    a: "Auch ein unfertiges Handbuch hilft mehr als gar keines. Je nachdem, wie viel bereits festgehalten ist, lässt sich einiges im Nachhinein rekonstruieren, etwa gemeinsam mit dem restlichen Team oder aus vorhandenen Notizen. Am wirksamsten bleibt es trotzdem, früh anzufangen, nicht erst wenn eine Kündigung schon auf dem Tisch liegt."
+  - q: "Brauche ich dafür eine neue Software?"
+    a: "Viele Praxissoftwares sind vor allem für Termine, Abrechnung und Patientendokumentation ausgelegt. Für ein internes Handbuch braucht es deshalb häufig einen zusätzlichen, gut zugänglichen Ablageort. Ob Ihre bestehende Software dafür bereits geeignete Funktionen bietet, prüfen wir zuerst. Danach reicht die Spanne von einem gemeinsam geteilten Dokument über eine cloud-basierte Wiki-Lösung bis zu einer lokal oder selbst betriebenen Lösung. Auch dabei müssen Zugriffsschutz, Updates, Backups und mögliche externe Datenflüsse geprüft werden. Welche Variante passt, hängt von Team, vorhandener Technik, Schutzbedarf und den organisatorischen Möglichkeiten Ihrer Praxis ab. Ich sage Ihnen offen und mit Begründung, was für Ihre Praxis sinnvoll ist, entscheiden tun Sie."
 ---
 
 „Wenn meine langjährige Mitarbeiterin geht, nimmt sie alles Wissen mit." Diesen Satz höre ich häufig, meist mit einem müden Lächeln dabei. Gemeint ist er nicht als Vorwurf an die Person, die geht. Er beschreibt nüchtern einen Zustand: Ein großer Teil des Praxiswissens hat nirgendwo eine Sicherung außer im Kopf weniger Personen. Gerade kleine Praxen trifft das besonders hart, denn es gibt selten genug Personen, die einspringen könnten, ohne fast von vorne anzufangen. Das gilt besonders, wenn ohnehin schon vieles an einer einzigen Person hängt (mehr dazu in meinem Beitrag <a href="/blog/praxis-haengt-an-der-leitung/">„Ohne mich läuft hier nichts"</a>).
