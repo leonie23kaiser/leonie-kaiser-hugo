@@ -24,8 +24,12 @@ Gratis-Pilotkontakt stehen):
 - Gewerbe-/Sparten-Anmeldung bestätigt.
 
 **Werkzeuge der Zusammenarbeit:**
-- **Praxis-Kompass-Template** steht (1–2-seitige, gebrandete Vorlage, live im Call
-  befüllbar) — Inhalts-Entwurf: `praxis-kompass-vorlage.md`.
+- **Praxis-Kompass-Template** — Inhalts-Entwurf steht (`praxis-kompass-vorlage.md`).
+  Format noch offen: kein PDF (schlecht zum Herzeigen am Bildschirm, muss gescrollt
+  werden), sondern eine Präsentation/Bildschirm-Ansicht, die sich aus den im Call
+  eingegebenen Daten automatisch erzeugt — live im selben Termin, ohne Extra-Termin für
+  die Übergabe. Klärt sich im Zuge der Smart-Hub-Tests, ob das Smart Hub das abdeckt oder
+  eine eigene Lösung nötig ist.
 - **Erstgespräch-Leitfaden in 5 Schritten** (Eröffnung mit Anlass/Rahmen → Bedarf
   erzählen lassen, noch keine Lösung zeigen → Zahl erfragen (wie oft, wie viel Zeit je
   Vorgang, Stundensatz der Assistenz) → kleinen ersten Schritt vorschlagen → nächster

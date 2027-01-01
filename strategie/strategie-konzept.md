@@ -483,16 +483,19 @@ wird dort separat nachgezogen.*
    Details: `brand_data.md` Methodik Schritt 1) sowie nach der genutzten Praxissoftware.
    Kostenfrei. **Framing: „erste Klarheit / erste Einschätzung", nicht „vollständige
    Analyse"** — nimmt den „in 30 Min versteht die meine Praxis nicht"-Einwand vorweg.
-   **Direktübergang in den Praxis-Kompass, möglichst im selben Termin:** ein kurzes,
-   gebrandetes 1–2-seitiges Dokument (Ist-Zustand, 1–3 priorisierte Ansatzpunkte) wird
-   noch im Call gezeigt/besprochen und danach zugeschickt — Idee: Entscheidung fällt
-   leichter, wenn die Praxis das Ergebnis live sieht, statt es isoliert später per Mail zu
-   bekommen (Erfahrungswert, noch nicht mit echten Terminen getestet). Technisch dafür ein
-   **vorbereitetes Template** nutzen (feste Struktur, nur Inhalte live ergänzen) statt pro
-   Termin ein Dokument von Grund auf neu zu generieren — in 30–60 Minuten ist für
-   Letzteres meist zu wenig Zeit. Kein Gratis-Aufbau ohne Vertrag; der Praxis-Kompass
-   selbst bleibt kostenlos, keine eigene Preis-Stufe. Details/Ablauf: `service-katalog.md`,
-   `angebotsvorschlaege.md`.
+   **Direktübergang in den Praxis-Kompass, im selben Termin, ohne Extra-Termin:** der
+   Praxis-Kompass (Ist-Zustand, 1–3 priorisierte Ansatzpunkte) wird noch im selben Call
+   präsentiert, nicht erst in einem zweiten Termin — Idee: Entscheidung fällt leichter,
+   wenn die Praxis das Ergebnis live sieht, statt es isoliert später per Mail zu bekommen
+   (Erfahrungswert, noch nicht mit echten Terminen getestet). **Format bewusst offen, kein
+   fertiges PDF:** ein PDF muss man scrollen und eignet sich schlecht zum Herzeigen am
+   Bildschirm; besser eine Präsentation/Bildschirm-Ansicht mit fester Struktur, die sich
+   aus den im Call eingegebenen Daten **automatisch** erzeugt, statt pro Termin von Hand
+   neu gebaut zu werden — in 30–60 Minuten ist für Letzteres zu wenig Zeit. Konkrete
+   Umsetzung offen: eignet sich das Smart Hub dafür, oder braucht es etwas Eigenes? Wird
+   im Zuge der Smart-Hub-Tests geklärt (siehe Asana). Kein Gratis-Aufbau ohne Vertrag; der
+   Praxis-Kompass selbst bleibt kostenlos, keine eigene Preis-Stufe. Details/Ablauf:
+   `service-katalog.md`, `angebotsvorschlaege.md`.
 2. **Praxis-Kompass** — auf Basis der Potenzialanalyse, klare Reihenfolge der Umsetzung.
    Datenklassen-Bestimmung je Prozess, Details: `datenklassen-und-anbieter.md`. Alles
    Schriftliche dazu wandert in die **Projektakte** (`brand_data.md` Methodik,
