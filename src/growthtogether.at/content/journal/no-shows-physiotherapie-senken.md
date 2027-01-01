@@ -14,6 +14,15 @@ tags: ["No-Shows", "Terminplanung", "Physiotherapie"]
 ctaHeadline: "Nächster Schritt: Weniger leere Termine in Ihrem Kalender"
 ctaText: "In 30 Minuten schauen wir gemeinsam auf Ihre Terminorganisation: wie Erinnerungen, Absagen und Wartelisten heute laufen und welcher erste Schritt Ihr Team entlasten könnte. Die Zusammenfassung bekommen Sie danach schriftlich."
 draft: false
+faqs:
+  - q: "Wie viele No-Shows sind normal in einer Physiotherapie-Praxis?"
+    a: "Eine allgemeingültige Zahl gibt es dafür nicht, jede Praxis tickt anders. Ein guter Anhaltspunkt: Fallen mehrmals pro Woche Termine ohne Absage aus, lohnt sich ein genauerer Blick auf Erinnerung und Absage-Prozess. Oft reicht schon eine Verschiebung des Erinnerungszeitpunkts, weg von einer Erinnerung direkt nach der Buchung oder gar keiner Erinnerung, hin zu ein bis zwei Tagen vor dem Termin, um die Zahl spürbar zu senken."
+  - q: "Was muss ich bei automatisierten Terminerinnerungen per SMS oder Messenger beachten?"
+    a: "Das hängt vom konkreten Kommunikationskanal, dem Anbieter, den verarbeiteten Daten und der Praxisgestaltung ab. Bei Termin-Erinnerungen sollte der Inhalt datensparsam sein; vor dem Einsatz sind Datenflüsse, Speicherort, mögliche Drittlandbezüge, erforderliche Verträge und die passende Rechtsgrundlage zu prüfen."
+  - q: "Wie hoch darf eine Ausfallgebühr in der Physiotherapie sein?"
+    a: "Üblich sind Beträge im niedrigen zweistelligen Bereich. Laut Branchenreport Physiotherapie 2025 von ETL ADVISION und TT-DIGI liegt der Durchschnitt bei 28€, rund jede zehnte Praxis verlangt mehr als 40€. Ob und in welcher Höhe eine Gebühr verlangt werden kann, hängt von der vorab vereinbarten, fairen Regel und den geltenden rechtlichen Vorgaben ab. Für die genaue Formulierung empfiehlt sich Rechtsberatung."
+  - q: "Was können Sie tun, wenn ein Termin versäumt wird?"
+    a: "Ein kurzer Anruf oder eine kurze Nachricht direkt danach klärt meist schon, was passiert ist, und zeigt der Kundschaft, dass sie wahrgenommen wird. Bei wiederholten Ausfällen hilft ein Blick auf die vereinbarte Regelung. Bleibt noch genug Vorlauf, lässt sich die frei gewordene Zeit oft manuell neu besetzen, etwa indem die Praxis wartende Kundschaft anruft. Ist der Ausfall sehr kurzfristig, reicht die Zeit dafür meist nicht mehr, genau hier setzt eine Warteliste mit klaren Vergabekriterien an."
 ---
 
 Im Kalender steht ein Name, ein Termin, fest eingetragen. Doch die Behandlungszeit bleibt frei: Die Kundschaft erscheint einfach nicht, ohne Bescheid, ohne Absage. Für eine kleine Physiotherapie-Praxis ist das mehr als ein einzelner Ausfall. Es ist eine kurzfristig frei gewordene Behandlungszeit, die sich häufig nicht mehr sinnvoll nachbesetzen lässt.

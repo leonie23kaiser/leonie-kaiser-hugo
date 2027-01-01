@@ -14,6 +14,15 @@ tags: ["EU AI Act", "Datenschutz", "KI-Kompetenz"]
 ctaHeadline: "Nächster Schritt: Klarheit für Ihre Praxis"
 ctaText: "Wenn in Ihrer Praxis bereits KI-Tools genutzt werden oder Sie den ersten Einsatz planen, schauen wir gemeinsam auf die Grundlagen: welche Systeme im Einsatz sind, welche Daten sie berühren und welche Hinweise, Zuständigkeiten und Einweisungen Ihr Team braucht. Die Zusammenfassung bekommen Sie danach schriftlich."
 draft: false
+faqs:
+  - q: "Ist der EU AI Act für meine Praxis verpflichtend?"
+    a: "Wenn Sie ein KI-System im Sinne des EU AI Act einsetzen, können Pflichten aus der Verordnung relevant werden. Für kleine Praxen geht es bei einfachen organisatorischen Anwendungen meist um Transparenz, Zuständigkeiten, KI-Kompetenz und eine nachvollziehbare Dokumentation, nicht um eigene Konformitätsbewertungsverfahren."
+  - q: "Was bedeutet der EU AI Act 2026 für mich, einfach gesagt?"
+    a: "Ab 2. August 2026 gelten vor allem Kennzeichnungspflichten für Chatbots und bestimmte KI-generierte Inhalte. Die strengeren Pflichten für Hochrisiko-Systeme wurden auf 2027 und 2028 verschoben, für Anwendungen mit Bezug zu Diagnostik oder Medizinprodukten lohnt sich aber unabhängig davon eine gesonderte Einordnung."
+  - q: "Muss ich mein ganzes Team schulen lassen oder brauche ich dafür eine IT-Abteilung?"
+    a: "Nein, zu beidem. Eine formale Schulung ist nicht zwingend vorgeschrieben, wichtig ist, dass Sie Maßnahmen ergreifen, die die KI-Kompetenz im Team fördern, passend zu den eingesetzten Systemen, etwa eine kurze, mündliche Einweisung im Team-Meeting oder eine kurze E-Mail bei einem neuen Tool. Auch die Liste der eingesetzten Tools und die KI-Richtlinie lassen sich ohne eigene IT-Abteilung führen. Wenn Sie dabei Unterstützung möchten, richte ich das gemeinsam mit Ihnen ein."
+  - q: "Was, wenn ich schon länger KI-Tools einsetze, ohne mich um den EU AI Act gekümmert zu haben?"
+    a: "Das lässt sich in aller Regel nachholen. Die Liste der eingesetzten Systeme und die kurze KI-Richtlinie können Sie jederzeit im Nachhinein aufsetzen. Wichtig ist, jetzt damit anzufangen, nicht erst, wenn eine Rückfrage kommt."
 ---
 
 „Muss ich mich jetzt auch noch mit dem EU AI Act beschäftigen?" Wer eine kleine Praxis führt, hat selten Zeit, sich durch eine EU-Verordnung zu lesen, und die Schlagzeilen dazu klingen alarmierender, als die Lage tatsächlich ist. Vieles, was online dazu zu finden ist, richtet sich außerdem an Konzerne mit eigener Rechtsabteilung, nicht an eine Praxis mit einer überschaubaren Anzahl an Mitarbeitenden. Für viele kleine, inhabergeführte Praxen sind die ersten Schritte überschaubar. Wichtig ist vor allem, die richtigen Fristen zu kennen, denn ein Teil dieser Fristen hat sich im August 2026 spürbar verschoben.

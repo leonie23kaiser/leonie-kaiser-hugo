@@ -14,6 +14,13 @@ tags: ["Praxisführung", "Entlastung", "KI in der Praxis"]
 ctaHeadline: "Nächster Schritt: Damit nicht mehr alles an Ihnen hängt"
 ctaText: "In 30 Minuten schauen wir gemeinsam auf Ihren Praxisalltag: wo Zeit und Aufmerksamkeit verloren gehen und welcher erste Schritt Ihr Team entlasten könnte. Die Zusammenfassung bekommen Sie danach schriftlich."
 draft: false
+faqs:
+  - q: "Woran erkenne ich, dass ich zu viel selbst mache?"
+    a: "Ein guter Test: Fragen Sie sich, was tatsächlich liegen bleibt, wenn Sie einen Tag ausfallen. Bleibt viel liegen, laufen zu viele Rückfragen und Entscheidungen ausschließlich über Sie — genau da lohnt sich der erste Blick auf die Abläufe."
+  - q: "Kann ich meine Praxis auch ohne KI effizienter machen?"
+    a: "Ja, sehr oft sogar. Viele Zeitfresser entstehen nicht durch fehlende Technik, sondern durch unklare Abläufe und doppelte Arbeit. Ein aufgeräumter Prozess bringt spürbar Entlastung, bevor überhaupt ein Tool ins Spiel kommt."
+  - q: "Darf ich als Gesundheitspraxis überhaupt KI einsetzen?"
+    a: "Viele organisatorische KI-Anwendungen können grundsätzlich auch in Gesundheitspraxen sinnvoll eingesetzt werden. Entscheidend ist der konkrete Einsatz: Welche Daten werden verarbeitet, wofür wird das System genutzt, und wer prüft die Ergebnisse? Bei medizinischen Entscheidungen, Diagnostik oder wenn Gesundheitsdaten verarbeitet werden, ist eine besonders sorgfältige Prüfung erforderlich. Dabei klären wir unter anderem, welche Daten verarbeitet werden, wofür das System genutzt wird, wer Ergebnisse prüft und welche Datenschutzanforderungen für den konkreten Einsatz gelten. Mehr dazu finden Sie auf meinen Seiten zum EU AI Act und zur DSGVO."
 ---
 
 „Ohne mich läuft hier nichts.“ Diesen Satz höre ich häufig — von Therapeutinnen, von Ärzten mit eigener Praxis, von Menschen, die ihr Fach lieben und trotzdem abends erschöpft am Schreibtisch sitzen. Meist wird er halb stolz, halb resigniert gesagt. Und oft stimmt er.

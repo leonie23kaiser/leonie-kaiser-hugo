@@ -7,7 +7,7 @@ Bild-/HTML-Tags entfernt, Markdown-Fließtext unverändert übernommen.
 **Kein Teil des Hugo-Builds.** Momentaufnahme, nach neuen/geänderten Posts
 per Skript neu zu generieren.
 
-**Stand: 2026-12-05**
+**Stand: 2026-12-30**
 
 ---
 
@@ -218,7 +218,7 @@ Im nächsten Beitrag geht es um eine andere Alltagsfrage: welche Daten Sie beden
 **URL:** /blog/welche-daten-chatgpt-eingeben/
 **Veröffentlicht:** 2026-08-18 · Kategorie: Datenschutz & EU AI Act · Lesezeit: 8 min
 
-„Darf ich das überhaupt eingeben?" Diese Frage höre ich oft, sobald eine Praxis anfängt, ChatGPT im Alltag einzusetzen. Meist kommt sie kurz nach der ersten Begeisterung: ein Antwortentwurf, ein Text für die Website, ein Formulierungsvorschlag — und dann die kurze Unsicherheit, ob da gerade etwas Heikles im Chatfenster gelandet ist. Eine Regel, die man sich einmal merkt und dann im Alltag anwenden kann, wäre praktisch. Genau die gibt es, ohne Juristendeutsch.
+„Darf ich das überhaupt eingeben?" Diese Frage höre ich oft, sobald eine Praxis anfängt, ChatGPT im Alltag einzusetzen. Meist kommt sie kurz nach der ersten Begeisterung: ein Antwortentwurf, ein Text für die Website, ein Formulierungsvorschlag — und dann die kurze Unsicherheit, ob da gerade etwas Heikles im Chatfenster gelandet ist. Eine einfache Grundregel hilft im Alltag: Nur das eingeben, was für die Aufgabe wirklich nötig ist, und personenbezogene Gesundheitsdaten im Zweifel weglassen.
 
 ## Die kurze Antwort — „Es kommt darauf an"
 
@@ -263,9 +263,9 @@ Ein Punkt dabei wird oft übersehen: Auch ohne Namen kann eine Angabe wieder ein
   
   Bildquelle: © KI-generiert mit OpenAI, 2026
 
-## Kurz eingeordnet: das Datenschutzgesetz
+## Kurz eingeordnet: die Datenschutz-Grundverordnung
 
-Warum wird das Thema Datenschutz überhaupt so genau genommen? Das Datenschutzgesetz (DSGVO, Art. 9) stuft Gesundheitsdaten als „besondere Kategorie personenbezogener Daten" ein, strenger geschützt als etwa ein Name oder eine Adresse allein. Schon der Anlass eines Termins kann dazugehören, sobald er eine erkennbare Person betrifft. Das ist der Grund, warum „Frau Mayer, Rückenschmerzen" anders zu behandeln ist als ein anonymer Übungstext.
+Warum wird das Thema Datenschutz überhaupt so genau genommen? Die Datenschutz-Grundverordnung (DSGVO) stuft Gesundheitsdaten in Art. 9 als „besondere Kategorie personenbezogener Daten" ein, strenger geschützt als etwa ein Name oder eine Adresse allein. Schon der Anlass eines Termins kann dazugehören, sobald er eine erkennbare Person betrifft. Das ist der Grund, warum „Frau Mayer, Rückenschmerzen" anders zu behandeln ist als ein anonymer Übungstext.
 
 Für „besondere Kategorien" gilt: Ihre Verarbeitung braucht eine eigene Rechtsgrundlage, etwa eine ausdrückliche Einwilligung der Patientin oder des Patienten. Das allgemeine Interesse einer Praxis an guter Organisation allein reicht dafür nicht aus. Das klingt zunächst nach zusätzlichem Aufwand. Der einfachste Ausweg ist deshalb genau die Faustregel von oben: Wenn Informationen so verändert werden, dass eine Person weder direkt noch indirekt identifiziert werden kann, liegen keine personenbezogenen Daten mehr vor. Das bloße Entfernen eines Namens reicht dafür jedoch nicht immer aus, wie das Beispiel mit der seltenen Diagnose oben zeigt.
 
@@ -277,11 +277,11 @@ Bei besonders sensiblen Daten sollte vor dem Einsatz geprüft werden, wo Inhalte
 
 ### Auftragsverarbeitungsvertrag (AVV)
 
-Ein Auftragsverarbeitungsvertrag regelt, wie der Anbieter mit den Daten umgeht, die über sein Tool laufen. Wenn ein Anbieter personenbezogene Daten im Auftrag der Praxis verarbeitet, braucht es in der Regel einen Auftragsverarbeitungsvertrag oder eine andere passende vertragliche Regelung. Ob das im konkreten Fall zutrifft, hängt von den Rollen und der Verarbeitung ab. Bei den Business-, Enterprise- und API-Varianten der gängigen KI-Tools lässt sich ein solcher Vertrag in der Regel abschließen (Details bei OpenAI), automatisch enthalten ist er damit aber nicht.
+Ein Auftragsverarbeitungsvertrag regelt, wie der Anbieter mit den Daten umgeht, die über sein Tool laufen. Wenn ein Anbieter personenbezogene Daten im Auftrag der Praxis verarbeitet, braucht es in der Regel einen Auftragsverarbeitungsvertrag oder eine andere passende vertragliche Regelung. Ob das im konkreten Fall zutrifft, hängt von den Rollen und der Verarbeitung ab. Bei den Business-, Enterprise- und API-Varianten der gängigen KI-Tools lässt sich ein solcher Vertrag in der Regel abschließen (Details bei OpenAI, siehe auch das Data Processing Addendum), automatisch enthalten ist er damit aber nicht.
 
 ### Trainings-Nutzung abschalten
 
-Bei persönlichen Konten lässt sich das in den Einstellungen unter „Datenkontrollen" festlegen: Dort deaktivieren Sie die Option, mit der neue Unterhaltungen fürs Modelltraining verwendet werden (die genaue Bezeichnung in der Oberfläche kann sich ändern, ein kurzer Blick in die aktuellen Kontoeinstellungen lohnt sich). Bei Business-, Enterprise- und API-Angeboten ist die Trainingsnutzung nach Angaben von OpenAI standardmäßig deaktiviert, sofern die Organisation nicht ausdrücklich zustimmt. Unabhängig davon sollten personenbezogene und besonders sensible Daten nur nach einer Prüfung des konkreten Einsatzes verarbeitet werden.
+Bei persönlichen Konten lässt sich das in den Einstellungen unter „Datenkontrollen" festlegen: Dort deaktivieren Sie die Option, mit der neue Unterhaltungen fürs Modelltraining verwendet werden (die genaue Bezeichnung in der Oberfläche kann sich ändern, ein kurzer Blick in die aktuellen Kontoeinstellungen lohnt sich). Bei Business-, Enterprise- und API-Angeboten ist die Trainingsnutzung nach Angaben von OpenAI standardmäßig deaktiviert, sofern die Organisation nicht ausdrücklich zustimmt (mehr dazu bei OpenAI). Unabhängig davon sollten personenbezogene und besonders sensible Daten nur nach einer Prüfung des konkreten Einsatzes verarbeitet werden.
 
 ### Datenminimierung
 

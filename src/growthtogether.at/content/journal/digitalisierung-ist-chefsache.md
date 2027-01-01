@@ -14,6 +14,17 @@ coverCredit: "KI-generiert mit OpenAI, 2026"
 ctaHeadline: "Nächster Schritt: Klarheit für Ihre Praxis"
 ctaText: "In 30 Minuten schauen wir uns gemeinsam an, wo Ihre Praxis bei der Digitalisierung steht, welche Ziele Sie haben und wo aktuell die größten Engpässe liegen. Die Zusammenfassung bekommen Sie danach schriftlich."
 draft: false
+faqs:
+  - q: "Muss ich selbst technikaffin sein, um Digitalisierung in meiner Praxis voranzutreiben?"
+    a: "Nein. Die technische Einrichtung kann zum Beispiel eine externe IT-Betreuung übernehmen. Was bei Ihnen bleibt, ist die Entscheidung, wo überhaupt angesetzt wird und wer im Team beim ersten Problem ansprechbar ist."
+  - q: "Was, wenn ich keine Zeit für ein Digitalisierungsprojekt habe?"
+    a: "Für einen kleinen, klar abgegrenzten ersten Schritt können 30 Minuten pro Woche genügen, ein ganzes Projekt muss es nicht sein. Dieser Termin sollte aber bestehen bleiben, auch wenn der Kalender an dem Tag schon voll ist."
+  - q: "Wie gehe ich mit einem Team um, das Veränderungen skeptisch gegenübersteht?"
+    a: "Erklären Sie kurz, warum sich etwas ändert, bevor Sie es einführen, und lassen Sie eine einzelne Person zuerst testen, so wie bei der Terminerinnerung im Beispiel oben. Das reicht nicht immer aus, senkt aber häufig die anfängliche Skepsis. Entscheidend ist, dass das Team versteht, was sich konkret ändert, warum der neue Ablauf eingeführt wird und an wen es sich bei Problemen wenden kann."
+  - q: "Wie lange dauert es, bis sich eine neue Lösung im Team eingespielt hat?"
+    a: "Das hängt vom Bereich ab, oft sind es einige Wochen, manchmal auch drei Monate, wenn viel dazwischenkommt. Ein fester Ansprechpunkt für Fragen macht dabei mehr aus als die genaue Zahl der Wochen."
+  - q: "Wer ist dafür verantwortlich, dass ein neues Tool die Datenschutzanforderungen erfüllt?"
+    a: "Die Verantwortung liegt bei der Praxisleitung, unabhängig davon, wer die technische Einrichtung übernimmt. Bei der Auswahl, Bewertung und Einführung neuer digitaler Lösungen begleite ich Sie gerne."
 ---
 
 Eine Praxis führt eine Online-Terminbuchung ein. Anfangs klappt das ganz gut, aber schon nach ein paar Wochen greifen die ersten wieder zum Telefon, weil es schneller geht als sich einzuloggen, und irgendwann bucht kaum noch jemand online. Die Seite bleibt einfach stehen. Auf den ersten Blick sieht das nach einem schlechten Tool aus. Im Fachmagazin f&w (Bibliomed Verlag, Ausgabe 5/2026, S. 394) heißt es zur Digitalisierung im Krankenhaus, sie scheitere „nicht an fehlenden Tools, sondern an unklaren Prozessen". Eine leistungsfähige Prozessorganisation mit klar geregelten Aufgaben, Rollen und Schnittstellen sei demnach ein wesentlicher Teil des Fundaments jeder digitalen Transformation. Das deckt sich mit einem Muster aus meinem Beitrag <a href="/blog/praxis-haengt-an-der-leitung/">„Ohne mich läuft hier nichts"</a>: Hängt schon der Praxisalltag an einer Person, hängt jede Veränderung genauso an dieser Person. Ob die Online-Buchung, ein neues Dokumentationstool oder ein Chat-Assistent im Alltag ankommt, entscheidet sich bei der Praxisleitung. Sie übernimmt dabei vier Rollen, die im Folgenden konkret werden.
@@ -98,7 +109,7 @@ Erklären Sie kurz, warum sich etwas ändert, bevor Sie es einführen, und lasse
 **Wie lange dauert es, bis sich eine neue Lösung im Team eingespielt hat?**
 Das hängt vom Bereich ab, oft sind es einige Wochen, manchmal auch drei Monate, wenn viel dazwischenkommt. Ein fester Ansprechpunkt für Fragen macht dabei mehr aus als die genaue Zahl der Wochen.
 
-**Wer ist dafür verantwortlich, dass ein neues Tool datenschutzkonform ist?**
+**Wer ist dafür verantwortlich, dass ein neues Tool die Datenschutzanforderungen erfüllt?**
 Die Verantwortung liegt bei der Praxisleitung, unabhängig davon, wer die technische Einrichtung übernimmt. Bei der Auswahl, Bewertung und Einführung neuer digitaler Lösungen begleite ich Sie gerne.
 
 ## Ein erster Schritt, ganz unverbindlich
