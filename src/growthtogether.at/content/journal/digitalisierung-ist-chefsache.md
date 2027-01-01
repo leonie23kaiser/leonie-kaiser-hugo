@@ -23,7 +23,7 @@ faqs:
     a: "Erklären Sie kurz, warum sich etwas ändert, bevor Sie es einführen, und lassen Sie eine einzelne Person zuerst testen, so wie bei der Terminerinnerung im Beispiel oben. Das reicht nicht immer aus, senkt aber häufig die anfängliche Skepsis. Entscheidend ist, dass das Team versteht, was sich konkret ändert, warum der neue Ablauf eingeführt wird und an wen es sich bei Problemen wenden kann."
   - q: "Wie lange dauert es, bis sich eine neue Lösung im Team eingespielt hat?"
     a: "Das hängt vom Bereich ab, oft sind es einige Wochen, manchmal auch drei Monate, wenn viel dazwischenkommt. Ein fester Ansprechpunkt für Fragen macht dabei mehr aus als die genaue Zahl der Wochen."
-  - q: "Wer ist dafür verantwortlich, dass ein neues Tool datenschutzkonform ist?"
+  - q: "Wer ist dafür verantwortlich, dass ein neues Tool die Datenschutzanforderungen erfüllt?"
     a: "Die Verantwortung liegt bei der Praxisleitung, unabhängig davon, wer die technische Einrichtung übernimmt. Bei der Auswahl, Bewertung und Einführung neuer digitaler Lösungen begleite ich Sie gerne."
 ---
 
@@ -109,7 +109,7 @@ Erklären Sie kurz, warum sich etwas ändert, bevor Sie es einführen, und lasse
 **Wie lange dauert es, bis sich eine neue Lösung im Team eingespielt hat?**
 Das hängt vom Bereich ab, oft sind es einige Wochen, manchmal auch drei Monate, wenn viel dazwischenkommt. Ein fester Ansprechpunkt für Fragen macht dabei mehr aus als die genaue Zahl der Wochen.
 
-**Wer ist dafür verantwortlich, dass ein neues Tool datenschutzkonform ist?**
+**Wer ist dafür verantwortlich, dass ein neues Tool die Datenschutzanforderungen erfüllt?**
 Die Verantwortung liegt bei der Praxisleitung, unabhängig davon, wer die technische Einrichtung übernimmt. Bei der Auswahl, Bewertung und Einführung neuer digitaler Lösungen begleite ich Sie gerne.
 
 ## Ein erster Schritt, ganz unverbindlich
