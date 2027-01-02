@@ -2,7 +2,12 @@
 
 *Konkrete, datierte Checkliste. Übersetzt das Phasen-Modell aus `strategie-konzept.md`
 Kap. 7 in den heutigen Stand. Keine Strategie-Entscheidungen hier — die stehen in
-`strategie-konzept.md`. Stand: 2026-12-18. Ausgangslage: noch keine Kunden.*
+`strategie-konzept.md`. Stand: 2026-12-18, angepasst 02.01.2027 (Abgleich mit dem Plan
+2027). Ausgangslage: noch keine Kunden.*
+
+**Ziel 2027:** 3 kostenfreie Piloten, 2–3 bezahlte Projekte, im Plus abschließen.
+**Startklar für Erstgespräche mit Praxen: 22.01.2027** (Zielliste, Gesprächsleitfaden,
+Rechenhilfe), danach Anschreiben ab 25.01. Die Aufgaben dazu stehen in Asana.
 
 ---
 
@@ -11,6 +16,8 @@ Kap. 7 in den heutigen Stand. Keine Strategie-Entscheidungen hier — die stehen
 - [x] Gewerbe seit 15.12.2026 aktiv: freies Gewerbe „Dienstleistungen in der automatischen
   Datenverarbeitung und Informationstechnik" — Bezeichnung „Digitalisierung & KI".
 - [x] Markt-Scope Österreich-zuerst entschieden (Track A), Track B bleibt DACH-weit.
+- [x] 3 kostenfreie Piloten; Track B (Pharma-/Medtech-KMU) bis Ende Februar 2027 als
+  Test, etwa 70 % Praxen, 30 % Pharma (Entscheidung 02.01.2027).
 - [x] Projektakte als benannter Abschnitt in der Methodik verankert (`brand_data.md`).
 - [x] Datenklassen/Betriebsstufen/Architektur-Muster dokumentiert
   (`datenklassen-und-anbieter.md`).
@@ -70,8 +77,12 @@ Kap. 7 in den heutigen Stand. Keine Strategie-Entscheidungen hier — die stehen
 - [ ] Schmerz-geführtes Anschreiben personalisieren (Vorlage: `pilot-akquise.md`).
 - [ ] Einwilligungstext für das Pilot-/Case-Prinzip vorbereiten (Vorlage:
   `pilot-akquise.md`).
-- [ ] Track B parallel: warmes Netzwerk kartieren, erstes Reconnect ohne Pitch
-  (Details: `zielgruppen-zwei-track.md`).
+- [ ] Track B als Test bis Ende Februar (rund 2 h pro Woche): warmes Netzwerk
+  kartieren, erstes Reconnect ohne Pitch (Details: `zielgruppen-zwei-track.md`). Einer
+  der 3 Piloten darf ein kleines Pharma- oder Medtech-Unternehmen sein.
+- [ ] Kurzes Silicon Sampling zu Pharma-/Medtech-KMU als erstes Gefühl (Aufwand ~30 Min).
+- [ ] **Ende Februar 2027:** entscheiden, ob Track B weiterläuft, größer wird oder ruht
+  (Grundlage: echte Gespräche und Interesse).
 
 ## E · Später / nur bei Bedarf
 

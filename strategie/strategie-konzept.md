@@ -4,7 +4,8 @@
 brand_position.md (Haltung), segmente.md (Zielgruppen-Schärfung), silicon-sampling.md
 (Marktforschung, synthetisch), Angebotsvorschläge und pilot-akquise.md. Stand: 2026-07-20,
 durchgesehen und aktualisiert 2026-12-18 (Jahreswechsel-Konsolidierung: Markt-Scope
-Österreich, Gewerbe-Status, Projektakte, Praxis-Kompass). Die konkreten, datierten
+Österreich, Gewerbe-Status, Projektakte, Praxis-Kompass) und 02.01.2027 (Abgleich mit
+dem Plan 2027: 3 kostenfreie Piloten, Track B als Test bis Ende Februar). Die konkreten, datierten
 nächsten Schritte stehen separat in `aktionsplan-start-2027.md` — dieses Dokument bleibt
 die Strategie, nicht die Checkliste.*
 
@@ -20,7 +21,11 @@ Digitalisierungs- & KI-Beraterin für kleine, **inhabergeführte Gesundheitsprax
 Hochvolumen-Kassen-Akutmedizin. Zielpraxen: **2–10 (max. ~12) Mitarbeitende**. **Markt-
 Scope: Österreich zuerst** (Entscheidung 2026-12, Kap. 3) — Ausbau nach Deutschland erst
 mit eigener Compliance-Grundlage für deutsches Recht. Track B (Kap. 3) bleibt davon
-unberührt und läuft weiterhin DACH-weit über das warme Branchennetzwerk.
+unberührt und läuft weiterhin DACH-weit über das warme Branchennetzwerk, bis Ende
+Februar 2027 aber nur als Test (Kap. 3).
+
+**Ziel 2027 (Entscheidung 02.01.2027):** 3 kostenfreie Piloten, 2–3 bezahlte Projekte,
+das Jahr nach SVS und Ausgaben im Plus abschließen (Größenordnung ~6.000 € Umsatz).
 
 **Marken-/Gewerbe-Status (Stand 18.12.2026):** **Seit 15.12.2026 aktiv:** freies Gewerbe
 „Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik" (Sparte
@@ -43,16 +48,17 @@ auch für die Inhaberin selbst — weniger Admin-Überstunden für die Person an
 KI ist Mittel zum Zweck — die Arbeit beginnt bei den Prozessen, nicht beim Tool. Das
 Persönliche bleibt geschützt: KI nimmt die Routine, nicht die Beziehung.
 
-**Zwei-Track-Strategie** (Entscheidung 2026-07-20): Neben dem Praxis-Kern läuft parallel
-ein zweiter, hochpreisiger Track auf **Pharma-/Gesundheits-KMU (10–50 MA)** — erschlossen
+**Zwei-Track-Strategie** (Entscheidung 2026-07-20): Neben dem Praxis-Kern läuft ein
+zweiter, hochpreisiger Track auf **Pharma-/Gesundheits-KMU (10–50 MA)** — erschlossen
 warm über das eigene Branchennetzwerk aus einer ~20-jährigen Pharma-/Medtech-Laufbahn.
 Dort wirkt die frühere Berufslaufbahn als echter Wettbewerbsvorsprung (Insider-
 Glaubwürdigkeit im regulierten Umfeld), den eine reine KI-Weiterbildung nicht liefert.
+Seit 02.01.2027 bis Ende Februar als Test (etwa 30 % der Zeit), dann Entscheidung.
 Details: Kapitel 3, `zielgruppen-zwei-track.md`.
 
-**Aktueller Stand:** noch keine Kunden. Fokus: in **beiden Tracks je 1–2 echte Fälle** mit
-Zahlen und Referenzen gewinnen (siehe Kapitel 7) — Track A schmerz-geführt in den
-Praxis-Segmenten, Track B warm über das Netzwerk.
+**Aktueller Stand:** noch keine Kunden. Fokus: **3 kostenfreie Piloten** mit Zahlen und
+Referenzen gewinnen (siehe Kapitel 7) — Track A schmerz-geführt in den Praxis-Segmenten,
+Track B als Test warm über das Netzwerk (einer der 3 Piloten darf von dort kommen).
 
 Tragende Säulen:
 1. **Produktisieren statt beraten** — klare Pakete mit benannten Ergebnissen.
@@ -196,13 +202,19 @@ wichtig, lebt von privat zahlender Kundschaft. Details: `segmente.md`, `silicon-
 
 *Entscheidung 2026-07-20. Solo-/Einzelunternehmer werden bewusst nicht mehr verfolgt
 (knappes Budget, „Zeit-Paradox", schwacher ROI, Laufbahn-Vorteil verpufft). Stattdessen
-zwei parallele Tracks. Volle Herleitung: `zielgruppen-zwei-track.md`.*
+zwei Tracks. Volle Herleitung: `zielgruppen-zwei-track.md`.*
+
+*Update 02.01.2027: Track B läuft bis Ende Februar 2027 als **Test**, nicht als
+gleichwertiger Hauptweg. Zeitverteilung etwa **70 % Praxen, 30 % Pharma** (rund 2 h pro
+Woche für Track B). Ein kurzes Silicon Sampling zu Pharma-/Medtech-KMU gibt ein erstes
+Gefühl für Schmerz und Zahlungsbereitschaft. **Ende Februar** wird nach echten Gesprächen
+und Interesse entschieden, ob Track B weiterläuft, größer wird oder ruht.*
 
 - **Track A — Kern (sofort):** kleine, inhabergeführte Gesundheitspraxen. Schneller Weg
   zu ersten zahlenden Referenzen, deckt sich mit der bestehenden schmerz-/compliance-
   geführten Positionierung, Website und Markensprache. Das ist der bisher beschriebene
   Praxis-Track (Schirm + Zielsegment-Landkarte oben).
-- **Track B — Hebel (parallel, warm):** **Pharma-/Gesundheits-KMU (10–50 MA)**, DACH.
+- **Track B — Hebel (Test bis Ende Februar, warm):** **Pharma-/Gesundheits-KMU (10–50 MA)**, DACH.
   Hohes Ticket, harter Fachfilter — genau da wirken die **~13 Jahre im regulierten Pharma-/
   Medtech-Umfeld** (Projektmanagement/CMC, später Digital-Transformation-Lead; Teil einer
   ~20-jährigen Berufslaufbahn inkl. Beratung) als seltene Insider-Glaubwürdigkeit. Zugang
@@ -222,8 +234,9 @@ zwei parallele Tracks. Volle Herleitung: `zielgruppen-zwei-track.md`.*
 | Fit zur eigenen Laufbahn | gering | mittel | sehr hoch |
 
 **Wichtige Einschränkung:** Referenzen sind **nicht track-übergreifend übertragbar** — ein
-Pharma-/Gesundheits-KMU will einen Beleg aus der eigenen Branche. Deshalb muss mindestens
-eine frühe Referenz **direkt aus Track B** stammen, sonst bleibt dieser Track verschlossen.
+Pharma-/Gesundheits-KMU will einen Beleg aus der eigenen Branche. Deshalb **darf einer der
+3 Piloten** ein kleines Pharma- oder Medtech-Unternehmen sein, wenn sich im Test eines
+findet. Pflicht ist das nicht: Die Entscheidung Ende Februar zeigt, ob sich der Track lohnt.
 
 **Netzwerk als Vertriebsinfrastruktur (Track B):** das ehemalige Kolleg:innen-Netzwerk aus
 regulierten Pharma-/Gesundheitsunternehmen auf LinkedIn kartieren (wer ist heute in einem
@@ -435,7 +448,8 @@ sobald der neue Name final ist.*
 4. **Laufende Betreuung** — monatlicher Check-in, Optimierung, feste Ansprechpartnerin.
    Ab ~190 €/Monat. Von Anfang an als Vertrauens-Anker.
 
-**Separat — Pilot-Angebot (die ersten 2–3 Praxen, gestaffelt):** ein **kostenfrei**
+**Separat — Pilot-Angebot (3 kostenfreie Piloten, gestaffelt; einer davon darf aus
+Track B kommen):** ein **kostenfrei**
 umgesetztes Praxis-Start-Paket (ein Leistungsbereich, fertig eingerichtet, inklusive
 Schulung „KI sicher im Praxisalltag") im Austausch für Feedback und — bei Zufriedenheit —
 eine Referenz unter echtem Namen.
@@ -481,8 +495,8 @@ reichen nicht": den Gratis-Call nie so bewerben, sondern mit konkretem Ergebnis 
 
 ## 7. Startplan: die ersten 90 Tage (0 → erste Referenzen)
 
-Ziel der ersten Phase ist nicht Umsatz, sondern **Beweise**: **2–3 echte Fälle**
-(mindestens einer je Track) mit Vorher-/Nachher-Zahlen und namentlichen Testimonials,
+Ziel der ersten Phase ist nicht Umsatz, sondern **Beweise**: **3 echte Fälle** aus den
+kostenfreien Piloten (Praxen zuerst, einer darf aus Track B kommen) mit Vorher-/Nachher-Zahlen und namentlichen Testimonials,
 gestaffelt bis Jahresende (das Zeitfenster vor der offiziellen Zertifizierung ist ideal
 für die **kostenfreien Piloten**).
 
@@ -491,8 +505,9 @@ für die **kostenfreien Piloten**).
   (Physio, privatärztliche Gesundheitszentren)** beginnen, weil dort am ehesten gewinnbar (Kap. 3).
 - **Track B (Pharma-/Gesundheits-KMU):** **warm über das kartierte Branchennetzwerk** —
   ehrliches Reconnect + Frage nach Empfehlungen zum Thema Audit-/Dokumentations-Entlastung,
-  kein Kaltakquise-Pitch. Mindestens **eine** frühe Referenz muss aus Track B selbst
-  stammen (Praxis-Referenzen zählen dort nicht).
+  kein Kaltakquise-Pitch. Bis Ende Februar 2027 als Test mit rund 2 h pro Woche, danach
+  Entscheidung nach Gesprächen und Interesse. Praxis-Referenzen zählen dort nicht, deshalb
+  darf einer der 3 Piloten aus Track B kommen.
 
 **Phase 2 (Monat 4–9):** auswerten, welcher Track besser konvertiert, wo die Marge liegt
 und welche Arbeit stimmiger ist — dann bewusst Fokus setzen (nicht vorher raten). Piloten
@@ -548,7 +563,7 @@ anonymisiert) als Case zu zeigen.
   Anonymisierung), zusätzliche Marktforschungs-Fragen stellen (siehe `pilot-akquise.md`).
 - **Erste Piloten** verbindlich starten (Umfang begrenzt, 2–3 zusammenhängende
   Automatisierungen), gestaffelt — unabhängig vom Segment, wer echten Case-Wert liefert.
-  Ziel: **3–5 Piloten** über das Jahr, nicht alle gleichzeitig.
+  Ziel: **3 Piloten**, nicht alle gleichzeitig; danach bezahlte Projekte.
 
 ### Phase 3 — Tag 46–90: Umsetzung, Beweis, Case Study
 - Automatisierungen liefern + Team einweisen.
